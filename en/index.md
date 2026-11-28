@@ -13,7 +13,7 @@ lang: en
 </div>
 
 <p style="text-align: center; margin-top: 0!important">
-<a href="https://get.delta.chat" class="download-btn">Get Delta Chat</a>
+<a href="download" class="download-btn">Get Delta Chat</a>
 </p>
 
 <div class="cards">
