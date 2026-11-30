@@ -22,17 +22,25 @@ nl:
   language: Taal
 
   download:
-    other: Downloadopties voor andere systemen
-    no_upgrades: Downloadopties zonder automatische updates
+    other: Andere besturingssystemen
+    no_upgrades: ""
+    no_upgrades_note: ""
     source_code: Broncode
     outdated: verouderd
     minimum: Minimale vereisten
+    no_phone: ""
     dl_flathub: Installeren via Flathub
     dl_microsoft: Installeren via de Microsoft Store
     dl_mac_appstore: Installeren via de Apple App Store (macOS)
     dl_appstore: Installeren via de Apple App Store (iOS)
     dl_fdroid: Installeren via F-Droid
     gplay: Installeren via Google Play
+    community_packages: ""
+    community_note: ""
+    changelogs: ""
+    verify_downloads: ""
+    copy: ""
+    copied: ""
 
   help:
     offline_hint: "Heb je weinig tijd? Dan kun je deze hulppagina ook in de app openen, zelfs zónder internet."

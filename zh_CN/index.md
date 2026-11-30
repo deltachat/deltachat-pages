@@ -13,15 +13,21 @@ lang: zh_CN
 </div>
 
 <p style="text-align: center; margin-top: 0!important">
-<a href="https://get.delta.chat" class="download-btn">Get Delta Chat</a>
+<a href="download" class="download-btn">Get Delta Chat</a>
 </p>
 
-💬 稳定可靠的即时通讯，支持多账户和多设备
+<div class="cards">
 
-⚡️ Sign up to secure and interoperable [chatmail relays](https://chatmail.at/relays)
+<div><b>No Phone Number</b>Chat without phone numbers or other private data. Create as many profiles as you like</div>
 
-🥳 在聊天中体验互动[网页应用](https://webxdc.org/)，一起游戏和协作
+<div><b>Mini Apps</b>Use in-chat Mini Apps for gaming, polls, calendars, shopping lists and more</div>
 
-🔒 [经过审计的端到端加密](help#security-audits)，安全可靠，防御网络和服务器攻击
+<div><b>Secure</b>Video calls, audio calls and messages with audited end-to-end encryption</div>
 
-👉 [自由](https://zh.wikipedia.org/wiki/%E8%87%AA%E7%94%B1%E8%BD%AF%E4%BB%B6)[开源](https://zh.wikipedia.org/wiki/%E5%BC%80%E6%94%BE%E6%BA%90%E4%BB%A3%E7%A0%81)软件，基于[互联网标准](https://github.com/deltachat/deltachat-core-rust/blob/master/standards.md)构建，告别 [xkcd927](https://xkcd.com/927/) 困境 :)
+<div><b>Multi-Device</b>Pick up your conversations where you left off, on any device</div>
+
+<div><b>Sovereign &amp; Open Source</b>Keep your chats on your device, and not in someone else's cloud</div>
+
+<div><b>Decentralized</b>Chat without interruptions across independent relays, built on open standards</div>
+
+</div>

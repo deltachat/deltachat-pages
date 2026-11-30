@@ -3,24 +3,3 @@ title: Merreni Delta Chat-in
 lang: sq
 downloads: true
 ---
-
-Versionet desktop s’kanë nevojë që Delta Chat të jetë i instaluar në një telefon.
-
-## Regjistra Ndryshimesh & Etj. {#changelogs}
-
-- Changelogs: [Desktop](https://github.com/deltachat/deltachat-desktop/blob/main/CHANGELOG.md),
-  [Android](https://deltachat.github.io/deltachat-android/CHANGELOG#delta-chat-android-changelog),
-  [iOS](https://deltachat.github.io/deltachat-ios/CHANGELOG#delta-chat-ios-changelog),
-  [Core](https://github.com/chatmail/core/blob/main/CHANGELOG.md)
-
-- [Klientë Alternativë](https://chatmail.at/clients)
-
-- [Bazë të Dhënash Shërbimesh](https://providers.delta.chat/)
-
-- [Verifikim Shkarkimesh](verify-downloads)
-
-- [Desktop Installation Troubleshooting](https://github.com/deltachat/deltachat-desktop/blob/main/docs/TROUBLESHOOTING.md)
-
-- Montime Paraparje: [Desktop]({% include desktop-previews-url %}),
-  [Android](https://download.delta.chat/android/beta),
-  [iOS Testflight](https://testflight.apple.com/join/uEMc1NxS)

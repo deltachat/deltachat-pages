@@ -22,17 +22,25 @@ ca:
   language: Idioma
 
   download:
-    other: Opcions de baixada per a altres plataformes
-    no_upgrades: Opcions de baixada sense actualitzacions automàtiques
+    other: Altres plataformes
+    no_upgrades: ""
+    no_upgrades_note: ""
     source_code: Codi font
     outdated: desactualitzat
     minimum: Requisits mínims
+    no_phone: ""
     dl_flathub: Baixa de Flathub
     dl_microsoft: Baixa de Microsoft Store
     dl_mac_appstore: Baixa d'Apple Mac AppStore
     dl_appstore: Baixa d'Apple AppStore
     dl_fdroid: Aconsegueix-lo a F-Droid
     gplay: Aconsegueix-lo a Google Play
+    community_packages: ""
+    community_note: ""
+    changelogs: ""
+    verify_downloads: ""
+    copy: ""
+    copied: ""
 
   help:
     offline_hint: "Amb pressa? Pots llegir aquesta ajuda amb tranquil·litat en qualsevol moment dins de l’app, fins i tot sense connexió a Internet."

@@ -13,15 +13,21 @@ lang: es
 </div>
 
 <p style="text-align: center; margin-top: 0!important">
-<a href="https://get.delta.chat" class="download-btn">Descarga « Delta Chat »</a>
+<a href="download" class="download-btn">Get Delta Chat</a>
 </p>
 
-💬 Mensajería instantánea y confiable con soporte para multiples perfiles y dispositivos
+<div class="cards">
 
-⚡️ Regístrese en [servidores de chatmail](https://chatmail.at/relays) seguros e interoperables 
+<div><b>No Phone Number</b>Chat without phone numbers or other private data. Create as many profiles as you like</div>
 
-🥳 Interactivas [aplicaciones de web en un chat](https://webxdc.org/) para jugar y colaborar
+<div><b>Mini Apps</b>Use in-chat Mini Apps for gaming, polls, calendars, shopping lists and more</div>
 
-🔒 [Cifrado de extremo a extremo auditado](help#security-audits) seguro contra ataques a la red y al servidor.
+<div><b>Secure</b>Video calls, audio calls and messages with audited end-to-end encryption</div>
 
-👉 [F](https://en.wikipedia.org/wiki/Free_software)[OSS](https://en.wikipedia.org/wiki/Open-source_software) software, creado con [estándares del Internet](https://github.com/deltachat/deltachat-core-rust/blob/master/standards.md), evitando el problema de [xkcd927](https://xkcd.com/927/) :)
+<div><b>Multi-Device</b>Pick up your conversations where you left off, on any device</div>
+
+<div><b>Sovereign &amp; Open Source</b>Keep your chats on your device, and not in someone else's cloud</div>
+
+<div><b>Decentralized</b>Chat without interruptions across independent relays, built on open standards</div>
+
+</div>

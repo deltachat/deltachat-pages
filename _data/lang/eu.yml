@@ -22,17 +22,25 @@ eu:
   language: Hizkuntza
 
   download:
-    other: Beste plataforma batzuetarako deskarga-aukerak
-    no_upgrades: Eguneratze automatikorik gabeko deskarga-aukerak
+    other: ""
+    no_upgrades: ""
+    no_upgrades_note: ""
     source_code: Iturburu kodea
     outdated: zaharkitua
     minimum: Gutxieneko eskakizunak
+    no_phone: ""
     dl_flathub: Deskargatu Flathub-etik
     dl_microsoft: Deskargatu Microsoft Store-tik
     dl_mac_appstore: Deskargatu Apple Mac App Store-n
     dl_appstore: Deskargatu Apple AppStore-n
     dl_fdroid: Lortu F-Droid-en
     gplay: Lortu Google Play-n
+    community_packages: ""
+    community_note: ""
+    changelogs: ""
+    verify_downloads: ""
+    copy: ""
+    copied: ""
 
   help:
     offline_hint: "Presa al duzu? Laguntza-testu hau lasai irakurri ahal izango duzu edonoiz aplikazioaren barruan, baita internetik gabe ere."

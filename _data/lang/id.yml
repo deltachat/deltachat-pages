@@ -22,17 +22,25 @@ id:
   language: Bahasa
 
   download:
-    other: ""
+    other: Platform lainnya
     no_upgrades: ""
+    no_upgrades_note: ""
     source_code: Source Code
     outdated: ketinggalan jaman
     minimum: ""
+    no_phone: ""
     dl_flathub: Unduh dari Flathub
     dl_microsoft: Unduh dari Microsoft Store
     dl_mac_appstore: Unduh di Apple Mac AppStore
     dl_appstore: unduh di Apple AppStore
     dl_fdroid: Dapatkan di F-Droid
     gplay: Dapatkan di Google Play
+    community_packages: ""
+    community_note: ""
+    changelogs: ""
+    verify_downloads: ""
+    copy: ""
+    copied: ""
 
   help:
     offline_hint: "Terburu-buru? Anda dapat membaca bantuan ini dengan santai kapan saja di dalam aplikasi, juga tanpa internet."

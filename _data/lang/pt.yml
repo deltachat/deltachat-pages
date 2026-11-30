@@ -22,17 +22,25 @@ pt:
   language: Língua
 
   download:
-    other: ""
+    other: Other platforms
     no_upgrades: ""
+    no_upgrades_note: ""
     source_code: Source Code
     outdated: outdated
     minimum: ""
+    no_phone: ""
     dl_flathub: Download from Flathub
     dl_microsoft: Download from Microsoft Store
     dl_mac_appstore: Download on Apple Mac AppStore
     dl_appstore: Download on Apple AppStore
     dl_fdroid: Get it on F-Droid
     gplay: Get it on Google Play
+    community_packages: ""
+    community_note: ""
+    changelogs: ""
+    verify_downloads: ""
+    copy: ""
+    copied: ""
 
   help:
     offline_hint: ""

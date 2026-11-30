@@ -3,24 +3,3 @@ title: Get Delta Chat
 lang: id
 downloads: true
 ---
-
-Versi desktop tidak memerlukan Delta Chat untuk diinstal di ponsel.
-
-## Changelogs & More {#changelogs}
-
-- Changelogs: [Desktop](https://github.com/deltachat/deltachat-desktop/blob/main/CHANGELOG.md),
-  [Android](https://deltachat.github.io/deltachat-android/CHANGELOG#delta-chat-android-changelog),
-  [iOS](https://deltachat.github.io/deltachat-ios/CHANGELOG#delta-chat-ios-changelog),
-  [Core](https://github.com/chatmail/core/blob/main/CHANGELOG.md)
-
-- [Alternative Clients](https://chatmail.at/clients)
-
-- [Provider Database](https://providers.delta.chat/)
-
-- [Verify Downloads](verify-downloads)
-
-- [Desktop Installation Troubleshooting](https://github.com/deltachat/deltachat-desktop/blob/main/docs/TROUBLESHOOTING.md)
-
-- Preview Builds: [Desktop]({% include desktop-previews-url %}),
-  [Android](https://download.delta.chat/android/beta),
-  [iOS Testflight](https://testflight.apple.com/join/uEMc1NxS)

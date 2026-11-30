@@ -22,17 +22,25 @@ sk:
   language: Jazyk
 
   download:
-    other: ""
+    other: Iné platformy
     no_upgrades: ""
+    no_upgrades_note: ""
     source_code: "Zdrojový kód "
     outdated: zastarané
     minimum: ""
+    no_phone: ""
     dl_flathub: Stiahnite si z Flathub
     dl_microsoft: Stiahnite si z Microsoft Store
     dl_mac_appstore: Stiahnite si na Apple Mac AppStore
     dl_appstore: Stiahnite si na Apple App Store
     dl_fdroid: Získajte to na F-Droid
     gplay: Získajte ju v službe Google Play
+    community_packages: ""
+    community_note: ""
+    changelogs: ""
+    verify_downloads: ""
+    copy: ""
+    copied: ""
 
   help:
     offline_hint: ""

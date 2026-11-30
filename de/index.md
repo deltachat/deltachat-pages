@@ -16,12 +16,18 @@ lang: de
 <a href="https://get.delta.chat" class="download-btn">Get Delta Chat</a>
 </p>
 
-💬 Zuverlässiges Instant-Messaging mit Unterstützung für mehrere Profile und mehrere Geräte
+<div class="cards">
 
-⚡️ Bei sicheren und interoperablen [Chatmail Relays](https://chatmail.at/relays) anmelden
+<div><b>Keine Telefonummer</b>Chatte ohne Telefonnummern oder andere private Daten. Erstelle so viele Profile, wie du möchtest</div>
 
-🥳 Interaktive [Web Apps in Chats](https://webxdc.org/) zum Spielen und für die Zusammenarbeit
+<div><b>Mini-Apps</b>Nutze Mini-Apps im Chat für Spiele, Umfragen, Kalender, Einkaufslisten und vieles mehr</div>
 
-🔒 [Geprüfte Ende-zu-Ende-Verschlüsselung](help#security-audits), sicher gegen Netzwerk- und Serverangriffe
+<div><b>Sicher</b>Videoanrufe, Audioanrufe und Nachrichten mit geprüfter End-to-End-Verschlüsselung</div>
 
-👉 [F](https://en.wikipedia.org/wiki/Free_software)[OSS](https://en.wikipedia.org/wiki/Open-source_software)-Software, basierend auf [Internet-Standards](https://github.com/deltachat/deltachat-core-rust/blob/master/standards.md), [xkcd927](https://xkcd.com/927/) vermeidend :)
+<div><b>Multi-Device</b>Setzen Sie Ihre Unterhaltungen auf jedem beliebigen Gerät dort fort, wo Sie aufgehört haben</div>
+
+<div><b>Souverän &amp; Open Source</b>Speichere deine Chats auf deinem Gerät und nicht in der Cloud eines anderen</div>
+
+<div><b>Dezentral</b>Unterbrechungsfreies Chatten über unabhängige Relays, basierend auf offenen Standards</div>
+
+</div>

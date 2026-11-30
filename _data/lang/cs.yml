@@ -22,17 +22,25 @@ cs:
   language: Jazyk
 
   download:
-    other: Možnosti stažení pro další platformy
-    no_upgrades: Možnosti stažení bez automatických aktualizací
+    other: Jíné technologie
+    no_upgrades: ""
+    no_upgrades_note: ""
     source_code: Zdrojový kód
     outdated: zastaralé
     minimum: Minimální požadavky
+    no_phone: ""
     dl_flathub: Stáhnout z Flathubu
     dl_microsoft: Stáhnout z Microsoft Store
     dl_mac_appstore: Stáhnout z AppStore pro Apple Mac
     dl_appstore: Stáhnout z Apple AppStore
     dl_fdroid: Získat z F-Droid
     gplay: Získat z Google Play
+    community_packages: ""
+    community_note: ""
+    changelogs: ""
+    verify_downloads: ""
+    copy: ""
+    copied: ""
 
   help:
     offline_hint: "Spěcháte? Tuto nápovědu si můžete v klidu přečíst kdykoliv přímo v aplikaci, a to i bez internetu."

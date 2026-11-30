@@ -13,15 +13,21 @@ lang: eu
 </div>
 
 <p style="text-align: center; margin-top: 0!important">
-<a href="https://get.delta.chat" class="download-btn">Lortu Delta Chat</a>
+<a href="download" class="download-btn">Get Delta Chat</a>
 </p>
 
-💬 Berehalako mezularitza fidagarria, profil anitzeko eta gailu anitzeko euskarriarekin
+<div class="cards">
 
-⚡️ Eman izena [chatmail errele](https://chatmail.at/relays) seguru eta elkarreragileetan
+<div><b>No Phone Number</b>Chat without phone numbers or other private data. Create as many profiles as you like</div>
 
-🥳 [Txat barruan aplikazio](https://webxdc.org/) interaktiboak, jolasteko eta elkarlanerako
+<div><b>Mini Apps</b>Use in-chat Mini Apps for gaming, polls, calendars, shopping lists and more</div>
 
-🔒 [Muturretik muturrerako zifratze auditatua](help#security-audits); segurua da sarearen edo zerbitzariaren kontrako erasoen aurka
+<div><b>Secure</b>Video calls, audio calls and messages with audited end-to-end encryption</div>
 
-👉 [F](https://eu.wikipedia.org/wiki/Software_libre)[OSS](https://eu.wikipedia.org/wiki/Kode_irekiko_software) softwarea, [Interneteko estandarretan](https://github.com/deltachat/deltachat-core-rust/blob/master/standards.md) oinarritua, [xkcd927](https://xkcd.com/927/) saihestuz :)
+<div><b>Multi-Device</b>Pick up your conversations where you left off, on any device</div>
+
+<div><b>Sovereign &amp; Open Source</b>Keep your chats on your device, and not in someone else's cloud</div>
+
+<div><b>Decentralized</b>Chat without interruptions across independent relays, built on open standards</div>
+
+</div>

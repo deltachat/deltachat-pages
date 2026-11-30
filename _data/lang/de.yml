@@ -22,17 +22,25 @@ de:
   language: Sprache
 
   download:
-    other: Download-Optionen für andere Plattformen
+    other: Andere Plattformen
     no_upgrades: Downloads ohne automatische Updates
+    no_upgrades_note: "Von den folgenden Download-Optionen wird abgeraten, da sie keine automatischen Updates bieten"
     source_code: Quellcode
     outdated: veraltet
     minimum: Systemanforderungen
+    no_phone: Funktioniert ohne ein Telefon.
     dl_flathub: Download von Flathub
     dl_microsoft: Download aus dem Microsoft Store
     dl_mac_appstore: Download aus dem Apple Mac AppStore
     dl_appstore: Download aus dem Apple AppStore
     dl_fdroid: Beziehe es auf F-Droid
     gplay: Beziehe es auf Google Play
+    community_packages: Community-Pakete
+    community_note: Vielen Dank an die Linux-Distributionen und die Community für diese Pakete! Updates können etwas länger dauern
+    changelogs: Änderungsprotokolle
+    verify_downloads: Downloads verifizieren
+    copy: Kopieren
+    copied: Kopiert
 
   help:
     offline_hint: "In Eile? Du kannst diese Hilfe jederzeit entspannt in der App lesen, auch ohne Internet."

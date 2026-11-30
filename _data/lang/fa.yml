@@ -22,17 +22,25 @@ fa:
   language: زبان
 
   download:
-    other: گزینه‌های دریافت برای سکوهای دیگر
-    no_upgrades: گزینه‌های دریافت بدون به‌روزرسانی خودکار
+    other: بستر‌های دیگر
+    no_upgrades: ""
+    no_upgrades_note: ""
     source_code: کد منبع
     outdated: منقضی شده
     minimum: پیش‌نیازها
+    no_phone: ""
     dl_flathub: بارگیری از فلت‌هاب
     dl_microsoft: بارگیری از فروشگاه مایکروسافت
     dl_mac_appstore: بارگیری از فروشگاه نرم‌افزاری مک اپل
     dl_appstore: بارگیری از فروشگاه نرم‌افزاری اپل
     dl_fdroid: دریافت از اف‌دروید
     gplay: دریافت از پلی گوگل
+    community_packages: ""
+    community_note: ""
+    changelogs: ""
+    verify_downloads: ""
+    copy: ""
+    copied: ""
 
   help:
     offline_hint: عجله دارید؟ می‌توانید این راهنما را در خود برنامه هر زمان حتی بدون اینترنت بخوانید.

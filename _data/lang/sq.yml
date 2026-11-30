@@ -22,17 +22,25 @@ sq:
   language: Gjuhë
 
   download:
-    other: Mundësi shkarkimi për platforma të tjera
-    no_upgrades: Mundësi shkarkimi pa përditësime automatike
+    other: Platforma të tjera
+    no_upgrades: ""
+    no_upgrades_note: ""
     source_code: Kod Burim
     outdated: e vjetruar
     minimum: Domosdoshmëri minuimum
+    no_phone: ""
     dl_flathub: Shkarkojeni nga Flathub
     dl_microsoft: Shkarkojeni nga Microsoft Store
     dl_mac_appstore: Shkarkojeni nga Apple Mac AppStore
     dl_appstore: Shkarkojeni nga Apple AppStore
     dl_fdroid: Merreni nga F-Droid
     gplay: Merreni në Google Play
+    community_packages: ""
+    community_note: ""
+    changelogs: ""
+    verify_downloads: ""
+    copy: ""
+    copied: ""
 
   help:
     offline_hint: "Jeni me ngut? Mund të lexoni këtë ndihmë me qetësi kurdo që të jetë, brenda aplikacionit, edhe pa internet."

@@ -25,17 +25,8 @@ lang: zh_CN
 - [Delta Chat iOS 版问题](https://github.com/deltachat/deltachat-ios/issues)
 - [Rust 核心库 + Python 绑定问题](https://github.com/deltachat/deltachat-core-rust/issues)
 
-# 第三方沟通渠道
+# Become a Tester
 
-- 英语 Delta Chat 社区群组，你可以加入该群组：
-
-- [PixelSocial]({% include dc-community-url %}) an anonymous
-  social network inside Delta Chat.
-
-- 一个 [Lemmy 社区](https://lemmy.zip/c/delta_chat)
-你可以通过在你的联邦宇宙 (Fediverse) 应用的搜索栏中输入 `!delta_chat@lemmy.zip` 来关注它。
-
-- 一个 [DeltaChat subreddit](https://old.reddit.com/r/DeltaChat/)。
-
-If you know of, or setup yourself, additional channels,
-please let us know (see Channels and repositories above).
+- 预览版本：[桌面版]({% include desktop-previews-url %})、
+  [Android](https://download.delta.chat/android/beta)、
+  [iOS 测试版](https://testflight.apple.com/join/uEMc1NxS)

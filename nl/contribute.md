@@ -27,19 +27,8 @@ Als je wilt meepraten in de Delta Chat-gemeenschap, neem dan onze [gemeenschapsr
 - [Delta Chat voor iOS-problemen](https://github.com/deltachat/deltachat-ios/issues)
 - [Rust-kernbibliotheek- en Python Bindings-problemen](https://github.com/deltachat/deltachat-core-rust/issues)
 
-# Externe communicatiekanalen
+# Become a Tester
 
-Hieronder volgt een lijst met Delta Chat-kanalen die door anderen worden beheerd.
-Het zou kunnen dat zij zich niet aan onze [gemeenschapsstandaarden](community-standards) houden.
-
-- [PixelSocial]({% include dc-community-url %}) een anoniem
-  sociaal netwerk binnen Delta Chat.
-
-- Een [Lemmy-gemeenschap](https://lemmy.zip/c/delta_chat)
-  die je kunt volgen door `!delta_chat@lemmy.zip` 
-  in het zoekveld van je fediverse-app in te voeren.
-
-- Een [DeltaChat-subreddit](https://old.reddit.com/r/DeltaChat/).
-
-Als je andere kanalen kent of zelf iets hebt opgezet,
-laat het ons dan weten. Ga hiervoor naar ‘Kanalen en repo's’.
+- Vooraf vrijgegeven versies: [Computer]({% include desktop-previews-url %}),
+  [Android](https://download.delta.chat/android/beta),
+  [iOS](https://testflight.apple.com/join/uEMc1NxS)

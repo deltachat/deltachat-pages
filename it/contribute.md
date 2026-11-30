@@ -27,19 +27,8 @@ il codice delle applicazioni DeltaChat e di questo sito web.
 - [Problemi con Delta Chat iOS](https://github.com/deltachat/deltachat-ios/issues)
 - [Problemi con la libreria Rust Core + i collegamenti Python](https://github.com/deltachat/deltachat-core-rust/issues)
 
-# Canali di comunicazione di terze parti
+# Become a Tester
 
-I seguenti canali di comunicazione relativi a Delta Chat sono gestiti da terze parti
-che possono o meno seguire i nostri [Standard Comunitari](standard-comunitari):
-
-- [PixelSocial]({% include dc-community-url %}) un social network
-  anonimo, dentro Delta Chat.
-
-- Una [comunità Lemmy](https://lemmy.zip/c/delta_chat)
-che puoi seguire inserendo `!delta_chat@lemmy.zip`
-nel campo di ricerca della tua app fediverse.
-
-- Un [subreddit DeltaChat](https://old.reddit.com/r/DeltaChat/).
-
-Se conosci o hai configurato altri canali,
-faccelo sapere (vedi Canali e repository sopra).
+- Build Anteprima: [Desktop]({% include desktop-previews-url %}),
+[Android](https://download.delta.chat/android/beta),
+[Testflight iOS](https://testflight.apple.com/join/uEMc1NxS)

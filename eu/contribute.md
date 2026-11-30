@@ -25,14 +25,8 @@ Delta Chat-en inguruko komunitate-elkarreraginetarako, irakurri, mesedez, gure [
 - [Delta Chat iOS arazoak](https://github.com/deltachat/deltachat-ios/issues)
 - [Rust Core liburutegia + Python Bindings arazoak](https://github.com/deltachat/deltachat-core-rust/issues)
 
-# Hirugarrenen komunikazio-kanalak
+# Become a Tester
 
-Delta Chat-i lotutako ondorengo komunikazio-kanalak hirugarren pertsonek kudeatzen dituzte; baliteke kanal horiek gure [Komunitate-arauak](community-standards) betetzea edo ez:
-
-- [PixelSocial]({% include dc-community-url %}) sare sozial anonimo bat Delta Chat barruan.
-
-- [Lemmy komunitatea](https://lemmy.zip/c/delta_chat) jarraitu ahal izateko, idatzi !delta_chat@lemmy.zip zure fedibertsoko aplikazioaren bilaketa-eremuan.
-
-- [DeltaChat subreddit](https://old.reddit.com/r/DeltaChat/) bat.
-
-Kanal gehiagoren berri baduzu, edo zuk zeuk bat sortu baduzu, jakinarazi iezaguzu (ikus goiko "Kanalak eta biltegiak" atala).
+- Aurreikuspen-bertsioak (Beta): [Mahaigaina]({% include desktop-previews-url %}),
+  [Android](https://download.delta.chat/android/beta),
+  [iOS Testflight](https://testflight.apple.com/join/uEMc1NxS)

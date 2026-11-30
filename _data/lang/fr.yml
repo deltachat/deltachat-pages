@@ -22,17 +22,25 @@ fr:
   language: Langue
 
   download:
-    other: Options de téléchargement pour les autres plate-formes
-    no_upgrades: Options de téléchargement sans mises à jour automatiques
+    other: Autres plateformes
+    no_upgrades: ""
+    no_upgrades_note: ""
     source_code: Code source
     outdated: dépassé
     minimum: Prérequis minimum
+    no_phone: ""
     dl_flathub: Télécharger depuis Flathub
     dl_microsoft: Télécharger depuis Microsoft Store
     dl_mac_appstore: Télécharger depuis l'Apple Mac Appstore
     dl_appstore: Télécharger depuis l'Apple AppStore
     dl_fdroid: Obtenez-le sur F-Droid
     gplay: Obtenez-le sur Google Play
+    community_packages: ""
+    community_note: ""
+    changelogs: ""
+    verify_downloads: ""
+    copy: ""
+    copied: ""
 
   help:
     offline_hint: "Vous n'avez pas le temps ? Vous pouvez lire la rubrique d'aide dès que vous aurez un peu de tranquillité, puisqu'elle reste accessible sur votre application à tout moment et sans connexion internet."

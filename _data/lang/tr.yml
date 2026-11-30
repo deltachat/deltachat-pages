@@ -22,17 +22,25 @@ tr:
   language: Dil
 
   download:
-    other: ""
+    other: Diğer platformlar
     no_upgrades: ""
+    no_upgrades_note: ""
     source_code: Kaynak Kodu
     outdated: eski
     minimum: ""
+    no_phone: ""
     dl_flathub: Flathub'dan indir
     dl_microsoft: Microsoft Store'dan indir
     dl_mac_appstore: Apple Mac App Store'dan indir
     dl_appstore: Apple App Store'dan indir
     dl_fdroid: F-Droid'den indir
     gplay: Google Play'den alın
+    community_packages: ""
+    community_note: ""
+    changelogs: ""
+    verify_downloads: ""
+    copy: ""
+    copied: ""
 
   help:
     offline_hint: ""

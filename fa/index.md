@@ -13,15 +13,21 @@ lang: fa
 </div>
 
 <p style="text-align: center; margin-top: 0!important">
-<a href="https://get.delta.chat" class="download-btn">Get Delta Chat</a>
+<a href="download" class="download-btn">Get Delta Chat</a>
 </p>
 
-💬 پیام‌رسان فوری قابل اتکا با پشتیبانی از چند دستگاه و نمایه
+<div class="cards">
 
-⚡️ در [رله‌های امن گپ‌نامه](https://chatmail.at/relays) که با یک دیگر تعامل دارند ثبت‌نام کنید
+<div><b>No Phone Number</b>Chat without phone numbers or other private data. Create as many profiles as you like</div>
 
-🥳 [مینی برنامه‌های تعاملی تحت وب](https://webxdc.org/) در چت برای بازی کردن و همکاری
+<div><b>Mini Apps</b>Use in-chat Mini Apps for gaming, polls, calendars, shopping lists and more</div>
 
-🔒 [رمزنگاری سراسری بررسی شده از لحاظ فنی](help#security-audits) که در مقابل حمله‌های شبکه و کارساز امن است.
+<div><b>Secure</b>Video calls, audio calls and messages with audited end-to-end encryption</div>
 
-👈 نرم‌افزار [آزاد](https://fa.wikipedia.org/wiki/نرم‌افزار_آزاد) و [متن‌باز](https://fa.wikipedia.org/wiki/نرم‌افزار_متن‌باز) که بر روی [استاندارد‌های اینترنت](https://github.com/deltachat/deltachat-core-rust/blob/master/standards.md) ساخته شده تا از [xkcd927](https://xkcd.com/927/) جلوگیری کند :)
+<div><b>Multi-Device</b>Pick up your conversations where you left off, on any device</div>
+
+<div><b>Sovereign &amp; Open Source</b>Keep your chats on your device, and not in someone else's cloud</div>
+
+<div><b>Decentralized</b>Chat without interruptions across independent relays, built on open standards</div>
+
+</div>

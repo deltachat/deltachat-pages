@@ -13,15 +13,21 @@ lang: uk
 </div>
 
 <p style="text-align: center; margin-top: 0!important">
-<a href="https://get.delta.chat" class="download-btn">Get Delta Chat</a>
+<a href="download" class="download-btn">Get Delta Chat</a>
 </p>
 
-💬 Надійний обмін миттєвими повідомленнями з підтримкою декількох профілів та пристроїв
+<div class="cards">
 
-⚡️ Підключіться до безпечних та інтероперабельні [chatmail серверів](https://chatmail.at/relays)
+<div><b>No Phone Number</b>Chat without phone numbers or other private data. Create as many profiles as you like</div>
 
-🥳 Інтерактивні [веб-застосунки у чатах](https://webxdc.org/) для ігор та співпраці
+<div><b>Mini Apps</b>Use in-chat Mini Apps for gaming, polls, calendars, shopping lists and more</div>
 
-🔒 [Перевірене наскрізне шифрування](help#security-audits) захищене від мережевих та серверних атак
+<div><b>Secure</b>Video calls, audio calls and messages with audited end-to-end encryption</div>
 
-👉 [F](https://en.wikipedia.org/wiki/Free_software)[OSS](https://en.wikipedia.org/wiki/Open-source_software) програмне забезпечення, побудоване на [інтернет-стандартах](https://github.com/chatmail/core/blob/main/standards.md), уникаючи [xkcd927](https://xkcd.com/927/) :)
+<div><b>Multi-Device</b>Pick up your conversations where you left off, on any device</div>
+
+<div><b>Sovereign &amp; Open Source</b>Keep your chats on your device, and not in someone else's cloud</div>
+
+<div><b>Decentralized</b>Chat without interruptions across independent relays, built on open standards</div>
+
+</div>
