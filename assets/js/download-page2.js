@@ -68,9 +68,9 @@ function addCopyButtons() {
     });
 }
 
-// close an open install popup when tapping outside
+// close an open popup when tapping outside
 document.addEventListener('click', function (e) {
-    document.querySelectorAll('details.install[open]').forEach(function (d) {
+    document.querySelectorAll('details.install[open], details.changelogs[open]').forEach(function (d) {
         if (!d.contains(e.target)) d.open = false;
     });
 });

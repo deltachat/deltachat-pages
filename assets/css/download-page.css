@@ -120,8 +120,31 @@ details.noupgrades .descr {
   padding-left: 2em;
 }
 
-/* "Changelogs & More" list below the boxes, without dots and indent */
-div.download-content ~ ul {
+/* "Changelogs | Verify Downloads" line, changelogs open as a popup */
+div.download-content .more {
+  margin-top: 2em;
+}
+div.download-content details.changelogs {
+  display: inline-block;
+  position: relative;
+}
+div.download-content details.changelogs summary {
+  color: #1e6bb8;
+  cursor: pointer;
   list-style: none;
-  padding-left: 0;
+}
+div.download-content details.changelogs summary::-webkit-details-marker {
+  display: none;
+}
+div.download-content details.changelogs > div {
+  position: absolute;
+  left: 0;
+  z-index: 1;
+  display: grid;
+  gap: 0.3em;
+  padding: 0.8em 1em;
+  background: #fff;
+  border: 1px solid #BBB;
+  border-radius: 5px;
+  white-space: nowrap;
 }
