@@ -104,6 +104,9 @@ div.download-content button.copy-btn:hover {
   background: #ddd;
 }
 
+#boxes-summary[hidden] {
+  display: none; /* the attribute "hidden" applied to <summary> is ignored by browsers as Safari in 2026 */
+}
 #boxes-summary {
   margin-top: 3em;
   font-weight: bold;
