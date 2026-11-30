@@ -105,7 +105,8 @@ div.download-content button.copy-btn:hover {
 }
 
 #boxes-summary {
-  margin-top: 2em;
+  margin-top: 3em;
+  margin-bottom: 2em;
   font-weight: bold;
   cursor: pointer;
 }
