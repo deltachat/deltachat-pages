@@ -367,7 +367,7 @@ sup[role=doc-noteref]:after {
 }
 
 @media print {
-  header, footer, #load-comment, #comments-hint, .deltachat-banner {
+  header, footer, #load-comment, #comments-hint {
     display: none !important;
   }
 }
