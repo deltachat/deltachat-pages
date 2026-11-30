@@ -34,6 +34,9 @@ div.download-content details.install summary {
   border-radius: 5px;
   line-height: 1.23;
   min-width: 160px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
 }
 div.download-content div.box div.buttons a.img-badge {
   display: flex;
@@ -54,15 +57,13 @@ div.download-content div.box div.descr {
 }
 /* install buttons, the command opens as a popup below the buttons */
 div.download-content details.install summary {
-  display: flex;
-  align-items: center;
-  gap: 8px;
   list-style: none;
   cursor: pointer;
 }
 div.download-content details.install summary::-webkit-details-marker {
   display: none;
 }
+div.download-content div.box div.buttons a:not(.img-badge) img,
 div.download-content details.install summary img {
   display: block;
 }
