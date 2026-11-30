@@ -68,16 +68,15 @@
                 <a href="https://apps.apple.com/us/app/delta-chat-desktop/id1462750497" class="img-badge">
                     <img src="../assets/badges/mac-appstore.svg" alt="{%if tx.download.dl_mac_appstore != ""%}{{ tx.download.dl_mac_appstore }}{%else%}{{ txEn.download.dl_mac_appstore }}{%endif%}" width=187 height=48 />
                 </a>
-                <a href="https://formulae.brew.sh/cask/deltachat"><small>Install with</small>Homebrew</a>
+                <details class="install" name="install">
+                    <summary><img src="../assets/badges/homebrew.webp" alt="" width=28 height=28 /><span><small>Get with</small>Homebrew</span></summary>
+                    <div><pre>brew install --cask deltachat</pre></div>
+                </details>
             </div>
             <div class="descr">
                 {{ tx.download.no_phone | default: txEn.download.no_phone }}
                 {%if tx.download.minimum != ""%}{{ tx.download.minimum }}{%else%}{{ txEn.download.minimum }}{%endif%}:
                 macOS 12.0 Monterey
-            </div>
-            <div class="install-command">
-                <span>Homebrew</span>
-                <pre>brew install --cask deltachat</pre>
             </div>
             <details class="noupgrades">
                 <summary>
@@ -96,15 +95,15 @@
                 <a href="https://apps.microsoft.com/detail/9pjtxx7hn3pk" class="img-badge">
                     <img src="../assets/badges/microsoft.svg" alt="{%if tx.download.dl_microsoft != ""%}{{ tx.download.dl_microsoft }}{%else%}{{ txEn.download.dl_microsoft }}{%endif%}" width=133 height=48 />
                 </a>
+                <details class="install" name="install">
+                    <summary><img src="../assets/badges/winget.webp" alt="" width=28 height=28 /><span><small>Get with</small>Winget</span></summary>
+                    <div><pre>winget install 9PJTXX7HN3PK</pre></div>
+                </details>
             </div>
             <div class="descr">
                 {{ tx.download.no_phone | default: txEn.download.no_phone }}
                 {%if tx.download.minimum != ""%}{{ tx.download.minimum }}{%else%}{{ txEn.download.minimum }}{%endif%}:
                 Windows 10
-            </div>
-            <div class="install-command">
-                <span>Winget</span>
-                <pre>winget install 9PJTXX7HN3PK</pre>
             </div>
             <details class="noupgrades">
                 <summary>
@@ -125,20 +124,13 @@
                         <img src="../assets/badges/flathub.svg" alt="{{ tx.download.dl_flathub | default: txEn.download.dl_flathub }}" width=144 height=48 />
                     </picture>
                 </a>
-            </div>
-            <div class="descr">
-                {{ tx.download.no_phone | default: txEn.download.no_phone }}
-                {{ tx.download.minimum | default: txEn.download.minimum }}:
-                Ubuntu 18.04, Fedora 29, Debian 10 and compatible
-            </div>
-
-            <div class="install-command">
-                <span>Flatpak</span>
-                <pre>flatpak install flathub chat.delta.desktop</pre>
-            </div>
-            <div class="install-command">
-                <span>Debian &amp; Ubuntu</span>
-<pre>sudo mkdir -p /etc/apt/keyrings
+                <details class="install" name="install">
+                    <summary><img src="../assets/badges/flatpak.webp" alt="" width=28 height=28 /><span><small>Get with</small>Flatpak</span></summary>
+                    <div><pre>flatpak install flathub chat.delta.desktop</pre></div>
+                </details>
+                <details class="install" name="install">
+                    <summary><img src="../assets/badges/debian.webp" alt="" width=28 height=28 /><span><small>Get for</small>Debian &amp; Ubuntu</span></summary>
+                    <div><pre>sudo mkdir -p /etc/apt/keyrings
 curl -fsSL https://delta.chat/assets/deltachat_certificate.asc.txt | sudo tee /etc/apt/keyrings/deltachat.asc &gt; /dev/null
 sudo tee /etc/apt/sources.list.d/deltachat-desktop.sources &gt; /dev/null &lt;&lt;'EOF'
 Types: deb
@@ -148,7 +140,13 @@ Components: main
 Architectures: amd64 arm64
 Signed-By: /etc/apt/keyrings/deltachat.asc
 EOF
-sudo apt update &amp;&amp; sudo apt install deltachat-desktop</pre>
+sudo apt update &amp;&amp; sudo apt install deltachat-desktop</pre></div>
+                </details>
+            </div>
+            <div class="descr">
+                {{ tx.download.no_phone | default: txEn.download.no_phone }}
+                {{ tx.download.minimum | default: txEn.download.minimum }}:
+                Ubuntu 18.04, Fedora 29, Debian 10 and compatible
             </div>
             <details class="noupgrades">
                 <summary>
@@ -171,21 +169,23 @@ sudo apt update &amp;&amp; sudo apt install deltachat-desktop</pre>
 
             <h1>{{ tx.download.community_packages | default: txEn.download.community_packages }}</h1>
             <div class="descr">{{ tx.download.community_note | default: txEn.download.community_note }}</div>
-            <div class="install-command">
-                <span>Arch Linux</span>
-                <pre>sudo pacman -S deltachat-desktop</pre>
-            </div>
-            <div class="install-command">
-                <span>Nix</span>
-                <pre>nix-env -f "&lt;nixpkgs&gt;" -iA deltachat-desktop</pre>
-            </div>
-            <div class="install-command">
-                <span>Snap</span>
-                <pre>sudo snap install deltachat-desktop</pre>
-            </div>
-            <div class="install-command">
-                <span>FreeBSD</span>
-                <pre>pkg install deltachat-desktop</pre>
+            <div class="buttons">
+                <details class="install" name="install">
+                    <summary><img src="../assets/badges/archlinux.webp" alt="" width=28 height=28 /><span><small>Get for</small>Arch Linux</span></summary>
+                    <div><pre>sudo pacman -S deltachat-desktop</pre></div>
+                </details>
+                <details class="install" name="install">
+                    <summary><img src="../assets/badges/nixos.webp" alt="" width=28 height=28 /><span><small>Get with</small>Nix</span></summary>
+                    <div><pre>nix-env -f "&lt;nixpkgs&gt;" -iA deltachat-desktop</pre></div>
+                </details>
+                <details class="install" name="install">
+                    <summary><img src="../assets/badges/snapcraft.webp" alt="" width=28 height=28 /><span><small>Get with</small>Snap</span></summary>
+                    <div><pre>sudo snap install deltachat-desktop</pre></div>
+                </details>
+                <details class="install" name="install">
+                    <summary><img src="../assets/badges/freebsd.webp" alt="" width=28 height=28 /><span><small>Get for</small>FreeBSD</span></summary>
+                    <div><pre>pkg install deltachat-desktop</pre></div>
+                </details>
             </div>
             <div class="descr">
                 <a href="https://git.chaotic.ninja/shinyoukai/deltachat-overlay#usage">Gentoo overlay</a><br />
