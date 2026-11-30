@@ -1,66 +1,36 @@
-/*! normalize.css v8.0.1 | MIT License | github.com/necolas/normalize.css */
-/* Document
-   ========================================================================== */
-/**
- * 1. Correct the line height in all browsers.
- * 2. Prevent adjustments of font size after orientation changes in iOS.
- */
+
+/* normalize.css v8.0.1 | MIT License | github.com/necolas/normalize.css
+*******************************************************************************/
+
 html {
-  line-height: 1.15; /* 1 */
-  -webkit-text-size-adjust: 100%; /* 2 */
+  line-height: 1.15;
+  -webkit-text-size-adjust: 100%;
 }
 
-/* Grouping content
-   ========================================================================== */
-/**
- * 1. Correct the inheritance and scaling of font size in all browsers.
- * 2. Correct the odd `em` font sizing in all browsers.
- */
 pre {
-  font-family: monospace, monospace; /* 1 */
-  font-size: 1em; /* 2 */
+  font-family: monospace, monospace;
+  font-size: 1em;
 }
 
-/* Text-level semantics
-   ========================================================================== */
-/**
- * 1. Remove the bottom border in Chrome 57-
- * 2. Add the correct text decoration in Chrome, Edge, Opera, and Safari.
- */
 abbr[title] {
-  border-bottom: none; /* 1 */
-  text-decoration: underline; /* 2 */
-  text-decoration: underline dotted; /* 2 */
+  border-bottom: none;
+  text-decoration: underline;
+  text-decoration: underline dotted;
 }
 
-/**
- * Add the correct font weight in Chrome, Edge, and Safari.
- */
-b,
-strong {
+b, strong {
   font-weight: bolder;
 }
 
-/**
- * 1. Correct the inheritance and scaling of font size in all browsers.
- * 2. Correct the odd `em` font sizing in all browsers.
- */
 code {
-  font-family: monospace, monospace; /* 1 */
-  font-size: 1em; /* 2 */
+  font-family: monospace, monospace;
+  font-size: 1em;
 }
 
-/**
- * Add the correct font size in all browsers.
- */
 small {
   font-size: 80%;
 }
 
-/**
- * Prevent `sup` elements from affecting the line height in
- * all browsers.
- */
 sup {
   font-size: 75%;
   line-height: 0;
@@ -72,24 +42,19 @@ sup {
   top: -0.5em;
 }
 
-/* Interactive
-   ========================================================================== */
-/*
- * Add the correct display in Edge and Firefox.
- */
 details {
   display: block;
 }
 
-/*
- * Add the correct display in all browsers.
- */
 summary {
   display: list-item;
 }
 
-/* rough layout: mobile first 
+
+
+/* basic layout: mobile first
 *******************************************************************************/
+
 body, nav ul, nav ul li {
   margin: 0;
   padding: 0;
@@ -193,8 +158,10 @@ footer a, footer a:visited {
   margin-bottom: 0.3em;
 }
 
-/* rough layout: desktop second 
+
+/* basic layout: desktop second
 *******************************************************************************/
+
 @media only screen and (min-width: 640px) {
   nav {
     padding: 10px 0;
@@ -227,9 +194,12 @@ footer a, footer a:visited {
     padding: 2em;
   }
 }
+
+
+
 /* colors etc. 
 *******************************************************************************/
-/*space between content elements*/
+
 main p, main ul, ol, h1, h2 {
   margin: 1em 0;
 }
@@ -243,7 +213,6 @@ p.blogdate {
   font-style: italic;
 }
 
-/*colors*/
 body {
   font-family: Arial, Verdana, Helvetica, sans-serif;
   line-height: 1.5;
@@ -402,6 +371,12 @@ sup[role=doc-noteref]:after {
     display: none !important;
   }
 }
+
+
+
+/* download page
+*******************************************************************************/
+
 div.download-content {
   margin-bottom: 2em;
   /* same space above all headlines, except for the recommended os on top */
