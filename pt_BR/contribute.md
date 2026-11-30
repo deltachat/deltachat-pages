@@ -26,14 +26,8 @@ Para as interações da comunidade em torno do Delta Chat, leia as nossas [Norma
 - [Issues do Delta Chat no iOS](https://github.com/deltachat/deltachat-ios/issues)
 - [Issues da Biblioteca Principal Rust + Bindings Python](https://github.com/deltachat/deltachat-core-rust/issues)
 
-# Canais de comunicação de terceiros 
+# Become a Tester
 
-Os seguintes canais de comunicação relacionados ao Delta Chat são administrados por terceiros que podem ou não seguir nossas [Normas da Comunidade](community-standards): 
-
-- [PixelSocial]({% include dc-community-url %}) uma rede social  anônima dentro do Delta Chat.
-
-- Uma [comunidade no Lemmy](https://lemmy.zip/c/delta_chat)  que você pode seguir colocando `!delta_chat@lemmy.zip`   na caixa de pesquisa do seu aplicativo do fediverso.
-
-- Um [subreddit do DeltaChat](https://old.reddit.com/r/DeltaChat/).
-
-Se você conhece, ou criou por si mesmo, canais adicionais, por favor nos avise (consulte os Canais e repositórios acima).
+- Versões de teste: [Desktop]({% include desktop-previews-url %}),
+  [Android](https://download.delta.chat/android/beta),
+  [iOS Testflight](https://testflight.apple.com/join/uEMc1NxS)

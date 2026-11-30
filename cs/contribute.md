@@ -27,19 +27,8 @@ diskuzi o funkcích a pro získání podpory.
 - [Problémy s Delta Chat iOS](https://github.com/deltachat/deltachat-ios/issues)
 - [Problémy s Rust Core Library + Python Bindings](https://github.com/chatmail/core/issues)
 
-# Komunikační kanály třetích stran
+# Become a Tester
 
-Následující komunikační kanály ohledně Delta Chatu jsou provozovány třetími stranami,
-které se mohou, ale nemusí řídit našimi [Standardy komunity](community-standards):
-
-- [PixelSocial]({% include dc-community-url %}) an anonymous
-  social network inside Delta Chat.
-
-- [Komunita na Lemmy](https://lemmy.zip/c/delta_chat)
-  kterou můžete sledovat zadáním `!delta_chat@lemmy.zip`
-  do vyhledávacího pole vaší fediverse aplikace.
-
-- [Subreddit](https://old.reddit.com/r/DeltaChat/).
-
-If you know of, or setup yourself, additional channels,
-please let us know (see Channels and repositories above).
+- Testovací vydání: [PC]({% include desktop-previews-url %}),
+  [Android](https://download.delta.chat/android/beta),
+  [iOS Testflight](https://testflight.apple.com/join/uEMc1NxS)

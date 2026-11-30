@@ -13,16 +13,21 @@ lang: nl
 </div>
 
 <p style="text-align: center; margin-top: 0!important">
-<a href="https://get.delta.chat" class="download-btn">Download Delta Chat</a>
+<a href="download" class="download-btn">Get Delta Chat</a>
 </p>
 
-💬 Betrouwbare communicatie met ondersteuning voor meerdere accounts en apparaten
+<div class="cards">
 
-⚡️ Registreer een account op beveiligde, overal te gebruiken [chatmail-relays](https://chatmail.at/relays)
+<div><b>No Phone Number</b>Chat without phone numbers or other private data. Create as many profiles as you like</div>
 
-🥳 Geniet van interactieve gesprekken met behulp van [webapps](https://webxdc.org/), bijvoorbeeld samen werken of gamen
+<div><b>Mini Apps</b>Use in-chat Mini Apps for gaming, polls, calendars, shopping lists and more</div>
 
-🔒 [Door onderzoek bewezen eind-tot-eindversleuteling](help#security-audits), waardoor je beschermd bent tegen netwerk- en serveraanvallen
+<div><b>Secure</b>Video calls, audio calls and messages with audited end-to-end encryption</div>
 
-👉 [Opensource-](https://nl.wikipedia.org/wiki/Opensourcesoftware)
-en [vrije software](https://nl.wikipedia.org/wiki/Vrije_software), gebouwd op [internetstandaarden](https://github.com/deltachat/deltachat-core-rust/blob/master/standards.md), dus geen last van [xkcd927](https://xkcd.com/927/). :)
+<div><b>Multi-Device</b>Pick up your conversations where you left off, on any device</div>
+
+<div><b>Sovereign &amp; Open Source</b>Keep your chats on your device, and not in someone else's cloud</div>
+
+<div><b>Decentralized</b>Chat without interruptions across independent relays, built on open standards</div>
+
+</div>

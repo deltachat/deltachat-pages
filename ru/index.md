@@ -13,15 +13,21 @@ lang: ru
 </div>
 
 <p style="text-align: center; margin-top: 0!important">
-<a href="https://get.delta.chat" class="download-btn">Загрузить Delta Chat</a>
+<a href="download" class="download-btn">Get Delta Chat</a>
 </p>
 
-💬 Надёжная и безопасная система обмена сообщениями с поддержкой многопрофильности и различных устройств
+<div class="cards">
 
-⚡️ Зарегистрируйтесь, чтобы использовать безопасные и совместимые [релеи chatmail](https://chatmail.at/relays)
+<div><b>No Phone Number</b>Chat without phone numbers or other private data. Create as many profiles as you like</div>
 
-🥳 Интерактивные [веб-приложения в чатах](https://webxdc.org/) для игр и совместной работы
+<div><b>Mini Apps</b>Use in-chat Mini Apps for gaming, polls, calendars, shopping lists and more</div>
 
-🔒 [Проверенное сквозное шифрование](help#security-audits) - защищённость от сетевых и серверных атак
+<div><b>Secure</b>Video calls, audio calls and messages with audited end-to-end encryption</div>
 
-👉 [Свободное ](https://en.wikipedia.org/wiki/Free_software)[ПО с открытым исходным кодом](https://en.wikipedia.org/wiki/Open-source_software), базирующееся на [интернет-стандартах](https://github.com/chatmail/core/blob/main/standards.md) и избегающее [xkcd927](https://xkcd.com/927/) :)
+<div><b>Multi-Device</b>Pick up your conversations where you left off, on any device</div>
+
+<div><b>Sovereign &amp; Open Source</b>Keep your chats on your device, and not in someone else's cloud</div>
+
+<div><b>Decentralized</b>Chat without interruptions across independent relays, built on open standards</div>
+
+</div>

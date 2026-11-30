@@ -25,15 +25,6 @@ Aby zapoznać się z interakcjami społeczności wokół Delta Chat, przeczytaj 
 - [Problemy z Delta Chat iOS](https://github.com/deltachat/deltachat-ios/issues)
 - [Problemy z Core Library + Python Bindings](https://github.com/chatmail/core/issues)
 
-# Kanały komunikacji stron trzecich
+# Become a Tester
 
-Następujące kanały komunikacji związane z Delta Chat są prowadzone przez strony trzecie, które mogą, ale nie muszą, przestrzegać naszych [Standardów społeczności](community-standards):
-
-- [PixelSocial]({% include dc-community-url %}) anonimowa
-sieć społecznościowa w Delta Chat.
-
-- [Społeczność Lemmy](https://lemmy.zip/c/delta_chat), którą możesz śledzić, wpisując `!delta_chat@lemmy.zip` w polu wyszukiwania swojej aplikacji fediverse.
-
-- [Subreddit DeltaChat](https://old.reddit.com/r/DeltaChat/).
-
-Jeśli znasz dodatkowe kanały lub je skonfigurowałeś, daj nam znać (zobacz kanały i repozytoria powyżej).
+- Wersje zapoznawcze: [Desktop]({% include desktop-previews-url %}),  [Android](https://download.delta.chat/android/beta),  [iOS Testflight](https://testflight.apple.com/join/uEMc1NxS)

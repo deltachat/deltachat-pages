@@ -26,14 +26,6 @@ lang: uk
 - [Проблеми з Delta Chat на iOS](https://github.com/deltachat/deltachat-ios/issues)
 - [Проблеми з бібліотекою Rust Core Library + Python Bindings](https://github.com/deltachat/deltachat-core-rust/issues)
 
-# Сторонні канали зв'язку
+# Become a Tester
 
-Наступні канали зв'язку, пов'язані із Delta Chat, управляються третіми сторонами, які можуть чи не можуть дотримуватися наших [Стандартів спільноти](community-standards):
-
-- [PixelSocial]({% include dc-community-url %}) анонімна соціальна мережа всередині Delta Chat.
-
-- [Спільнота Lemmy](https://lemmy.zip/c/delta_chat) яку ви можете зафоловити помістивши `!delta_chat@lemmy.zip` у поле пошуку вашого fediverse-застосунку.
-
-- [Сабредіт Delta Chat](https://old.reddit.com/r/DeltaChat/).
-
-Якщо ви знаєте про інші канали або створили їх самостійно, будь ласка, повідомте нам про це (див. Канали та репозиторії вище).
+- Попередній перегляд збірок: [Десктоп]({% include desktop-previews-url %}), [Android](https://download.delta.chat/android/beta), [iOS Testflight](https://testflight.apple.com/join/uEMc1NxS)

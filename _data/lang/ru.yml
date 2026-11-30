@@ -22,17 +22,25 @@ ru:
   language: Язык
 
   download:
-    other: Загрузите варианты для других платформ
-    no_upgrades: Загрузите варианты без возможности автоматического обновления
+    other: Другие платформы
+    no_upgrades: ""
+    no_upgrades_note: ""
     source_code: Исходный код
     outdated: устаревшее
     minimum: Минимальные требования
+    no_phone: ""
     dl_flathub: Загрузить из Flathub
     dl_microsoft: Загрузить из Microsoft Store
     dl_mac_appstore: Загрузить из Apple Mac AppStore
     dl_appstore: Загрузить из Apple AppStore
     dl_fdroid: Загрузить из F-Droid
     gplay: Загрузить из Google Play
+    community_packages: ""
+    community_note: ""
+    changelogs: ""
+    verify_downloads: ""
+    copy: ""
+    copied: ""
 
   help:
     offline_hint: "Торопитесь? Вы сможете прочитать раздел Помощь в любое время внутри приложения, даже без подключения к интернету."

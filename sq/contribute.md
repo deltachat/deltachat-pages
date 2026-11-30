@@ -27,19 +27,8 @@ Për ndërveprime bashkësie rreth Delta Chat-it, ju lutemi, lexoni [Standarded 
 - [Probleme në Delta Chat për iOS](https://github.com/deltachat/deltachat-ios/issues)
 - [Probleme Rust Core Library + Python Bindings](https://github.com/deltachat/deltachat-core-rust/issues)
 
-# Kanale komunikimi palësh të treta
+# Become a Tester
 
-Kanalet vijues të komunikimit të lidhura me Delta Chat-in xhirohen nga palë të treta
-të cilat mund të ndjekin ose jo [Standardet tona për Bashkësinë](community-standards): 
-
-- [PixelSocial]({% include dc-community-url %}) një rrjet shoqëror
-  anonim brenda Delta Chat-it.
-
-- Një [bashkësi Lemmy](https://lemmy.zip/c/delta_chat)
-  të cilin mund ta ndiqni duke vendosur `!delta_chat@lemmy.zip` 
-te fusha e kërkimeve të aplikacionit tuaj për fediverse.
-
-- Një [DeltaChat subreddit](https://old.reddit.com/r/DeltaChat/).
-
-Nëse dini ndonjë, ose ujdisni ju vetë, kanale shtesë,
-ju lutemi, na thoni (shihni Kanale dhe depo më sipër).
+- Montime Paraparje: [Desktop]({% include desktop-previews-url %}),
+  [Android](https://download.delta.chat/android/beta),
+  [iOS Testflight](https://testflight.apple.com/join/uEMc1NxS)

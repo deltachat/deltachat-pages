@@ -22,17 +22,25 @@ zh_CN:
   language: 语言
 
   download:
-    other: 其他平台的下载选项
-    no_upgrades: 无自动更新的下载选项
+    other: 其他平台
+    no_upgrades: ""
+    no_upgrades_note: ""
     source_code: 源代码
     outdated: 过时的
     minimum: 最低要求
+    no_phone: ""
     dl_flathub: 从 Flathub 下载
     dl_microsoft: 从 Microsoft Store 下载
     dl_mac_appstore: 从 Apple Mac AppStore 上下载
     dl_appstore: 从 Apple AppStore 上下载
     dl_fdroid: 从 F-Droid 获取
     gplay: 从 Google Play 获取
+    community_packages: ""
+    community_note: ""
+    changelogs: ""
+    verify_downloads: ""
+    copy: ""
+    copied: ""
 
   help:
     offline_hint: 现在还忙？您可以随时在应用程序中轻松阅读此帮助，即使在离线状态下。

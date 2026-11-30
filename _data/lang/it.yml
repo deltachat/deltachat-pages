@@ -22,17 +22,25 @@ it:
   language: Lingua
 
   download:
-    other: Opzioni di scaricamento per altre piattaforme
-    no_upgrades: Opzioni di download senza aggiornamenti automatici
+    other: Altre piattaforme
+    no_upgrades: ""
+    no_upgrades_note: ""
     source_code: Codice sorgente
     outdated: obsoleto
     minimum: Requisiti minimi
+    no_phone: ""
     dl_flathub: Scarica da Flathub
     dl_microsoft: Scarica da Microsoft Store
     dl_mac_appstore: Scarica da Apple Mac AppStore
     dl_appstore: Scarica da Apple AppStore
     dl_fdroid: Scarica da F-Droid
     gplay: Scarica da Google Play
+    community_packages: ""
+    community_note: ""
+    changelogs: ""
+    verify_downloads: ""
+    copy: ""
+    copied: ""
 
   help:
     offline_hint: "Di fretta? Puoi leggere questo aiuto rilassato in qualsiasi momento all'interno dell'app, anche senza Internet."

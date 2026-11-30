@@ -7,14 +7,22 @@ lang: gl
 
 <div style="text-align: center"> <picture> <source srcset="../assets/home/screenshots/desktop-and-mobile-thumbnail.webp" type="image/webp" /> <img src="../assets/home/screenshots/desktop-and-mobile.png" style="width:500px; max-width:100%; height:auto;" alt="Unha captura de pantalla de Delta Chat en PC e teléfono móbil" /> </picture> </div> 
 
-<p style="text-align: center; margin-top: 0!important"> <a href="https://get.delta.chat" class="download-btn">Consigue Delta Chat</a> </p> 
+<p style="text-align: center; margin-top: 0!important">
+<a href="download" class="download-btn">Get Delta Chat</a>
+</p>
 
-💬 Mensaxería instantánea fiable con soporte para múltiples perfís e dispositivos
+<div class="cards">
 
-⚡️ Rexístrate para garantir [repetidores de chatmail](https://chatmail.at/relays) seguros e interoperables
+<div><b>No Phone Number</b>Chat without phone numbers or other private data. Create as many profiles as you like</div>
 
-🥳 Interactivo [aplicacións web en chats](https://webxdc.org/) para xogos e colaboración
+<div><b>Mini Apps</b>Use in-chat Mini Apps for gaming, polls, calendars, shopping lists and more</div>
 
-🔒 [Cifrado de extremo a extremo auditado](help#security-audits) seguro fronte a ataques de rede e de servidor
+<div><b>Secure</b>Video calls, audio calls and messages with audited end-to-end encryption</div>
 
-👉 [F](https://gl.wikipedia.org/wiki/Software_libre)[OSS](https://gl.wikipedia.org/wiki/Software_libre), construído sobre [os estándares de Internet](https://github.com/deltachat/deltachat-core-rust/blob/master/standards.md), evitando [xkcd927](https://xkcd.com/927/) :)
+<div><b>Multi-Device</b>Pick up your conversations where you left off, on any device</div>
+
+<div><b>Sovereign &amp; Open Source</b>Keep your chats on your device, and not in someone else's cloud</div>
+
+<div><b>Decentralized</b>Chat without interruptions across independent relays, built on open standards</div>
+
+</div>

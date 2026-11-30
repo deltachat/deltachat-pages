@@ -22,17 +22,25 @@ uk:
   language: Мова
 
   download:
-    other: Варіанти завантаження для інших платформ
-    no_upgrades: Варіанти завантаження без автоматичного оновлення
+    other: Інші платформи
+    no_upgrades: ""
+    no_upgrades_note: ""
     source_code: Вихідний код
     outdated: застаріло
     minimum: Мінімальні вимоги
+    no_phone: ""
     dl_flathub: Завантажити з Flathub
     dl_microsoft: Завантажити з Microsoft Store
     dl_mac_appstore: Завантажити з Apple Mac AppStore
     dl_appstore: Завантажити з Apple AppStore
     dl_fdroid: Отримати з F-Droid
     gplay: Отримати з Google Play
+    community_packages: ""
+    community_note: ""
+    changelogs: ""
+    verify_downloads: ""
+    copy: ""
+    copied: ""
 
   help:
     offline_hint: "Поспішаєте? Ви можете спокійно почитати цю довідку в будь-який час у додатку, навіть без Інтернету."
