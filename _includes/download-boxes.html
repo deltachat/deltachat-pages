@@ -131,7 +131,9 @@
                 <details class="install" name="install">
                     <summary><img src="../assets/badges/debian.webp" alt="" width=32 height=32 /><span><small>Get for</small>Debian &amp; Ubuntu</span></summary>
                     <div><pre>sudo mkdir -p /etc/apt/keyrings
+
 curl -fsSL https://delta.chat/assets/deltachat_certificate.asc.txt | sudo tee /etc/apt/keyrings/deltachat.asc &gt; /dev/null
+
 sudo tee /etc/apt/sources.list.d/deltachat-desktop.sources &gt; /dev/null &lt;&lt;'EOF'
 Types: deb
 URIs: https://download.delta.chat/desktop/
@@ -140,6 +142,7 @@ Components: main
 Architectures: amd64 arm64
 Signed-By: /etc/apt/keyrings/deltachat.asc
 EOF
+
 sudo apt update &amp;&amp; sudo apt install deltachat-desktop</pre></div>
                 </details>
             </div>
