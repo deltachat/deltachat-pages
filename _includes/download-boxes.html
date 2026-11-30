@@ -92,7 +92,7 @@
             <h1>Windows</h1>
             <div class="buttons">
                 <a href="https://apps.microsoft.com/detail/9pjtxx7hn3pk" class="img-badge">
-                    <img src="../assets/badges/microsoft.svg" alt="{%if tx.download.dl_microsoft != ""%}{{ tx.download.dl_microsoft }}{%else%}{{ txEn.download.dl_microsoft }}{%endif%}" width=133 height=48 />
+                    <img src="../assets/badges/microsoft.svg" alt="{{ tx.download.dl_microsoft | default: txEn.download.dl_microsoft }}" width=176 height=48 />
                 </a>
                 <details class="install" name="install">
                     <summary><img src="../assets/badges/winget.webp" alt="" width=32 height=32 /><span><small>Get with</small>Winget</span></summary>
