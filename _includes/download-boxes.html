@@ -33,7 +33,7 @@
                         <img src="../assets/badges/appgallery.png" alt="Explore it on AppGallery" width=159 height=48 />
                     </picture>
                 </a>
-                <a href="https://download.delta.chat/android/deltachat-gplay-release-{{VERSION_ANDROID}}.apk"><img src="../assets/badges/android.webp" alt="" width=28 height=28 /><span><small>Download</small>APK</span></a>
+                <a href="https://download.delta.chat/android/deltachat-gplay-release-{{VERSION_ANDROID}}.apk"><img src="../assets/badges/android.webp" alt="" width=32 height=32 /><span><small>Download</small>APK</span></a>
                 <a href="https://github.com/deltachat/deltachat-android/releases" class="img-badge">
                     <img src="../assets/badges/get-it-on-github.png" alt="Get APK on Github" width=160 height=48 />
                 </a>
@@ -69,7 +69,7 @@
                     <img src="../assets/badges/mac-appstore.svg" alt="{%if tx.download.dl_mac_appstore != ""%}{{ tx.download.dl_mac_appstore }}{%else%}{{ txEn.download.dl_mac_appstore }}{%endif%}" width=187 height=48 />
                 </a>
                 <details class="install" name="install">
-                    <summary><img src="../assets/badges/homebrew.webp" alt="" width=28 height=28 /><span><small>Get with</small>Homebrew</span></summary>
+                    <summary><img src="../assets/badges/homebrew.webp" alt="" width=32 height=32 /><span><small>Get with</small>Homebrew</span></summary>
                     <div><pre>brew install --cask deltachat</pre></div>
                 </details>
             </div>
@@ -96,7 +96,7 @@
                     <img src="../assets/badges/microsoft.svg" alt="{%if tx.download.dl_microsoft != ""%}{{ tx.download.dl_microsoft }}{%else%}{{ txEn.download.dl_microsoft }}{%endif%}" width=133 height=48 />
                 </a>
                 <details class="install" name="install">
-                    <summary><img src="../assets/badges/winget.webp" alt="" width=28 height=28 /><span><small>Get with</small>Winget</span></summary>
+                    <summary><img src="../assets/badges/winget.webp" alt="" width=32 height=32 /><span><small>Get with</small>Winget</span></summary>
                     <div><pre>winget install 9PJTXX7HN3PK</pre></div>
                 </details>
             </div>
@@ -125,11 +125,11 @@
                     </picture>
                 </a>
                 <details class="install" name="install">
-                    <summary><img src="../assets/badges/flatpak.webp" alt="" width=28 height=28 /><span><small>Get with</small>Flatpak</span></summary>
+                    <summary><img src="../assets/badges/flatpak.webp" alt="" width=32 height=32 /><span><small>Get with</small>Flatpak</span></summary>
                     <div><pre>flatpak install flathub chat.delta.desktop</pre></div>
                 </details>
                 <details class="install" name="install">
-                    <summary><img src="../assets/badges/debian.webp" alt="" width=28 height=28 /><span><small>Get for</small>Debian &amp; Ubuntu</span></summary>
+                    <summary><img src="../assets/badges/debian.webp" alt="" width=32 height=32 /><span><small>Get for</small>Debian &amp; Ubuntu</span></summary>
                     <div><pre>sudo mkdir -p /etc/apt/keyrings
 curl -fsSL https://delta.chat/assets/deltachat_certificate.asc.txt | sudo tee /etc/apt/keyrings/deltachat.asc &gt; /dev/null
 sudo tee /etc/apt/sources.list.d/deltachat-desktop.sources &gt; /dev/null &lt;&lt;'EOF'
@@ -171,23 +171,23 @@ sudo apt update &amp;&amp; sudo apt install deltachat-desktop</pre></div>
             <div class="descr">{{ tx.download.community_note | default: txEn.download.community_note }}</div>
             <div class="buttons">
                 <details class="install" name="install">
-                    <summary><img src="../assets/badges/archlinux.webp" alt="" width=28 height=28 /><span><small>Get for</small>Arch Linux</span></summary>
+                    <summary><img src="../assets/badges/archlinux.webp" alt="" width=32 height=32 /><span><small>Get for</small>Arch Linux</span></summary>
                     <div><pre>sudo pacman -S deltachat-desktop</pre></div>
                 </details>
                 <details class="install" name="install">
-                    <summary><img src="../assets/badges/nixos.webp" alt="" width=28 height=28 /><span><small>Get with</small>Nix</span></summary>
+                    <summary><img src="../assets/badges/nixos.webp" alt="" width=32 height=32 /><span><small>Get with</small>Nix</span></summary>
                     <div><pre>nix-env -f "&lt;nixpkgs&gt;" -iA deltachat-desktop</pre></div>
                 </details>
                 <details class="install" name="install">
-                    <summary><img src="../assets/badges/snapcraft.webp" alt="" width=28 height=28 /><span><small>Get with</small>Snap</span></summary>
+                    <summary><img src="../assets/badges/snapcraft.webp" alt="" width=32 height=32 /><span><small>Get with</small>Snap</span></summary>
                     <div><pre>sudo snap install deltachat-desktop</pre></div>
                 </details>
                 <details class="install" name="install">
-                    <summary><img src="../assets/badges/freebsd.webp" alt="" width=28 height=28 /><span><small>Get for</small>FreeBSD</span></summary>
+                    <summary><img src="../assets/badges/freebsd.webp" alt="" width=32 height=32 /><span><small>Get for</small>FreeBSD</span></summary>
                     <div><pre>pkg install deltachat-desktop</pre></div>
                 </details>
-                <a href="https://git.chaotic.ninja/shinyoukai/deltachat-overlay#usage"><img src="../assets/badges/gentoo.webp" alt="" width=28 height=28 /><span><small>Get for</small>Gentoo</span></a>
-                <a href="https://software.opensuse.org/download.html?project=home%3Aoberkut&package=deltachat-desktop"><img src="../assets/badges/opensuse.webp" alt="" width=28 height=28 /><span><small>Fedora, Mageia &amp;</small>openSUSE</span></a>
+                <a href="https://git.chaotic.ninja/shinyoukai/deltachat-overlay#usage"><img src="../assets/badges/gentoo.webp" alt="" width=32 height=32 /><span><small>Get for</small>Gentoo</span></a>
+                <a href="https://software.opensuse.org/download.html?project=home%3Aoberkut&package=deltachat-desktop"><img src="../assets/badges/opensuse.webp" alt="" width=32 height=32 /><span><small>Fedora, Mageia &amp;</small>openSUSE</span></a>
             </div>
         </div>
         <div class="box" id="ubuntutouch">
