@@ -93,6 +93,11 @@ main p img {
   height: auto;
 }
 
+/* homepage screenshot: reserve space before the image is loaded to avoid layout shift */
+img[src$="desktop-and-mobile.png"] {
+  aspect-ratio: 960 / 590;
+}
+
 @media only screen and (max-width: 640px) {
   main p img, iframe {
     float: none !important;
