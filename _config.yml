@@ -22,9 +22,6 @@ defaults:
 kramdown: 
     auto_ids: true  # auto-generate ID's for headings
 
-sass:
-  style: compressed
-
 # add plugins
 plugins:
   - jekyll-sitemap

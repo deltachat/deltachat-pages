@@ -1,0 +1,920 @@
+@charset "UTF-8";
+/*! normalize.css v8.0.1 | MIT License | github.com/necolas/normalize.css */
+/* Document
+   ========================================================================== */
+/**
+ * 1. Correct the line height in all browsers.
+ * 2. Prevent adjustments of font size after orientation changes in iOS.
+ */
+html {
+  line-height: 1.15; /* 1 */
+  -webkit-text-size-adjust: 100%; /* 2 */
+}
+
+/* Grouping content
+   ========================================================================== */
+/**
+ * 1. Correct the inheritance and scaling of font size in all browsers.
+ * 2. Correct the odd `em` font sizing in all browsers.
+ */
+pre {
+  font-family: monospace, monospace; /* 1 */
+  font-size: 1em; /* 2 */
+}
+
+/* Text-level semantics
+   ========================================================================== */
+/**
+ * 1. Remove the bottom border in Chrome 57-
+ * 2. Add the correct text decoration in Chrome, Edge, Opera, and Safari.
+ */
+abbr[title] {
+  border-bottom: none; /* 1 */
+  text-decoration: underline; /* 2 */
+  text-decoration: underline dotted; /* 2 */
+}
+
+/**
+ * Add the correct font weight in Chrome, Edge, and Safari.
+ */
+b,
+strong {
+  font-weight: bolder;
+}
+
+/**
+ * 1. Correct the inheritance and scaling of font size in all browsers.
+ * 2. Correct the odd `em` font sizing in all browsers.
+ */
+code {
+  font-family: monospace, monospace; /* 1 */
+  font-size: 1em; /* 2 */
+}
+
+/**
+ * Add the correct font size in all browsers.
+ */
+small {
+  font-size: 80%;
+}
+
+/**
+ * Prevent `sup` elements from affecting the line height in
+ * all browsers.
+ */
+sup {
+  font-size: 75%;
+  line-height: 0;
+  position: relative;
+  vertical-align: baseline;
+}
+
+sup {
+  top: -0.5em;
+}
+
+/* Interactive
+   ========================================================================== */
+/*
+ * Add the correct display in Edge and Firefox.
+ */
+details {
+  display: block;
+}
+
+/*
+ * Add the correct display in all browsers.
+ */
+summary {
+  display: list-item;
+}
+
+/* rough layout: mobile first 
+*******************************************************************************/
+body, nav ul, nav ul li {
+  margin: 0;
+  padding: 0;
+}
+
+nav {
+  text-align: center;
+  margin-bottom: 1em;
+  padding: 8px 5px;
+  background-color: #566a73;
+  background-image: linear-gradient(120deg, #77888f, #364e59);
+}
+
+nav ul {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 0.5em;
+}
+
+nav li {
+  display: inline-block;
+}
+nav li a, nav li a:visited {
+  color: #fff;
+}
+
+main {
+  padding: 0em 1em 0.5em 1em;
+}
+
+main p img {
+  max-width: 100% !important;
+  max-height: 600px; /*avoid portrait smartphone screenshots becoming too big*/
+  height: auto;
+}
+
+@media only screen and (max-width: 640px) {
+  main p img, iframe {
+    float: none !important;
+  }
+  .post-box {
+    margin-top: 4em;
+  }
+}
+footer {
+  margin: 1.5em 0 2.5em 0;
+  border-top: 1px solid #BBB;
+  padding: 1em;
+  color: #757575;
+  text-align: center;
+}
+
+footer a, footer a:visited {
+  color: #757575;
+}
+
+.featured-image {
+  margin-top: 1em;
+  margin-bottom: -2em;
+  overflow: hidden;
+  max-height: 180px !important;
+  max-width: 270px;
+}
+
+.featured-image img {
+  width: 100%;
+}
+
+#homepage-heading ~ p {
+  font-size: 1.2em;
+  margin-top: 1.6em !important;
+  margin-bottom: 1.6em !important;
+}
+
+#homepage-heading {
+  text-align: center;
+}
+
+.cards {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 10px;
+  margin: 2em 0;
+}
+
+@media only screen and (max-width: 420px) {
+  .cards {
+    grid-template-columns: 1fr;
+  }
+}
+.cards > div {
+  padding: 1em;
+  background: #eee;
+  border-radius: 8px;
+}
+
+.cards b {
+  display: block;
+  margin-bottom: 0.3em;
+}
+
+/* rough layout: desktop second 
+*******************************************************************************/
+@media only screen and (min-width: 640px) {
+  nav {
+    padding: 10px 0;
+  }
+  nav ul {
+    gap: 1em;
+  }
+  nav li a, nav li a:visited {
+    font-size: 1.125rem;
+  }
+  .cards {
+    grid-template-columns: repeat(3, 1fr);
+  }
+  .post-box {
+    min-height: 180px;
+  }
+  .featured-image {
+    float: right;
+    margin-top: 0;
+    margin-bottom: 1em;
+    margin-left: 20px;
+  }
+  main {
+    margin-inline: auto;
+    width: 75%;
+    min-width: 580px;
+    max-width: 800px;
+  }
+  footer {
+    padding: 2em;
+  }
+}
+/* colors etc. 
+*******************************************************************************/
+/*space between content elements*/
+main p, main ul, ol, h1, h2 {
+  margin: 1em 0;
+}
+
+h1:not(:first-child), h2:not(:first-child), h3:not(:first-child) {
+  margin-top: 2em;
+}
+
+p.blogdate {
+  margin-bottom: 2em !important;
+  font-style: italic;
+}
+
+/*colors*/
+body {
+  font-family: Arial, Verdana, Helvetica, sans-serif;
+  line-height: 1.5;
+}
+
+nav, h1, h2, h3, h4, h5, h6 {
+  font-family: Tahoma, sans-serif;
+}
+
+h1, h2 {
+  font-weight: normal;
+  font-size: 1.625rem;
+}
+
+h3 {
+  color: #159957;
+}
+
+h4 {
+  color: #159957;
+}
+
+a, a:visited {
+  color: #1e6bb8;
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+time {
+  font-style: italic;
+}
+
+code, pre, blockquote {
+  background-color: #eee;
+  overflow-x: scroll;
+}
+
+pre, blockquote {
+  margin: 0;
+  padding: 2px 1em;
+}
+
+blockquote {
+  font-style: italic;
+}
+
+code {
+  padding-left: 5px;
+  padding-right: 5px;
+  border-radius: 5px;
+}
+
+pre code {
+  padding: 0px;
+}
+
+table {
+  border-collapse: collapse;
+}
+table td, table th {
+  border: 1px solid #ccc;
+  padding: 0.2em 0.4em;
+}
+table th {
+  text-align: left;
+  background-color: #eee;
+}
+
+.socials {
+  /* Brand labels are Latin (RSS/Mastodon); keep icon->label order even on RTL pages */
+  display: inline-flex;
+  direction: ltr;
+  unicode-bidi: isolate;
+  justify-content: center;
+  align-items: center;
+  gap: 12px;
+  margin-block: 1em;
+  /* language menu: list opens as a popup above */
+}
+.socials a {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  line-height: 1;
+}
+.socials a img {
+  display: block;
+  height: 1em;
+  width: auto;
+}
+.socials .languages {
+  position: relative;
+}
+.socials .languages summary {
+  cursor: pointer;
+  list-style: none;
+}
+.socials .languages div {
+  position: absolute;
+  bottom: 100%;
+  left: 0;
+  margin-bottom: 8px;
+  display: grid;
+  grid-template-columns: auto auto;
+  justify-items: start;
+  gap: 0.3em 1.5em;
+  padding: 0.8em 1em;
+  background: #fff;
+  border: 1px solid #BBB;
+  border-radius: 5px;
+  text-align: start;
+  white-space: nowrap;
+}
+
+h1:hover .anchor::before, h2:hover .anchor::before, h3:hover .anchor::before, h4:hover .anchor::before, h5:hover .anchor::before, h6:hover .anchor::before {
+  content: "🔗";
+}
+
+.footnotes {
+  margin-top: 4em;
+  margin-bottom: 4em;
+}
+
+.footnotes:before {
+  content: "_______________________";
+  color: #999;
+}
+
+.footnotes li {
+  color: #999;
+  font-size: 0.75rem;
+}
+
+.footnotes li a {
+  color: #999;
+  text-decoration: underline;
+}
+
+.reversefootnote {
+  text-decoration: none !important;
+}
+
+sup[role=doc-noteref]:before {
+  content: "[";
+}
+
+sup[role=doc-noteref]:after {
+  content: "]";
+}
+
+@media print {
+  header, footer, #load-comment, #comments-hint, .deltachat-banner {
+    display: none !important;
+  }
+}
+div.download-content {
+  margin-bottom: 2em;
+  /* same space above all headlines, except for the recommended os on top */
+  /* install commands */
+}
+div.download-content #recommendation:empty {
+  display: none;
+}
+div.download-content #boxes h1 {
+  margin-top: 2em;
+}
+div.download-content div.box div.buttons {
+  display: flex;
+  flex-direction: row;
+  flex-wrap: wrap;
+  align-items: center;
+  margin: 1em 0;
+}
+div.download-content div.box div.buttons a:not(.img-badge) {
+  background: #111;
+  color: white;
+  font-weight: bold;
+  padding: 5px;
+  margin: 3px;
+  text-decoration: none;
+  font-size: 1rem;
+  height: 48px;
+  box-sizing: border-box;
+  border: 2px solid #444;
+  border-radius: 5px;
+  line-height: 1.23;
+  min-width: 160px;
+}
+div.download-content div.box div.buttons a.img-badge {
+  display: flex;
+  align-content: center;
+  margin: 3px;
+}
+div.download-content div.box div.buttons a.img-badge img {
+  height: 48px;
+  display: block;
+}
+div.download-content div.box div.buttons small {
+  display: block;
+  font-size: 0.75rem;
+  font-weight: normal;
+}
+div.download-content div.box div.descr {
+  color: #222;
+}
+div.download-content .install-command {
+  position: relative;
+  margin: 0.75em 0;
+}
+div.download-content .install-command span {
+  display: block;
+  line-height: 24px;
+  font-weight: bold;
+  color: #222;
+}
+div.download-content .install-command pre {
+  margin: 0;
+  padding: 0.5em 0.75em;
+  background: #eee;
+  font-size: 0.8125rem;
+  line-height: 1.5;
+  overflow-x: auto;
+  border-radius: 5px;
+}
+div.download-content button.copy-btn {
+  position: absolute;
+  top: 24px;
+  right: 0;
+  display: flex;
+  box-sizing: content-box;
+  width: 26px;
+  height: 26px;
+  padding: 3px 3px 0 0;
+  align-items: center;
+  justify-content: center;
+  border: none;
+  background: #eee;
+  color: #333;
+  cursor: pointer;
+  border-radius: 5px;
+}
+div.download-content button.copy-btn:hover {
+  background: #ddd;
+}
+
+#boxes-summary {
+  margin-top: 1em;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+details.noupgrades summary {
+  color: #1e6bb8;
+  cursor: pointer;
+  list-style: none;
+}
+
+details.noupgrades .descr {
+  padding-left: 2em;
+}
+
+/* "Changelogs & More" list below the boxes, without dots and indent */
+div.download-content ~ ul {
+  list-style: none;
+  padding-left: 0;
+}
+
+/* Tango Theme from https://jwarby.github.io/jekyll-pygments-themes/languages/ruby.html */
+.highlight .hll {
+  background-color: #ffffcc;
+}
+
+.highlight .c {
+  color: #8f5902;
+  font-style: italic;
+}
+
+/* Comment */
+.highlight .err {
+  color: #a40000;
+  border: 1px solid #ef2929;
+}
+
+/* Error */
+.highlight .g {
+  color: #000000;
+}
+
+/* Generic */
+.highlight .k {
+  color: #204a87;
+  font-weight: bold;
+}
+
+/* Keyword */
+.highlight .l {
+  color: #000000;
+}
+
+/* Literal */
+.highlight .n {
+  color: #000000;
+}
+
+/* Name */
+.highlight .o {
+  color: #ce5c00;
+  font-weight: bold;
+}
+
+/* Operator */
+.highlight .x {
+  color: #000000;
+}
+
+/* Other */
+.highlight .p {
+  color: #000000;
+  font-weight: bold;
+}
+
+/* Punctuation */
+.highlight .cm {
+  color: #8f5902;
+  font-style: italic;
+}
+
+/* Comment.Multiline */
+.highlight .cp {
+  color: #8f5902;
+  font-style: italic;
+}
+
+/* Comment.Preproc */
+.highlight .c1 {
+  color: #8f5902;
+  font-style: italic;
+}
+
+/* Comment.Single */
+.highlight .cs {
+  color: #8f5902;
+  font-style: italic;
+}
+
+/* Comment.Special */
+.highlight .gd {
+  color: #a40000;
+}
+
+/* Generic.Deleted */
+.highlight .ge {
+  color: #000000;
+  font-style: italic;
+}
+
+/* Generic.Emph */
+.highlight .gr {
+  color: #ef2929;
+}
+
+/* Generic.Error */
+.highlight .gh {
+  color: #000080;
+  font-weight: bold;
+}
+
+/* Generic.Heading */
+.highlight .gi {
+  color: #00a000;
+}
+
+/* Generic.Inserted */
+.highlight .go {
+  color: #000000;
+  font-style: italic;
+}
+
+/* Generic.Output */
+.highlight .gp {
+  color: #8f5902;
+}
+
+/* Generic.Prompt */
+.highlight .gs {
+  color: #000000;
+  font-weight: bold;
+}
+
+/* Generic.Strong */
+.highlight .gu {
+  color: #800080;
+  font-weight: bold;
+}
+
+/* Generic.Subheading */
+.highlight .gt {
+  color: #a40000;
+  font-weight: bold;
+}
+
+/* Generic.Traceback */
+.highlight .kc {
+  color: #204a87;
+  font-weight: bold;
+}
+
+/* Keyword.Constant */
+.highlight .kd {
+  color: #204a87;
+  font-weight: bold;
+}
+
+/* Keyword.Declaration */
+.highlight .kn {
+  color: #204a87;
+  font-weight: bold;
+}
+
+/* Keyword.Namespace */
+.highlight .kp {
+  color: #204a87;
+  font-weight: bold;
+}
+
+/* Keyword.Pseudo */
+.highlight .kr {
+  color: #204a87;
+  font-weight: bold;
+}
+
+/* Keyword.Reserved */
+.highlight .kt {
+  color: #204a87;
+  font-weight: bold;
+}
+
+/* Keyword.Type */
+.highlight .ld {
+  color: #000000;
+}
+
+/* Literal.Date */
+.highlight .m {
+  color: #0000cf;
+  font-weight: bold;
+}
+
+/* Literal.Number */
+.highlight .s {
+  color: #4e9a06;
+}
+
+/* Literal.String */
+.highlight .na {
+  color: #c4a000;
+}
+
+/* Name.Attribute */
+.highlight .nb {
+  color: #204a87;
+}
+
+/* Name.Builtin */
+.highlight .nc {
+  color: #000000;
+}
+
+/* Name.Class */
+.highlight .no {
+  color: #000000;
+}
+
+/* Name.Constant */
+.highlight .nd {
+  color: #5c35cc;
+  font-weight: bold;
+}
+
+/* Name.Decorator */
+.highlight .ni {
+  color: #ce5c00;
+}
+
+/* Name.Entity */
+.highlight .ne {
+  color: #cc0000;
+  font-weight: bold;
+}
+
+/* Name.Exception */
+.highlight .nf {
+  color: #000000;
+}
+
+/* Name.Function */
+.highlight .nl {
+  color: #f57900;
+}
+
+/* Name.Label */
+.highlight .nn {
+  color: #000000;
+}
+
+/* Name.Namespace */
+.highlight .nx {
+  color: #000000;
+}
+
+/* Name.Other */
+.highlight .py {
+  color: #000000;
+}
+
+/* Name.Property */
+.highlight .nt {
+  color: #204a87;
+  font-weight: bold;
+}
+
+/* Name.Tag */
+.highlight .nv {
+  color: #000000;
+}
+
+/* Name.Variable */
+.highlight .ow {
+  color: #204a87;
+  font-weight: bold;
+}
+
+/* Operator.Word */
+.highlight .w {
+  color: #f8f8f8;
+  text-decoration: underline;
+}
+
+/* Text.Whitespace */
+.highlight .mf {
+  color: #0000cf;
+  font-weight: bold;
+}
+
+/* Literal.Number.Float */
+.highlight .mh {
+  color: #0000cf;
+  font-weight: bold;
+}
+
+/* Literal.Number.Hex */
+.highlight .mi {
+  color: #0000cf;
+  font-weight: bold;
+}
+
+/* Literal.Number.Integer */
+.highlight .mo {
+  color: #0000cf;
+  font-weight: bold;
+}
+
+/* Literal.Number.Oct */
+.highlight .sb {
+  color: #4e9a06;
+}
+
+/* Literal.String.Backtick */
+.highlight .sc {
+  color: #4e9a06;
+}
+
+/* Literal.String.Char */
+.highlight .sd {
+  color: #8f5902;
+  font-style: italic;
+}
+
+/* Literal.String.Doc */
+.highlight .s2 {
+  color: #4e9a06;
+}
+
+/* Literal.String.Double */
+.highlight .se {
+  color: #4e9a06;
+}
+
+/* Literal.String.Escape */
+.highlight .sh {
+  color: #4e9a06;
+}
+
+/* Literal.String.Heredoc */
+.highlight .si {
+  color: #4e9a06;
+}
+
+/* Literal.String.Interpol */
+.highlight .sx {
+  color: #4e9a06;
+}
+
+/* Literal.String.Other */
+.highlight .sr {
+  color: #4e9a06;
+}
+
+/* Literal.String.Regex */
+.highlight .s1 {
+  color: #4e9a06;
+}
+
+/* Literal.String.Single */
+.highlight .ss {
+  color: #4e9a06;
+}
+
+/* Literal.String.Symbol */
+.highlight .bp {
+  color: #3465a4;
+}
+
+/* Name.Builtin.Pseudo */
+.highlight .vc {
+  color: #000000;
+}
+
+/* Name.Variable.Class */
+.highlight .vg {
+  color: #000000;
+}
+
+/* Name.Variable.Global */
+.highlight .vi {
+  color: #000000;
+}
+
+/* Name.Variable.Instance */
+.highlight .il {
+  color: #0000cf;
+  font-weight: bold;
+}
+
+/* Literal.Number.Integer.Long */
+.cta-button, .cta-button:hover, .cta-button:visited {
+  border: 1.5px solid #a4c2d0;
+  border-radius: 5px;
+  padding: 10px;
+  display: inline-block;
+  margin: 10px 0;
+  background: linear-gradient(120deg, #77888f, #364e59);
+  color: white !important;
+  font-weight: bold;
+}
+
+main h1:hover .anchor::before {
+  content: unset;
+}
+
+.download-btn, .download-btn:hover, .download-btn:visited {
+  border-radius: 5px;
+  padding: 10px;
+  display: inline-block;
+  margin: 10px 0;
+  background: #364e59;
+  color: white !important;
+  font-weight: bold;
+  text-decoration: none;
+}
