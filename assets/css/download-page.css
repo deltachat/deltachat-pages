@@ -80,7 +80,6 @@ div.download-content details.install pre {
   margin: 0;
   padding: 0.5em 0.75em;
   background: none;
-  font-size: 0.8125rem;
   line-height: 1.5;
   overflow-x: auto;
 }
@@ -90,9 +89,9 @@ div.download-content button.copy-btn {
   right: 0;
   display: flex;
   box-sizing: content-box;
-  width: 26px;
-  height: 26px;
-  padding: 3px 3px 0 0;
+  width: 32px;
+  height: 32px;
+  padding: 4px 4px 0 0;
   align-items: center;
   justify-content: center;
   border: none;
