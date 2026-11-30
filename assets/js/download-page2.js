@@ -43,7 +43,7 @@ function addCopyButtons() {
     var root = document.querySelector('.download-content');
     var label = root.dataset.copyLabel || 'Copy';
     var copied = root.dataset.copiedLabel || 'Copied';
-    document.querySelectorAll('.install-command pre').forEach(function (pre) {
+    document.querySelectorAll('details.install pre').forEach(function (pre) {
         var text = pre.textContent;
         var btn = document.createElement('button');
         btn.type = 'button';
@@ -67,6 +67,13 @@ function addCopyButtons() {
         pre.parentNode.appendChild(btn);
     });
 }
+
+// close an open popup when tapping outside
+document.addEventListener('click', function (e) {
+    document.querySelectorAll('details.install[open], details.changelogs[open]').forEach(function (d) {
+        if (!d.contains(e.target)) d.open = false;
+    });
+});
 
 main();
 addCopyButtons();

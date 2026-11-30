@@ -3,12 +3,11 @@
 
 div.download-content {
   margin-bottom: 2em;
-  /* same space above all headlines, except for the recommended os on top */
-  /* install commands */
 }
 div.download-content #recommendation:empty {
   display: none;
 }
+/* same space above all headlines, except for the recommended os on top */
 div.download-content #boxes h1 {
   margin-top: 2em;
 }
@@ -18,8 +17,10 @@ div.download-content div.box div.buttons {
   flex-wrap: wrap;
   align-items: center;
   margin: 1em 0;
+  position: relative;
 }
-div.download-content div.box div.buttons a:not(.img-badge) {
+div.download-content div.box div.buttons a:not(.img-badge),
+div.download-content details.install summary {
   background: #111;
   color: white;
   font-weight: bold;
@@ -33,6 +34,9 @@ div.download-content div.box div.buttons a:not(.img-badge) {
   border-radius: 5px;
   line-height: 1.23;
   min-width: 160px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
 }
 div.download-content div.box div.buttons a.img-badge {
   display: flex;
@@ -51,34 +55,43 @@ div.download-content div.box div.buttons small {
 div.download-content div.box div.descr {
   color: #222;
 }
-div.download-content .install-command {
-  position: relative;
-  margin: 0.75em 0;
+/* install buttons, the command opens as a popup below the button, indented to make clear it is on top */
+div.download-content details.install summary {
+  list-style: none;
+  cursor: pointer;
 }
-div.download-content .install-command span {
+div.download-content details.install summary::-webkit-details-marker {
+  display: none;
+}
+div.download-content div.box div.buttons a:not(.img-badge) img,
+div.download-content details.install summary img {
   display: block;
-  line-height: 24px;
-  font-weight: bold;
-  color: #222;
 }
-div.download-content .install-command pre {
+div.download-content details.install > div {
+  position: absolute;
+  left: 2em;
+  right: 0;
+  z-index: 1;
+  background: #eee;
+  border: 1px solid #BBB;
+  border-radius: 5px;
+}
+div.download-content details.install pre {
   margin: 0;
   padding: 0.5em 0.75em;
-  background: #eee;
-  font-size: 0.8125rem;
+  background: none;
   line-height: 1.5;
   overflow-x: auto;
-  border-radius: 5px;
 }
 div.download-content button.copy-btn {
   position: absolute;
-  top: 24px;
+  top: 0;
   right: 0;
   display: flex;
   box-sizing: content-box;
-  width: 26px;
-  height: 26px;
-  padding: 3px 3px 0 0;
+  width: 32px;
+  height: 32px;
+  padding: 4px 4px 0 0;
   align-items: center;
   justify-content: center;
   border: none;
@@ -92,7 +105,7 @@ div.download-content button.copy-btn:hover {
 }
 
 #boxes-summary {
-  margin-top: 1em;
+  margin-top: 3em;
   font-weight: bold;
   cursor: pointer;
 }
@@ -107,8 +120,31 @@ details.noupgrades .descr {
   padding-left: 2em;
 }
 
-/* "Changelogs & More" list below the boxes, without dots and indent */
-div.download-content ~ ul {
+/* "Changelogs | Verify Downloads" line, changelogs open as a popup */
+div.download-content .more {
+  margin-top: 4em;
+}
+div.download-content details.changelogs {
+  display: inline-block;
+  position: relative;
+}
+div.download-content details.changelogs summary {
+  color: #1e6bb8;
+  cursor: pointer;
   list-style: none;
-  padding-left: 0;
+}
+div.download-content details.changelogs summary::-webkit-details-marker {
+  display: none;
+}
+div.download-content details.changelogs > div {
+  position: absolute;
+  left: 0;
+  z-index: 1;
+  display: grid;
+  gap: 0.3em;
+  padding: 0.8em 1em;
+  background: #fff;
+  border: 1px solid #BBB;
+  border-radius: 5px;
+  white-space: nowrap;
 }
