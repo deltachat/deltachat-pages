@@ -12,25 +12,13 @@
             <h1>Android</h1>
             <div class="buttons">
                 <a href="https://play.google.com/store/apps/details?id=chat.delta" class="img-badge">
-                    <picture>
-                      <source srcset="../assets/badges/get-it-on-gplay.webp" type="image/webp">
-                      <source srcset="../assets/badges/get-it-on-gplay.png" type="image/png">
-                      <img src="../assets/badges/get-it-on-gplay.png" alt="{%if tx.download.gplay != ""%}{{ tx.download.gplay }}{%else%}{{ txEn.download.gplay }}{%endif%}" width=161 height=48 />
-                    </picture>
+                    <img src="../assets/badges/get-it-on-gplay.webp" alt="{%if tx.download.gplay != ""%}{{ tx.download.gplay }}{%else%}{{ txEn.download.gplay }}{%endif%}" width=161 height=48 />
                 </a>
                 <a href="https://f-droid.org/app/com.b44t.messenger" class="img-badge">
-                    <picture>
-                      <source srcset="../assets/badges/get-it-on-fdroid.webp" type="image/webp">
-                      <source srcset="../assets/badges/get-it-on-fdroid.png" type="image/png">
-                      <img src="../assets/badges/get-it-on-fdroid.png" alt="{%if tx.download.dl_fdroid != ""%}{{ tx.download.dl_fdroid }}{%else%}{{ txEn.download.dl_fdroid }}{%endif%}" width=161 height=48 />
-                    </picture>
+                    <img src="../assets/badges/get-it-on-fdroid.webp" alt="{%if tx.download.dl_fdroid != ""%}{{ tx.download.dl_fdroid }}{%else%}{{ txEn.download.dl_fdroid }}{%endif%}" width=161 height=48 />
                 </a>
                 <a href="https://url.cloud.huawei.com/pXnbdjuOhW?shareTo=qrcode" class="img-badge">
-                    <picture>
-                        <source srcset="../assets/badges/appgallery.webp" type="image/webp">
-                        <source srcset="../assets/badges/appgallery.png" type="image/png">
-                        <img src="../assets/badges/appgallery.png" alt="Explore it on AppGallery" width=159 height=48 />
-                    </picture>
+                    <img src="../assets/badges/appgallery.webp" alt="Explore it on AppGallery" width=159 height=48 />
                 </a>
                 <a href="https://download.delta.chat/android/deltachat-gplay-release-{{VERSION_ANDROID}}.apk"><img src="../assets/badges/android.webp" alt="" width=32 height=32 /><span><small>Download</small>APK</span></a>
                 <a href="https://github.com/deltachat/deltachat-android/releases" class="img-badge">
@@ -49,11 +37,7 @@
             <h1>iPhone/iPad</h1>
             <div class="buttons">
                 <a class="img-badge" href="https://apps.apple.com/us/app/delta-chat/id1459523234">
-                    <picture>
-                      <source srcset="../assets/badges/get-it-on-ios.webp" type="image/webp">
-                      <source srcset="../assets/badges/get-it-on-ios.png" type="image/png">
-                      <img src="../assets/badges/get-it-on-ios.png" alt="{%if tx.download.dl_appstore != ""%}{{ tx.download.dl_appstore }}{%else%}{{ txEn.download.dl_appstore }}{%endif%}" width=162 height=48 />
-                    </picture>
+                    <img src="../assets/badges/get-it-on-ios.webp" alt="{%if tx.download.dl_appstore != ""%}{{ tx.download.dl_appstore }}{%else%}{{ txEn.download.dl_appstore }}{%endif%}" width=162 height=48 />
                 </a>
             </div>
             <div class="descr">
@@ -119,9 +103,7 @@
             <h1>Linux</h1>
             <div class="buttons">
                 <a href="https://flathub.org/apps/details/chat.delta.desktop" class="img-badge">
-                    <picture>
-                        <img src="../assets/badges/flathub.svg" alt="{{ tx.download.dl_flathub | default: txEn.download.dl_flathub }}" width=144 height=48 />
-                    </picture>
+                    <img src="../assets/badges/flathub.svg" alt="{{ tx.download.dl_flathub | default: txEn.download.dl_flathub }}" width=144 height=48 />
                 </a>
                 <details class="install" name="install">
                     <summary><img src="../assets/badges/flatpak.webp" alt="" width=32 height=32 /><span><small>Get with</small>Flatpak</span></summary>
