@@ -55,7 +55,7 @@ div.download-content div.box div.buttons small {
 div.download-content div.box div.descr {
   color: #222;
 }
-/* install buttons, the command opens as a popup below the buttons */
+/* install buttons, the command opens as a popup below the button, using the width of the row */
 div.download-content details.install summary {
   list-style: none;
   cursor: pointer;
@@ -69,7 +69,6 @@ div.download-content details.install summary img {
 }
 div.download-content details.install > div {
   position: absolute;
-  top: 100%;
   left: 0;
   right: 0;
   z-index: 1;
