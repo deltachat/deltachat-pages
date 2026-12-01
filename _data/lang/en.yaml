@@ -6,16 +6,12 @@ en:
     rss_news_title: Delta Chat News
 
   menu:
-    home: Home
     download: Download
     blog: Blog
     contribute: Contribute
     help: FAQ
     forum: Forum
 
-  subscribe_to_feed: Subscribe to our feed
-
-  references: References
   donate: Donate
   imprint: Imprint
   privacy: Privacy Policy
@@ -26,7 +22,6 @@ en:
     no_upgrades: Options without automatic updates
     no_upgrades_note: The following download options are discouraged as they do not have automatic updates
     source_code: Source Code
-    outdated: outdated
     minimum: Minimum requirements
     no_phone: Works without a phone.
     dl_flathub: Download from Flathub
