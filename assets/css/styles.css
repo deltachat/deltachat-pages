@@ -181,8 +181,9 @@ footer a, footer a:visited {
   margin-top: 1em;
   margin-bottom: -2em;
   overflow: hidden;
-  max-height: 180px !important;
-  max-width: 270px;
+  max-height: 150px !important;
+  max-width: 220px;
+  border-radius: 10px;
 }
 
 .featured-image img {
@@ -261,7 +262,7 @@ footer a, footer a:visited {
     grid-template-columns: repeat(3, 1fr);
   }
   .post-box {
-    min-height: 180px;
+    min-height: 150px;
   }
   .featured-image {
     float: right;
