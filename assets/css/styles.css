@@ -92,7 +92,7 @@ nav a, nav a:visited {
   color: var(--text);
   font-weight: 500;
 }
-nav .brand {
+nav .logo {
   display: inline-flex;
   align-items: center;
   gap: 8px;
