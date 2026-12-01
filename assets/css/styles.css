@@ -397,7 +397,6 @@ table th {
   justify-content: center;
   align-items: center;
   gap: 12px;
-  margin-block: 1em;
   /* language menu: list opens as a popup above */
 }
 .socials a {
