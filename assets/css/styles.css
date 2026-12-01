@@ -195,6 +195,18 @@ footer a, footer a:visited {
   margin-bottom: 1.6em !important;
 }
 
+/* homepage: the most recent blog posts */
+.recent-posts ul {
+  padding: 0;
+  list-style: none;
+}
+.recent-posts li {
+  margin: 0.5em 0;
+}
+.recent-posts time {
+  margin-inline-end: 0.5em;
+}
+
 #homepage-heading {
   text-align: center;
   margin-top: 1.5em;
