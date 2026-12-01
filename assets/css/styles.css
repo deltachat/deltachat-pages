@@ -8,7 +8,7 @@ html {
 }
 
 pre {
-  font-family: monospace, monospace;
+  font-family: monospace, monospace;  /* doubled on purpose: avoids browsers' smaller default size for monospace */
   font-size: 1em;
 }
 
@@ -23,7 +23,7 @@ b, strong {
 }
 
 code {
-  font-family: monospace, monospace;
+  font-family: monospace, monospace; /* doubled on purpose: avoids browsers' smaller default size for monospace */
   font-size: 1em;
 }
 
