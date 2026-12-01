@@ -278,7 +278,7 @@ h1:not(:first-child), h2:not(:first-child), h3:not(:first-child) {
 
 p.blogdate {
   margin-bottom: 2em !important;
-  font-style: italic;
+  color: var(--muted);
 }
 
 body {
@@ -312,7 +312,7 @@ a:hover {
 }
 
 time {
-  font-style: italic;
+  color: var(--muted);
 }
 
 code, pre {
