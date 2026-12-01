@@ -2,7 +2,7 @@
 title: Help
 lang: en
 render_toc: true
-header: Frequently Asked Questions
+header: Questions & Answers
 ---
 
 
