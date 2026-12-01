@@ -13,7 +13,7 @@
   <p>
     <time datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: "%B %Y" }}</time> -
     {{ post.excerpt | strip_html | truncatewords: 30 }}
-    <a href="..{{ post.url }}">Read on...</a>
+    <a href="..{{ post.url }}">Read on…</a>
   </p>
 </div>
 {% endfor %}
