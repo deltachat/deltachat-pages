@@ -52,6 +52,19 @@ summary {
 
 
 
+/* colors, used everywhere
+*******************************************************************************/
+
+:root {
+  --text: #1a1a1a;
+  --muted: #757575;
+  --accent: #364e59;
+  --link: #1e6bb8;
+  --surface: #f2f3f5;   /* cards, notes, comments, footer */
+  --border: #e5e5e5;
+}
+
+
 /* basic layout: mobile first
 *******************************************************************************/
 
@@ -61,7 +74,7 @@ body {
 
 header {
   margin-bottom: 1em;
-  border-bottom: 1px solid #e5e5e5;
+  border-bottom: 1px solid var(--border);
 }
 
 nav {
@@ -74,7 +87,7 @@ nav {
   padding: 12px 16px;
 }
 nav a, nav a:visited {
-  color: #1a1a1a;
+  color: var(--text);
   font-weight: 500;
 }
 nav .brand {
@@ -99,7 +112,7 @@ nav .brand {
   cursor: pointer;
 }
 #menu-toggle:focus-visible + label {
-  outline: 2px solid #364e59;
+  outline: 2px solid var(--accent);
 }
 nav ul {
   order: 2;
@@ -139,15 +152,15 @@ img[src$="desktop-and-mobile.png"] {
   }
 }
 footer {
-  margin: 1.5em 0 2.5em 0;
-  border-top: 1px solid #BBB;
-  padding: 1em;
-  color: #757575;
+  margin-top: 3em;
+  padding: 1.5em 1em 2.5em;
+  background: var(--surface);
+  color: var(--muted);
   text-align: center;
 }
 
 footer a, footer a:visited {
-  color: #757575;
+  color: var(--muted);
 }
 
 .featured-image {
@@ -170,13 +183,14 @@ footer a, footer a:visited {
 
 #homepage-heading {
   text-align: center;
+  margin-top: 1.5em;
 }
 
 .cards {
   display: grid;
   grid-template-columns: repeat(2, 1fr);
-  gap: 10px;
-  margin: 2em 0;
+  gap: 12px;
+  margin: 3em 0;
 }
 
 @media only screen and (max-width: 420px) {
@@ -184,10 +198,11 @@ footer a, footer a:visited {
     grid-template-columns: 1fr;
   }
 }
-.cards > div {
-  padding: 1em;
-  background: #eee;
-  border-radius: 8px;
+/* boxes: homepage cards, notes (blockquote), blog comments */
+.cards > div, blockquote, div.comment-content {
+  padding: 1em 1.25em;
+  background: var(--surface);
+  border-radius: 16px;
 }
 
 .cards b {
@@ -259,7 +274,7 @@ body {
   font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
   font-size: 1.0625rem;
   line-height: 1.5;
-  color: #1a1a1a;
+  color: var(--text);
 }
 
 h1, h2, h3, h4 {
@@ -277,7 +292,7 @@ h2 {
 }
 
 a, a:visited {
-  color: #1e6bb8;
+  color: var(--link);
   text-decoration: none;
 }
 
@@ -289,18 +304,55 @@ time {
   font-style: italic;
 }
 
-code, pre, blockquote {
-  background-color: #eee;
-  overflow-x: scroll;
+code, pre {
+  background-color: var(--surface);
+  overflow-x: auto;
 }
 
-pre, blockquote {
+pre {
   margin: 0;
   padding: 2px 1em;
 }
 
 blockquote {
-  font-style: italic;
+  margin: 1em 0;
+}
+blockquote p {
+  margin: 0.5em 0;
+}
+
+/* command box with copy button, eg. on the download page and below blog posts */
+.command {
+  position: relative;
+  background: var(--surface);
+  border: 1px solid #ccc;
+  border-radius: 8px;
+}
+.command pre {
+  margin: 0;
+  padding: 0.5em 2.5em 0.5em 0.75em;
+  background: none;
+  line-height: 1.5;
+}
+.command .copy-btn {
+  position: absolute;
+  top: 0;
+  right: 0;
+  display: flex;
+  box-sizing: content-box;
+  width: 32px;
+  height: 32px;
+  padding: 4px 4px 0 0;
+  align-items: center;
+  justify-content: center;
+  border: none;
+  border-radius: 8px;
+  background: var(--surface);
+  color: #333;
+  cursor: pointer;
+}
+.command .copy-btn:hover {
+  background: var(--border);
 }
 
 code {
@@ -322,7 +374,7 @@ table td, table th {
 }
 table th {
   text-align: left;
-  background-color: #eee;
+  background-color: var(--surface);
 }
 
 .socials {
@@ -424,10 +476,11 @@ main h1:hover .anchor::before {
   display: inline-block;
   padding: 0.4em 1.1em;
   border-radius: 999px;
-  background: #364e59;
+  background: var(--accent);
   color: #fff !important;
   font-weight: 600;
   text-decoration: none;
+  cursor: pointer;
 }
 main .download-btn, main .cta-button {
   margin: 10px 0;

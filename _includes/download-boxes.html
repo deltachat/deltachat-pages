@@ -53,7 +53,7 @@
                 </a>
                 <details class="install" name="install">
                     <summary><img src="../assets/badges/homebrew.webp" alt="" width=32 height=32 /><span><small>Get with</small>Homebrew</span></summary>
-                    <div><pre>brew install --cask deltachat</pre></div>
+                    <div class="command"><pre>brew install --cask deltachat</pre></div>
                 </details>
             </div>
             <div class="descr">
@@ -80,7 +80,7 @@
                 </a>
                 <details class="install" name="install">
                     <summary><img src="../assets/badges/winget.webp" alt="" width=32 height=32 /><span><small>Get with</small>Winget</span></summary>
-                    <div><pre>winget install 9PJTXX7HN3PK</pre></div>
+                    <div class="command"><pre>winget install 9PJTXX7HN3PK</pre></div>
                 </details>
             </div>
             <div class="descr">
@@ -107,11 +107,11 @@
                 </a>
                 <details class="install" name="install">
                     <summary><img src="../assets/badges/flatpak.webp" alt="" width=32 height=32 /><span><small>Get with</small>Flatpak</span></summary>
-                    <div><pre>flatpak install flathub chat.delta.desktop</pre></div>
+                    <div class="command"><pre>flatpak install flathub chat.delta.desktop</pre></div>
                 </details>
                 <details class="install" name="install">
                     <summary><img src="../assets/badges/debian.webp" alt="" width=32 height=32 /><span><small>Get for</small>Debian &amp; Ubuntu</span></summary>
-                    <div><pre>sudo mkdir -p /etc/apt/keyrings
+                    <div class="command"><pre>sudo mkdir -p /etc/apt/keyrings
 
 curl -fsSL https://delta.chat/assets/deltachat_certificate.asc.txt | sudo tee /etc/apt/keyrings/deltachat.asc &gt; /dev/null
 
@@ -156,19 +156,19 @@ sudo apt update &amp;&amp; sudo apt install deltachat-desktop</pre></div>
             <div class="buttons">
                 <details class="install" name="install">
                     <summary><img src="../assets/badges/archlinux.webp" alt="" width=32 height=32 /><span><small>Get for</small>Arch Linux</span></summary>
-                    <div><pre>sudo pacman -S deltachat-desktop</pre></div>
+                    <div class="command"><pre>sudo pacman -S deltachat-desktop</pre></div>
                 </details>
                 <details class="install" name="install">
                     <summary><img src="../assets/badges/nixos.webp" alt="" width=32 height=32 /><span><small>Get with</small>Nix</span></summary>
-                    <div><pre>nix-env -f "&lt;nixpkgs&gt;" -iA deltachat-desktop</pre></div>
+                    <div class="command"><pre>nix-env -f "&lt;nixpkgs&gt;" -iA deltachat-desktop</pre></div>
                 </details>
                 <details class="install" name="install">
                     <summary><img src="../assets/badges/snapcraft.webp" alt="" width=32 height=32 /><span><small>Get with</small>Snap</span></summary>
-                    <div><pre>sudo snap install deltachat-desktop</pre></div>
+                    <div class="command"><pre>sudo snap install deltachat-desktop</pre></div>
                 </details>
                 <details class="install" name="install">
                     <summary><img src="../assets/badges/freebsd.webp" alt="" width=32 height=32 /><span><small>Get for</small>FreeBSD</span></summary>
-                    <div><pre>pkg install deltachat-desktop</pre></div>
+                    <div class="command"><pre>pkg install deltachat-desktop</pre></div>
                 </details>
                 <a href="https://git.chaotic.ninja/shinyoukai/deltachat-overlay#usage"><img src="../assets/badges/gentoo.webp" alt="" width=32 height=32 /><span><small>Get for</small>Gentoo</span></a>
                 <a href="https://software.opensuse.org/download.html?project=home%3Aoberkut&package=deltachat-desktop"><img src="../assets/badges/opensuse.webp" alt="" width=32 height=32 /><span><small>Fedora, Mageia &amp;</small>openSUSE</span></a>
@@ -203,3 +203,4 @@ sudo apt update &amp;&amp; sudo apt install deltachat-desktop</pre></div>
     </div>
 </div>
 <script>{% include download-page.js %}</script>
+<script>{% include copy-buttons.js %}</script>
