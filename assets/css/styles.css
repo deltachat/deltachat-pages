@@ -61,11 +61,9 @@ body, nav ul, nav ul li {
 }
 
 nav {
-  text-align: center;
   margin-bottom: 1em;
-  padding: 8px 5px;
-  background-color: #566a73;
-  background-image: linear-gradient(120deg, #77888f, #364e59);
+  padding: 12px 16px;
+  border-bottom: 1px solid #e5e5e5;
 }
 
 nav ul {
@@ -73,14 +71,35 @@ nav ul {
   align-items: center;
   justify-content: center;
   flex-wrap: wrap;
-  gap: 0.5em;
+  gap: 0.5em 1.25em;
+  max-width: 1100px;
+  margin-inline: auto;
 }
 
 nav li {
   display: inline-block;
 }
 nav li a, nav li a:visited {
+  color: #1a1a1a;
+  font-weight: 500;
+}
+/* logo and name: own line on small screens, left of the links on wider ones */
+nav li.brand {
+  flex-basis: 100%;
+  text-align: center;
+}
+nav li.brand a {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 1.25rem;
+  font-weight: 700;
+}
+nav a.nav-download, nav a.nav-download:visited {
+  background: #364e59;
   color: #fff;
+  padding: 0.4em 1.1em;
+  border-radius: 999px;
 }
 
 main {
@@ -169,13 +188,11 @@ footer a, footer a:visited {
 
 @media only screen and (min-width: 640px) {
   nav {
-    padding: 10px 0;
+    padding: 14px 24px;
   }
-  nav ul {
-    gap: 1em;
-  }
-  nav li a, nav li a:visited {
-    font-size: 1.125rem;
+  nav li.brand {
+    flex-basis: auto;
+    margin-inline-end: auto;
   }
   .cards {
     grid-template-columns: repeat(3, 1fr);
@@ -219,25 +236,24 @@ p.blogdate {
 }
 
 body {
-  font-family: Arial, Verdana, Helvetica, sans-serif;
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  font-size: 1.0625rem;
   line-height: 1.5;
+  color: #1a1a1a;
 }
 
-nav, h1, h2, h3, h4, h5, h6 {
-  font-family: Tahoma, sans-serif;
+h1, h2, h3, h4 {
+  font-weight: 700;
+  line-height: 1.2;
+  letter-spacing: -0.01em;
 }
 
-h1, h2 {
-  font-weight: normal;
-  font-size: 1.625rem;
+h1 {
+  font-size: clamp(1.75rem, 4vw, 2.25rem);
 }
 
-h3 {
-  color: #159957;
-}
-
-h4 {
-  color: #159957;
+h2 {
+  font-size: 1.5rem;
 }
 
 a, a:visited {
