@@ -86,13 +86,13 @@ document.addEventListener('click', function (e) {
 
 {% if page.name == "index.md" %}
 <div class="recent-posts">
-<h2>News</h2>
+<h2>{{ tx.news | default: txEn.news }}</h2>
 <ul>
 {% for post in site.posts limit:3 %}
 <li><time datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: "%B %d, %Y" }}</time> <a href="..{{ post.url }}">{{ post.title }}</a></li>
 {% endfor %}
 </ul>
-<p><a href="blog">More...</a></p>
+<p><a href="blog">{{ tx.more | default: txEn.more }}</a></p>
 </div>
 {% endif %}
 
