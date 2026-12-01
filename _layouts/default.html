@@ -42,6 +42,13 @@
 <li><a href="download" class="download-btn">{%if tx.menu.download != ""%}{{ tx.menu.download }}{%else%}{{ txEn.menu.download }}{%endif%}</a></li>
 </ul>
 </nav>
+<script>
+// close the expanded menu when tapping outside; without javascript, ☰ still opens and closes it
+document.addEventListener('click', function (e) {
+	var toggle = document.getElementById('menu-toggle');
+	if (toggle.checked && !toggle.parentNode.contains(e.target)) toggle.checked = false;
+});
+</script>
 </header>
 
 <main>
