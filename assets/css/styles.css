@@ -92,6 +92,11 @@ nav a, nav a:visited {
   color: var(--text);
   font-weight: 500;
 }
+nav a[aria-current] {
+  text-decoration: underline;
+  text-decoration-thickness: 2px;
+  text-underline-offset: 6px;
+}
 nav .logo {
   display: inline-flex;
   align-items: center;

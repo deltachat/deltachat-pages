@@ -2,6 +2,13 @@
 <html lang="{{page.lang}}" {% if page.lang == "fa" %}dir="rtl"{% endif %}>
 {% assign tx = site.data.lang[page.lang][page.lang] %}
 {% assign txEn = site.data.lang['en']['en'] %}
+{% comment %} menu entry to mark as current; sub-pages are listed with their menu entry {% endcomment %}
+{% case page.name %}
+  {% when "blog.md" %}{% assign menu = "blog" %}
+  {% when "contribute.md", "donate.md", "community-standards.md" %}{% assign menu = "contribute" %}
+  {% when "help.md", "legacy-move.md" %}{% assign menu = "help" %}
+{% endcase %}
+{% if page.is_post %}{% assign menu = "blog" %}{% endif %}
 
 
 <head>
@@ -36,9 +43,9 @@
 <input type="checkbox" id="menu-toggle" aria-label="Menu">
 <label for="menu-toggle" aria-hidden="true">☰</label>
 <ul>
-<li><a href="blog">{%if tx.menu.blog != ""%}{{ tx.menu.blog }}{%else%}{{ txEn.menu.blog }}{%endif%}</a></li>
-<li><a href="contribute">{%if tx.menu.contribute != ""%}{{ tx.menu.contribute }}{%else%}{{ txEn.menu.contribute }}{%endif%}</a></li>
-<li><a href="help">{%if tx.menu.help != ""%}{{ tx.menu.help }}{%else%}{{ txEn.menu.help }}{%endif%}</a></li>
+<li><a href="blog"{% if menu == "blog" %} aria-current="page"{% endif %}>{%if tx.menu.blog != ""%}{{ tx.menu.blog }}{%else%}{{ txEn.menu.blog }}{%endif%}</a></li>
+<li><a href="contribute"{% if menu == "contribute" %} aria-current="page"{% endif %}>{%if tx.menu.contribute != ""%}{{ tx.menu.contribute }}{%else%}{{ txEn.menu.contribute }}{%endif%}</a></li>
+<li><a href="help"{% if menu == "help" %} aria-current="page"{% endif %}>{%if tx.menu.help != ""%}{{ tx.menu.help }}{%else%}{{ txEn.menu.help }}{%endif%}</a></li>
 <li><a href="download" class="download-btn">{%if tx.menu.download != ""%}{{ tx.menu.download }}{%else%}{{ txEn.menu.download }}{%endif%}</a></li>
 </ul>
 </nav>
