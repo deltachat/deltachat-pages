@@ -62,6 +62,7 @@ summary {
   --link: #1e6bb8;
   --surface: #f2f3f5;   /* cards, notes, comments, footer */
   --border: #e5e5e5;
+  --shadow: 0 6px 12px rgba(0, 0, 0, 0.08);   /* popovers: menu, language, download commands, changelogs */
 }
 
 
@@ -130,7 +131,7 @@ nav ul {
   list-style: none;
   background: #fff;
   border-bottom: 1px solid var(--border);
-  box-shadow: 0 6px 12px rgba(0, 0, 0, 0.08);
+  box-shadow: var(--shadow);
 }
 #menu-toggle:checked ~ ul {
   display: flex;
@@ -430,6 +431,7 @@ table th {
   background: #fff;
   border: 1px solid #BBB;
   border-radius: 5px;
+  box-shadow: var(--shadow);
   text-align: start;
   white-space: nowrap;
 }

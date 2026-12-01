@@ -72,6 +72,7 @@ div.download-content details.install > div {
   left: 2em;
   right: 0;
   z-index: 1;
+  box-shadow: var(--shadow);
 }
 
 #boxes-summary[hidden] {
@@ -119,5 +120,6 @@ div.download-content details.changelogs > div {
   background: #fff;
   border: 1px solid #BBB;
   border-radius: 5px;
+  box-shadow: var(--shadow);
   white-space: nowrap;
 }
