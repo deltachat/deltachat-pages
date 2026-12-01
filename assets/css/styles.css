@@ -73,6 +73,7 @@ body {
 }
 
 header {
+  position: relative;
   margin-bottom: 1em;
   border-bottom: 1px solid var(--border);
 }
@@ -114,15 +115,22 @@ nav .brand {
 #menu-toggle:focus-visible + label {
   outline: 2px solid var(--accent);
 }
+/* opened menu: overlay below the header */
 nav ul {
-  order: 2;
+  position: absolute;
+  top: 100%;
+  left: 0;
+  right: 0;
+  z-index: 2;
   display: none;
-  flex-basis: 100%;
   flex-direction: column;
   gap: 0.75em;
   margin: 0;
-  padding: 0.5em 0;
+  padding: 0.75em 16px 1em;
   list-style: none;
+  background: #fff;
+  border-bottom: 1px solid var(--border);
+  box-shadow: 0 6px 12px rgba(0, 0, 0, 0.08);
 }
 #menu-toggle:checked ~ ul {
   display: flex;
@@ -222,13 +230,14 @@ footer a, footer a:visited {
     display: none;
   }
   nav ul {
-    order: 0;
+    position: static;
     display: flex;
-    flex-basis: auto;
     flex-direction: row;
     align-items: center;
     gap: 1.25em;
     padding: 0;
+    border: none;
+    box-shadow: none;
   }
   .cards {
     grid-template-columns: repeat(3, 1fr);
