@@ -2,8 +2,7 @@
 {% assign mastodon_user = "delta" %}
 <link rel="stylesheet" href="../assets/css/comments.css">
 <div class="article-content">
-<br>
-<div id="comments-list" style="border-top: 1px solid #BBB;"></div>
+<div id="comments-list"></div>
 <p><a id="load-comment" class="cta-button" href="https://{{ mastodon_instance }}/@{{ mastodon_user }}/{{ page.com_id }}">Show Comments</a></p>
 <div id="comments-hint" hidden>
 <p>You can reply on any Fediverse (Mastodon, Pleroma, etc.) website or app by pasting this URL into the search field of your client:</p>
@@ -20,7 +19,7 @@
         const data = await response.json();
         let commentsList = document.getElementById('comments-list');
         if (data.descendants && data.descendants.length > 0) {
-	    let commentsHeadline = document.createElement('h2');
+	    let commentsHeadline = document.createElement('h1');
 	    commentsHeadline.innerText = 'Comments';
 	    commentsList.appendChild(commentsHeadline);
             let descendants = data.descendants;

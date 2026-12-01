@@ -44,3 +44,11 @@ div.comment-content .comment-date{
         text-align: right;
     }
 }
+
+/* "Show Comments" sits where the "Comments" headline appears after loading */
+#load-comment{
+    margin-top: 3em;
+}
+#comments-list h1{
+    margin-top: 2em;
+}
