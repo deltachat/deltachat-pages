@@ -57,7 +57,7 @@ summary {
 
 :root {
   --text: #1a1a1a;
-  --muted: #757575;
+  --muted: #888;
   --accent: #364e59;
   --link: #1e6bb8;
   --surface: #f2f3f5;   /* cards, notes, comments, footer */
