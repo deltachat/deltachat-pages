@@ -20,10 +20,10 @@ div.comment-content{
     padding: 1rem 0 0;
 }
 .mastodon-comment-content{
-    text-decoration: none;
-    padding-bottom: .6rem;
-    padding-right: .6rem;
-    padding-left: 80px;
+    display: flow-root;
+}
+.mastodon-comment-content p:last-child{
+    margin-bottom: 0;
 }
 
 div.mastodon-username{
