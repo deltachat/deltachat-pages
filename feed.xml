@@ -4,10 +4,10 @@ layout: null
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
 	<channel>
-		<title>{{ site.data.meta.name | xml_escape }}</title>
-		<description>{{ site.data.meta.description | xml_escape }}</description>		
-		<link>{{ site.data.meta.url }}</link>
-		<atom:link href="{{ site.data.meta.url }}/feed.xml" rel="self" type="application/rss+xml" />
+		<title>Delta Chat</title>
+		<description>Decentralized and Secure Messenger</description>
+		<link>https://delta.chat</link>
+		<atom:link href="https://delta.chat/feed.xml" rel="self" type="application/rss+xml" />
 		{% for post in site.posts limit:10 %}
 			{% if post.title %}
 			{% if post.url %}
@@ -15,8 +15,8 @@ layout: null
 				<title>{{ post.title | xml_escape }}</title>
 				<description>{{ post.content | xml_escape }}</description>
 				<pubDate>{{ post.date | date_to_rfc822 }}</pubDate>
-				<link>{{ site.data.meta.url }}{{ post.url }}</link>
-				<guid isPermaLink="true">{{ site.data.meta.url }}{{ post.url }}</guid>
+				<link>https://delta.chat{{ post.url }}</link>
+				<guid isPermaLink="true">https://delta.chat{{ post.url }}</guid>
 			</item>
 			{% endif %}
 			{% endif %}
