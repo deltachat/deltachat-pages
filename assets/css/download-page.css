@@ -86,7 +86,7 @@ div.download-content details.install > div {
 }
 
 details.noupgrades summary {
-  color: #1e6bb8;
+  color: var(--link);
   cursor: pointer;
   list-style: none;
 }
@@ -104,7 +104,7 @@ div.download-content details.changelogs {
   position: relative;
 }
 div.download-content details.changelogs summary {
-  color: #1e6bb8;
+  color: var(--link);
   cursor: pointer;
   list-style: none;
 }
