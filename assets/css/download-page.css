@@ -72,6 +72,7 @@ div.download-content details.install > div {
   left: 2em;
   right: 0;
   z-index: 1;
+  border-color: var(--border);
   box-shadow: var(--shadow);
 }
 
@@ -118,7 +119,7 @@ div.download-content details.changelogs > div {
   gap: 0.3em;
   padding: 0.8em 1em;
   background: #fff;
-  border: 1px solid #BBB;
+  border: 1px solid var(--border);
   border-radius: 5px;
   box-shadow: var(--shadow);
   white-space: nowrap;
