@@ -204,9 +204,6 @@ footer a, footer a:visited {
 .recent-posts li {
   margin: 0.5em 0;
 }
-.recent-posts time {
-  margin-inline-end: 0.5em;
-}
 
 #homepage-heading {
   text-align: center;

@@ -11,7 +11,7 @@
     <h2>{{ post.title }}</h2>
   </a>
   <p>
-    <time datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: "%B %d, %Y" }}</time> -
+    <time datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: "%B %Y" }}</time> -
     {{ post.excerpt | strip_html | truncatewords: 30 }}
     <a href="..{{ post.url }}">Read on...</a>
   </p>

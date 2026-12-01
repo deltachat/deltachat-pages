@@ -43,7 +43,7 @@
 <input type="checkbox" id="menu-toggle" aria-label="Menu">
 <label for="menu-toggle" aria-hidden="true">☰</label>
 <ul>
-<li><a href="blog"{% if menu == "blog" %} aria-current="page"{% endif %}>{%if tx.menu.blog != ""%}{{ tx.menu.blog }}{%else%}{{ txEn.menu.blog }}{%endif%}</a></li>
+<li><a href="blog"{% if menu == "blog" %} aria-current="page"{% endif %}>{{ tx.news | default: txEn.news }}</a></li>
 <li><a href="contribute"{% if menu == "contribute" %} aria-current="page"{% endif %}>{%if tx.menu.contribute != ""%}{{ tx.menu.contribute }}{%else%}{{ txEn.menu.contribute }}{%endif%}</a></li>
 <li><a href="help"{% if menu == "help" %} aria-current="page"{% endif %}>{%if tx.menu.help != ""%}{{ tx.menu.help }}{%else%}{{ txEn.menu.help }}{%endif%}</a></li>
 <li><a href="download" class="download-btn">{%if tx.menu.download != ""%}{{ tx.menu.download }}{%else%}{{ txEn.menu.download }}{%endif%}</a></li>
@@ -89,7 +89,7 @@ document.addEventListener('click', function (e) {
 <h2>{{ tx.news | default: txEn.news }}</h2>
 <ul>
 {% for post in site.posts limit:3 %}
-<li><time datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: "%B %d, %Y" }}</time> <a href="..{{ post.url }}">{{ post.title }}</a></li>
+<li><time datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: "%B %Y" }}</time> - <a href="..{{ post.url }}">{{ post.title }}</a></li>
 {% endfor %}
 </ul>
 <p><a href="blog">{{ tx.more | default: txEn.more }}</a></p>
