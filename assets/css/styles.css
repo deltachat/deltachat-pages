@@ -424,10 +424,6 @@ table th {
   white-space: nowrap;
 }
 
-h1:hover .anchor::before, h2:hover .anchor::before, h3:hover .anchor::before, h4:hover .anchor::before, h5:hover .anchor::before, h6:hover .anchor::before {
-  content: "🔗";
-}
-
 .footnotes {
   margin-top: 4em;
   margin-bottom: 4em;
@@ -466,10 +462,6 @@ sup[role=doc-noteref]:after {
   }
 }
 
-
-main h1:hover .anchor::before {
-  content: unset;
-}
 
 /* buttons: "Download" in the menu, "Get Delta Chat", "Donate Money" etc. */
 .download-btn, .download-btn:hover, .download-btn:visited,
