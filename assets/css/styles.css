@@ -55,51 +55,64 @@ summary {
 /* basic layout: mobile first
 *******************************************************************************/
 
-body, nav ul, nav ul li {
+body {
   margin: 0;
-  padding: 0;
 }
 
-nav {
+header {
   margin-bottom: 1em;
-  padding: 12px 16px;
   border-bottom: 1px solid #e5e5e5;
 }
 
-nav ul {
+nav {
   display: flex;
-  align-items: center;
-  justify-content: center;
   flex-wrap: wrap;
+  align-items: center;
   gap: 0.5em 1.25em;
   max-width: 1100px;
   margin-inline: auto;
+  padding: 12px 16px;
 }
-
-nav li {
-  display: inline-block;
-}
-nav li a, nav li a:visited {
+nav a, nav a:visited {
   color: #1a1a1a;
   font-weight: 500;
 }
-/* logo and name: own line on small screens, left of the links on wider ones */
-nav li.brand {
-  flex-basis: 100%;
-  text-align: center;
-}
-nav li.brand a {
+nav .brand {
   display: inline-flex;
   align-items: center;
   gap: 8px;
+  margin-inline-end: auto;
   font-size: 1.25rem;
   font-weight: 700;
 }
-nav a.nav-download, nav a.nav-download:visited {
-  background: #364e59;
-  color: #fff;
-  padding: 0.4em 1.1em;
-  border-radius: 999px;
+
+/* small screens: links are behind a hamburger, toggled by a checkbox, no javascript needed */
+#menu-toggle {
+  position: absolute;
+  opacity: 0;
+  pointer-events: none;
+}
+#menu-toggle + label {
+  order: 1;
+  font-size: 1.5rem;
+  line-height: 1;
+  cursor: pointer;
+}
+#menu-toggle:focus-visible + label {
+  outline: 2px solid #364e59;
+}
+nav ul {
+  order: 2;
+  display: none;
+  flex-basis: 100%;
+  flex-direction: column;
+  gap: 0.75em;
+  margin: 0;
+  padding: 0.5em 0;
+  list-style: none;
+}
+#menu-toggle:checked ~ ul {
+  display: flex;
 }
 
 main {
@@ -190,9 +203,16 @@ footer a, footer a:visited {
   nav {
     padding: 14px 24px;
   }
-  nav li.brand {
+  #menu-toggle + label {
+    display: none;
+  }
+  nav ul {
+    order: 0;
+    display: flex;
     flex-basis: auto;
-    margin-inline-end: auto;
+    flex-direction: row;
+    gap: 1.25em;
+    padding: 0;
   }
   .cards {
     grid-template-columns: repeat(3, 1fr);
@@ -393,28 +413,22 @@ sup[role=doc-noteref]:after {
   }
 }
 
-.cta-button, .cta-button:hover, .cta-button:visited {
-  border: 1.5px solid #a4c2d0;
-  border-radius: 5px;
-  padding: 10px;
-  display: inline-block;
-  margin: 10px 0;
-  background: linear-gradient(120deg, #77888f, #364e59);
-  color: white !important;
-  font-weight: bold;
-}
 
 main h1:hover .anchor::before {
   content: unset;
 }
 
-.download-btn, .download-btn:hover, .download-btn:visited {
-  border-radius: 5px;
-  padding: 10px;
+/* buttons: "Download" in the menu, "Get Delta Chat", "Donate Money" etc. */
+.download-btn, .download-btn:hover, .download-btn:visited,
+.cta-button, .cta-button:hover, .cta-button:visited {
   display: inline-block;
-  margin: 10px 0;
+  padding: 0.4em 1.1em;
+  border-radius: 999px;
   background: #364e59;
-  color: white !important;
-  font-weight: bold;
+  color: #fff !important;
+  font-weight: 600;
   text-decoration: none;
+}
+main .download-btn, main .cta-button {
+  margin: 10px 0;
 }

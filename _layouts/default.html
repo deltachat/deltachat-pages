@@ -32,13 +32,15 @@
 
 <header>
 <nav>
+<a class="brand" href="../{{page.lang}}/"><img src="../assets/logos/delta-chat.svg" width="32" height="32" alt=""/>Delta Chat</a>
+<input type="checkbox" id="menu-toggle" aria-label="Menu">
+<label for="menu-toggle" aria-hidden="true">☰</label>
 <ul>
-<li class="brand"><a href="../{{page.lang}}/"><img src="../assets/logos/delta-chat.svg" width="32" height="32" alt=""/>Delta Chat</a></li>
 <li><a href="blog">{%if tx.menu.blog != ""%}{{ tx.menu.blog }}{%else%}{{ txEn.menu.blog }}{%endif%}</a></li>
 <li><a href="contribute">{%if tx.menu.contribute != ""%}{{ tx.menu.contribute }}{%else%}{{ txEn.menu.contribute }}{%endif%}</a></li>
 <li><a href="help">{%if tx.menu.help != ""%}{{ tx.menu.help }}{%else%}{{ txEn.menu.help }}{%endif%}</a></li>
-<li><a href="download" class="nav-download">{%if tx.menu.download != ""%}{{ tx.menu.download }}{%else%}{{ txEn.menu.download }}{%endif%}</a></li>
 </ul>
+<a href="download" class="download-btn">{%if tx.menu.download != ""%}{{ tx.menu.download }}{%else%}{{ txEn.menu.download }}{%endif%}</a>
 </nav>
 </header>
 
