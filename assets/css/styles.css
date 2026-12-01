@@ -107,7 +107,7 @@ nav .brand {
 }
 #menu-toggle + label {
   order: 1;
-  font-size: 1.5rem;
+  font-size: 2rem;
   line-height: 1;
   cursor: pointer;
 }
