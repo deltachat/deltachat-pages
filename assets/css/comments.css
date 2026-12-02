@@ -8,6 +8,7 @@ img.avatar{
 
 div.comment-content{
   min-height: 64px;
+  overflow-wrap: anywhere; /* long words or links must not break the layout */
 }
 
 .comment-author{
@@ -24,12 +25,6 @@ div.comment-content{
 }
 .mastodon-comment-content p:last-child{
     margin-bottom: 0;
-}
-
-div.comment-content .comment-date{
-    font-size: 0.8rem;
-    font-weight: 400;
-    text-align: right;
 }
 
 /* "Show Comments" sits where the "Comments" headline appears after loading */

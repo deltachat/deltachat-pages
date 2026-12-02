@@ -53,7 +53,10 @@
         userLink.innerHTML = response.account.display_name + ' @' + response.account.username;
     
         let commentDate = document.createElement('a');
-        commentDate.classList.add('comment-date'); commentDate.setAttribute('href',response.url); commentDate.innerHTML = response.created_at.substr(0,10);
+        commentDate.setAttribute('href',response.url);
+        let commentTime = document.createElement('time');
+        commentTime.setAttribute('datetime', response.created_at); commentTime.textContent = response.created_at.substr(0,10);
+        commentDate.appendChild(commentTime);
     
         let commentContents = document.createElement('div');
         commentContents.classList.add('mastodon-comment-content'); commentContents.innerHTML = response.content;

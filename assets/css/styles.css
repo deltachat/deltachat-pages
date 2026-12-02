@@ -344,7 +344,7 @@ blockquote p {
 .command {
   position: relative;
   background: var(--surface);
-  border: 1px solid #ccc;
+  border: 1px solid var(--border);
   border-radius: 8px;
 }
 .command pre {
@@ -366,7 +366,7 @@ blockquote p {
   justify-content: center;
   border: none;
   border-radius: 8px;
-  background: var(--surface);
+  background: inherit; /* same as the box, also covers scrolled text */
   color: #333;
   cursor: pointer;
 }
