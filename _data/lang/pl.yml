@@ -9,14 +9,14 @@ pl:
     download: Pobierz
     blog: Blog
     contribute: Wsparcie
-    help: ""
+    help: Pomoc
     forum: Forum
 
   donate: Dotacje
   imprint: Wydawca
   privacy: Polityka prywatności
   language: Język
-  news: ""
+  news: Blog
   more: ""
 
   download:
