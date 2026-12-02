@@ -4,9 +4,7 @@
 <div class="post-box">
   <a href="..{{ post.url }}">
     {% if post.image %}
-    <div class="featured-image">
-      <img src="{{ post.image }}" />
-    </div>
+    <img class="featured-image" src="{{ post.image }}" alt="" />
     {% endif %}
     <h2>{{ post.title }}</h2>
   </a>

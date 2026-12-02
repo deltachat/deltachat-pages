@@ -186,16 +186,15 @@ footer a, footer a:visited {
 }
 
 .featured-image {
+  display: block;
   margin-top: 1em;
   margin-bottom: -2em;
-  overflow: hidden;
-  max-height: 150px !important;
-  max-width: 220px;
+  width: 220px;
+  height: 150px; /* fixed size, so text does not move when the image loads */
+  max-width: 100%;
   border-radius: 10px;
-}
-
-.featured-image img {
-  width: 100%;
+  object-fit: cover;
+  object-position: top;
 }
 
 #homepage-heading ~ p {
