@@ -44,8 +44,8 @@
 <label for="menu-toggle" aria-hidden="true">☰</label>
 <ul>
 <li><a href="blog"{% if menu == "blog" %} aria-current="page"{% endif %}>{{ tx.news | default: txEn.news }}</a></li>
-<li><a href="contribute"{% if menu == "contribute" %} aria-current="page"{% endif %}>{%if tx.menu.contribute != ""%}{{ tx.menu.contribute }}{%else%}{{ txEn.menu.contribute }}{%endif%}</a></li>
 <li><a href="help"{% if menu == "help" %} aria-current="page"{% endif %}>{%if tx.menu.help != ""%}{{ tx.menu.help }}{%else%}{{ txEn.menu.help }}{%endif%}</a></li>
+<li><a href="contribute"{% if menu == "contribute" %} aria-current="page"{% endif %}>{%if tx.menu.contribute != ""%}{{ tx.menu.contribute }}{%else%}{{ txEn.menu.contribute }}{%endif%}</a></li>
 <li><a href="download" class="download-btn">{%if tx.menu.download != ""%}{{ tx.menu.download }}{%else%}{{ txEn.menu.download }}{%endif%}</a></li>
 </ul>
 </nav>
