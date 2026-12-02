@@ -196,8 +196,7 @@ footer a, footer a:visited {
   height: 150px; /* fixed size, so text does not move when the image loads */
   max-width: 100%;
   border-radius: 10px;
-  object-fit: cover;
-  object-position: top;
+  object-fit: contain;
 }
 
 #homepage-heading ~ p {
