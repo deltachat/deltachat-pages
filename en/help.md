@@ -785,8 +785,7 @@ and have other limitations, see [Provider Overview](https://providers.delta.chat
 Chatmail uses the default INBOX for relay; ensure the provider setup does too. 
 
 Also note that Delta Chat does not support sending or receiving unencrypted emails.
-See the [announcement blog post](https://delta.chat/en/2026-11-07-pin-messages-and-multi-relay-onboarding#delta-chat-will-soon-stop-supporting-unencrypted-email)
-for more.
+
 
 ### I want to manage my own server for Delta Chat. What do you recommend?
 
@@ -854,11 +853,9 @@ Delta Chat does not query, publish or interact with any OpenPGP key servers.
 ### Are messages end-to-end encrypted? {#whene2e}
 
 All messages in Delta Chat are **end-to-end encrypted**.
-Since the Delta Chat Version 2.70 release series (November 2026) 
-messages can't be unencrypted anymore.
 
-See the [announcement blog post](https://delta.chat/en/2026-11-07-pin-messages-and-multi-relay-onboarding#delta-chat-will-soon-stop-supporting-unencrypted-email)
-for more.
+Since the [Delta Chat Version 2.70 announcement](https://delta.chat/en/2026-11-07-pin-messages-and-multi-relay-onboarding#delta-chat-will-soon-stop-supporting-unencrypted-email)
+messages can't be unencrypted anymore.
 
 
 ### Are attachments (pictures, files, audio etc.) end-to-end encrypted?
