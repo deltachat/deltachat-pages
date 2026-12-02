@@ -37,7 +37,6 @@ sk:
     changelogs: ""
     verify_downloads: ""
     copy: Kopírovať
-    copied: ""
 
   help:
     offline_hint: ""

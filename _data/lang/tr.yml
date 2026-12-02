@@ -37,7 +37,6 @@ tr:
     changelogs: ""
     verify_downloads: ""
     copy: Kopyala
-    copied: ""
 
   help:
     offline_hint: ""

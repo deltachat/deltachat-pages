@@ -37,7 +37,6 @@ nl:
     changelogs: Wijzigingslogs
     verify_downloads: Downloads verifiëren
     copy: Kopiëren
-    copied: Gekopieerd
 
   help:
     offline_hint: "Heb je weinig tijd? Dan kun je deze hulppagina ook in de app openen, zelfs zónder internet."

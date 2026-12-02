@@ -37,7 +37,6 @@ it:
     changelogs: Log delle modifiche
     verify_downloads: Verifica File Scaricato
     copy: Copia
-    copied: Copiato
 
   help:
     offline_hint: "Di fretta? Puoi leggere questo aiuto rilassato in qualsiasi momento all'interno dell'app, anche senza Internet."

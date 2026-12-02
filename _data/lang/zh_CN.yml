@@ -37,7 +37,6 @@ zh_CN:
     changelogs: ""
     verify_downloads: ""
     copy: 复制
-    copied: ""
 
   help:
     offline_hint: 现在还忙？您可以随时在应用程序中轻松阅读此帮助，即使在离线状态下。

@@ -37,7 +37,6 @@ gl:
     changelogs: Rexistro de cambios
     verify_downloads: Verificar descargas
     copy: Copiar
-    copied: Copiado
 
   help:
     offline_hint: "Tes présa? Podes ler esta axuda relaxadamente en calquera momento na aplicación, tamén sen Internet."

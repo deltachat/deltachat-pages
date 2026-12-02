@@ -37,7 +37,6 @@ cs:
     changelogs: ""
     verify_downloads: ""
     copy: Kopírovat
-    copied: ""
 
   help:
     offline_hint: "Spěcháte? Tuto nápovědu si můžete v klidu přečíst kdykoliv přímo v aplikaci, a to i bez internetu."

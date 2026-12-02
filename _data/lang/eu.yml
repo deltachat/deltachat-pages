@@ -37,7 +37,6 @@ eu:
     changelogs: ""
     verify_downloads: ""
     copy: Kopiatu
-    copied: ""
 
   help:
     offline_hint: "Presa al duzu? Laguntza-testu hau lasai irakurri ahal izango duzu edonoiz aplikazioaren barruan, baita internetik gabe ere."

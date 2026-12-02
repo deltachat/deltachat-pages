@@ -37,7 +37,6 @@ id:
     changelogs: ""
     verify_downloads: ""
     copy: Salin
-    copied: ""
 
   help:
     offline_hint: "Terburu-buru? Anda dapat membaca bantuan ini dengan santai kapan saja di dalam aplikasi, juga tanpa internet."

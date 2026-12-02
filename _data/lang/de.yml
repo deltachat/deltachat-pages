@@ -37,7 +37,6 @@ de:
     changelogs: Änderungsprotokolle
     verify_downloads: Downloads verifizieren
     copy: Kopieren
-    copied: Kopiert
 
   help:
     offline_hint: "In Eile? Du kannst diese Hilfe jederzeit entspannt in der App lesen, auch ohne Internet."

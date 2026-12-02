@@ -37,7 +37,6 @@ fa:
     changelogs: ""
     verify_downloads: ""
     copy: کپی
-    copied: ""
 
   help:
     offline_hint: عجله دارید؟ می‌توانید این راهنما را در خود برنامه هر زمان حتی بدون اینترنت بخوانید.

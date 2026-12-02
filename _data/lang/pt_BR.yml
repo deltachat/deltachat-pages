@@ -37,7 +37,6 @@ pt_BR:
     changelogs: ""
     verify_downloads: ""
     copy: Copiar
-    copied: ""
 
   help:
     offline_hint: ""

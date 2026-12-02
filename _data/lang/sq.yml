@@ -37,7 +37,6 @@ sq:
     changelogs: Regjistra ndryshimesh
     verify_downloads: Verifikoni Shkarkimet
     copy: Kopjoje
-    copied: U kopjua
 
   help:
     offline_hint: "Jeni me ngut? Mund të lexoni këtë ndihmë me qetësi kurdo që të jetë, brenda aplikacionit, edhe pa internet."

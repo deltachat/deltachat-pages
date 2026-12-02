@@ -37,7 +37,6 @@ pl:
     changelogs: ""
     verify_downloads: ""
     copy: Kopiuj
-    copied: ""
 
   help:
     offline_hint: "Spieszysz się? W każdej chwili możesz przeczytać tę pomoc w aplikacji, także bez internetu."

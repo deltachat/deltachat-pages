@@ -37,7 +37,6 @@ ca:
     changelogs: Registre de canvis
     verify_downloads: Verificar Baixades
     copy: Copiar
-    copied: Copiat
 
   help:
     offline_hint: "Amb pressa? Pots llegir aquesta ajuda amb tranquil·litat en qualsevol moment dins de l’app, fins i tot sense connexió a Internet."
