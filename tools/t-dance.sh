@@ -70,7 +70,7 @@ push_yml_to_tx() {
 	for tlang in ${tlangs[@]}; do
 		cp "../_data/lang/${tlang}.yml" "translations/delta-chat-pages.yml/${tlang}.yml"
 	done
-	tx push -t -f o:delta-chat:p:delta-chat-pages:r:yml
+	tx push -t -f delta-chat-pages.yml
 }
 
 
