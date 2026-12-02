@@ -1,5 +1,5 @@
 ---
-title: News
+title: Блог
 lang: ru
 ---
 
