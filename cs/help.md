@@ -1,8 +1,8 @@
 ---
-title: Help
+title: Časté dotazy
 lang: cs
 render_toc: true
-header: Questions & Answers
+header: Časté dotazy
 ---
 
 ## Co je Delta Chat?
