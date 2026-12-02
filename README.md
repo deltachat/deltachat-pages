@@ -118,6 +118,9 @@ for more info see the comments in `./tools/t-dance.sh`.
 
 - run `./tools/t-dance.sh pull`
 
+- to fix yml translations locally, pull, edit `_data/lang/<lang>.yml`
+  and run `./tools/t-dance.sh push-yml`
+
 
 ### Add a new page
 
