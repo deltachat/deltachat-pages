@@ -116,7 +116,15 @@ nav .logo {
   order: 1;
   font-size: 2rem;
   line-height: 1;
+  width: 1em; /* same width for ☰ and ✕ */
+  text-align: center;
   cursor: pointer;
+}
+#menu-toggle + label::before {
+  content: "☰";
+}
+#menu-toggle:checked + label::before {
+  content: "✕";
 }
 #menu-toggle:focus-visible + label {
   outline: 2px solid var(--accent);
