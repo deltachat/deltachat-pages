@@ -3,7 +3,7 @@ title: Contribute
 lang: en
 ---
 
-# Channels and repositories
+# Channels and Repositories
 
 For community interactions around Delta Chat please read our [Community Standards](community-standards).
 
