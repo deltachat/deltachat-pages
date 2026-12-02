@@ -23,7 +23,7 @@ pt_BR:
     other: Other platforms
     no_upgrades: ""
     no_upgrades_note: ""
-    source_code: Source Code
+    source_code: Código Fonte
     minimum: ""
     no_phone: ""
     dl_flathub: Download from Flathub
@@ -36,7 +36,7 @@ pt_BR:
     community_note: ""
     changelogs: ""
     verify_downloads: ""
-    copy: ""
+    copy: Copiar
     copied: ""
 
   help:

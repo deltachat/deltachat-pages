@@ -36,7 +36,7 @@ pt:
     community_note: ""
     changelogs: ""
     verify_downloads: ""
-    copy: ""
+    copy: Copiar
     copied: ""
 
   help:

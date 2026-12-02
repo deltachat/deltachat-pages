@@ -36,7 +36,7 @@ cs:
     community_note: ""
     changelogs: ""
     verify_downloads: ""
-    copy: ""
+    copy: Kopírovat
     copied: ""
 
   help:
