@@ -17,7 +17,7 @@ sk:
   privacy: "Zásady ochrany osobných údajov "
   language: Jazyk
   news: Blog
-  more: ""
+  more: Viac…
 
   download:
     other: Iné platformy
@@ -34,8 +34,8 @@ sk:
     gplay: Získajte ju v službe Google Play
     community_packages: ""
     community_note: ""
-    changelogs: ""
-    verify_downloads: ""
+    changelogs: Zoznam zmien
+    verify_downloads: Overiť stiahnuté súbory
     copy: Kopírovať
 
   help:

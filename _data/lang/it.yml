@@ -17,7 +17,7 @@ it:
   privacy: Informativa sulla privacy
   language: Lingua
   news: Blog
-  more: ""
+  more: Altro…
 
   download:
     other: Altre piattaforme
@@ -35,7 +35,7 @@ it:
     community_packages: Pacchetti Comunità
     community_note: Grazie alle distribuzioni Linux e alla comunità per questi pacchetti! Gli aggiornamenti potrebbero arrivare con un po' di ritardo.
     changelogs: Log delle modifiche
-    verify_downloads: Verifica File Scaricato
+    verify_downloads: Verifica dei download
     copy: Copia
 
   help:

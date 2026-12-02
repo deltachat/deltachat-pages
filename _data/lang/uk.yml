@@ -17,7 +17,7 @@ uk:
   privacy: Політика конфіденційності
   language: Мова
   news: Блог
-  more: ""
+  more: Більше…
 
   download:
     other: Інші платформи
@@ -34,8 +34,8 @@ uk:
     gplay: Отримати з Google Play
     community_packages: ""
     community_note: ""
-    changelogs: ""
-    verify_downloads: ""
+    changelogs: Список змін
+    verify_downloads: Перевірка завантажених файлів
     copy: Копіювати
 
   help:

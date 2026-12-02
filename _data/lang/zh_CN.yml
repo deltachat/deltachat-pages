@@ -17,7 +17,7 @@ zh_CN:
   privacy: 隐私政策
   language: 语言
   news: 博客
-  more: ""
+  more: 更多…
 
   download:
     other: 其他平台
@@ -34,8 +34,8 @@ zh_CN:
     gplay: 从 Google Play 获取
     community_packages: ""
     community_note: ""
-    changelogs: ""
-    verify_downloads: ""
+    changelogs: 更新日志
+    verify_downloads: 验证下载
     copy: 复制
 
   help:

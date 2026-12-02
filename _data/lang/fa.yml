@@ -17,7 +17,7 @@ fa:
   privacy: سیاست محرمانگی
   language: زبان
   news: وبلاگ
-  more: ""
+  more: بیشتر…
 
   download:
     other: بستر‌های دیگر
@@ -34,8 +34,8 @@ fa:
     gplay: دریافت از پلی گوگل
     community_packages: ""
     community_note: ""
-    changelogs: ""
-    verify_downloads: ""
+    changelogs: گزارش تغییرات
+    verify_downloads: راستی‌آزمایی بارگیری‌ها
     copy: کپی
 
   help:

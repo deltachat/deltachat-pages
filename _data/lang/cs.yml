@@ -17,7 +17,7 @@ cs:
   privacy: Zásady ochrany osobních údajů
   language: Jazyk
   news: Blog
-  more: ""
+  more: Více…
 
   download:
     other: Jíné technologie
@@ -34,8 +34,8 @@ cs:
     gplay: Získat z Google Play
     community_packages: ""
     community_note: ""
-    changelogs: ""
-    verify_downloads: ""
+    changelogs: Seznam změn
+    verify_downloads: Ověření stažených souborů
     copy: Kopírovat
 
   help:

@@ -17,7 +17,7 @@ id:
   privacy: Kebijakan Privasi
   language: Bahasa
   news: Blog
-  more: ""
+  more: Selengkapnya…
 
   download:
     other: Platform lainnya
@@ -34,8 +34,8 @@ id:
     gplay: Dapatkan di Google Play
     community_packages: ""
     community_note: ""
-    changelogs: ""
-    verify_downloads: ""
+    changelogs: Catatan perubahan
+    verify_downloads: Verifikasi Unduhan
     copy: Salin
 
   help:

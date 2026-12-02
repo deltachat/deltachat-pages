@@ -17,7 +17,7 @@ pl:
   privacy: Polityka prywatności
   language: Język
   news: Blog
-  more: ""
+  more: Więcej…
 
   download:
     other: Inne platformy
@@ -34,8 +34,8 @@ pl:
     gplay: Pobierz z Google Play
     community_packages: ""
     community_note: ""
-    changelogs: ""
-    verify_downloads: ""
+    changelogs: Lista zmian
+    verify_downloads: Weryfikacja pobranych plików
     copy: Kopiuj
 
   help:

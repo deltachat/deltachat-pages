@@ -17,7 +17,7 @@ tr:
   privacy: Gizlilik İlkesi
   language: Dil
   news: Blog
-  more: ""
+  more: Daha fazla…
 
   download:
     other: Diğer platformlar
@@ -34,8 +34,8 @@ tr:
     gplay: Google Play'den alın
     community_packages: ""
     community_note: ""
-    changelogs: ""
-    verify_downloads: ""
+    changelogs: Değişiklik günlüğü
+    verify_downloads: İndirmeleri Doğrula
     copy: Kopyala
 
   help:

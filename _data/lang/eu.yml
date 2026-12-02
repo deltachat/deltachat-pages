@@ -17,7 +17,7 @@ eu:
   privacy: Pribatutasun-politika
   language: Hizkuntza
   news: Bloga
-  more: ""
+  more: Gehiago…
 
   download:
     other: ""
@@ -34,8 +34,8 @@ eu:
     gplay: Lortu Google Play-n
     community_packages: ""
     community_note: ""
-    changelogs: ""
-    verify_downloads: ""
+    changelogs: Aldaketen erregistroa
+    verify_downloads: Deskargak egiaztatu
     copy: Kopiatu
 
   help:

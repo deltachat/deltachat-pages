@@ -17,7 +17,7 @@ ca:
   privacy: Política de privacitat
   language: Idioma
   news: Blog
-  more: ""
+  more: Més…
 
   download:
     other: Altres plataformes
@@ -35,7 +35,7 @@ ca:
     community_packages: Paquets comunitaris
     community_note: Gràcies a les distribucions Linux i la comunitat per aquests paquets! Les actualitzacions poden arribar una mica més tard
     changelogs: Registre de canvis
-    verify_downloads: Verificar Baixades
+    verify_downloads: Verificació de les baixades
     copy: Copiar
 
   help:

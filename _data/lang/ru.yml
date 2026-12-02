@@ -17,7 +17,7 @@ ru:
   privacy: Политика конфиденциальности
   language: Язык
   news: Блог
-  more: ""
+  more: Ещё…
 
   download:
     other: Другие платформы
@@ -34,8 +34,8 @@ ru:
     gplay: Загрузить из Google Play
     community_packages: ""
     community_note: ""
-    changelogs: ""
-    verify_downloads: ""
+    changelogs: Список изменений
+    verify_downloads: Проверка загрузок
     copy: Копировать
 
   help:
