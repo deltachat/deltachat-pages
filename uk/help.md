@@ -1,8 +1,8 @@
 ---
-title: Help
+title: FAQ
 lang: uk
 render_toc: true
-header: Questions & Answers
+header: Часті питання
 ---
 
 ## Що таке Delta Chat?

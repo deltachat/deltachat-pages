@@ -1,9 +1,9 @@
 ---
-title: Help
-lang: sk
-render_toc: true
-header: Questions & Answers
----
+title: FAQ
+lang: sk  
+render_toc: true 
+header: Často kladené otázky
+--- 
 
 ## Čo je to Delta Chat?
 

@@ -1,8 +1,8 @@
 ---
-title: Help
+title: PMF
 lang: gl
 render_toc: true
-header: Questions & Answers
+header: Preguntas Máis Frecuentes
 ---
 
 ## Que é Delta Chat?

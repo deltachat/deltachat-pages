@@ -1,8 +1,8 @@
 ---
-title: Help
+title: سؤالات متداول
 lang: fa
 render_toc: true
-header: Questions & Answers
+header: سؤالات متداول
 ---
 
 ## دلتاچت چیست؟

@@ -1,8 +1,8 @@
 ---
-title: Help
+title: FAQ
 lang: ru
 render_toc: true
-header: Questions & Answers
+header: Часто задаваемые вопросы (FAQ)
 ---
 
 ## Что такое Delta Chat? 
