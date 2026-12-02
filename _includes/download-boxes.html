@@ -4,7 +4,7 @@
 {% assign VERSION_DESKTOP = "2.69.1" %}
 {% assign VERSION_ANDROID = "2.69.0" %}
 
-<div class="download-content" data-copy-label="{{ tx.download.copy | default: txEn.download.copy }}" data-copied-label="{{ tx.download.copied | default: txEn.download.copied }}">
+<div class="download-content" data-copy-label="{{ tx.download.copy | default: txEn.download.copy }}">
     <div id="recommendation"></div>
     <details id="boxes" open>
         <summary id="boxes-summary" hidden>{%if tx.download.other != ""%}{{ tx.download.other }}{%else%}{{ txEn.download.other }}{%endif%}</summary>
