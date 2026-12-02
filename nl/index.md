@@ -13,21 +13,21 @@ lang: nl
 </div>
 
 <p style="text-align: center; margin-top: 0!important">
-<a href="download" class="download-btn">Get Delta Chat</a>
+<a href="download" class="download-btn">Download Delta Chat</a>
 </p>
 
 <div class="cards">
 
-<div><b>No Phone Number</b>Chat without phone numbers or other private data. Create as many profiles as you like</div>
+<div><b>Geen telefoonnummer vereist</b>Voer gesprekken zonder je telefoonnummer of andere privégegevens op te geven, en maak zo veel profielen aan als je zelf wilt.</div>
 
-<div><b>Mini Apps</b>Use in-chat Mini Apps for gaming, polls, calendars, shopping lists and more</div>
+<div><b>Mini-apps</b>Maak gebruik van mini-apps in gesprekken, zodat je samen kunt gamen, een agenda kunt delen, peilingen en boodschappenlijsten kunt aanmaken, en nog veel meer!</div>
 
-<div><b>Secure</b>Video calls, audio calls and messages with audited end-to-end encryption</div>
+<div><b>Veilig</b>Video-, audiogesprekken en berichten zijn onafhankelijk bewezen eind-tot-eind versleuteld.</div>
 
-<div><b>Multi-Device</b>Pick up your conversations where you left off, on any device</div>
+<div><b>Meerdere apparaten</b>Voer gesprekken vanaf meerdere apparaten, zodat je altijd kunt doorgaan waar je gebleven was.</div>
 
-<div><b>Sovereign &amp; Open Source</b>Keep your chats on your device, and not in someone else's cloud</div>
+<div><b>Zelfstandig en open source</b>Je gesprekken blijven op je apparaat, niet in een of andere cloud.</div>
 
-<div><b>Decentralized</b>Chat without interruptions across independent relays, built on open standards</div>
+<div><b>Gedecentraliseerd</b>Voer moeiteloos gesprekken dankzij meerdere ‘relays’, gebouwd op open standaarden.</div>
 
 </div>

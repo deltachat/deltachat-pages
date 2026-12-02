@@ -1,8 +1,8 @@
 ---
-title: FAQ
+title: Help
 lang: es
 render_toc: true
-header: Preguntas Frecuentes
+header: Questions & Answers
 ---
 
 ## ¿Qué es Delta Chat? 

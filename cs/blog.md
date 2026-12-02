@@ -1,8 +1,6 @@
 ---
-title: Blog
+title: News
 lang: cs
 ---
-
-# Blog
 
 {% include blog.html %}

@@ -1,8 +1,8 @@
 ---
-title: Vraag en antwoord
+title: Help
 lang: nl
 render_toc: true
-header: Veelgestelde vragen
+header: Questions & Answers
 ---
 
 ## Wat is Delta Chat?

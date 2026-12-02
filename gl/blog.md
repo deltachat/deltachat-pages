@@ -1,8 +1,6 @@
 ---
-title: Blog
+title: News
 lang: gl
 ---
-
-# Blog
 
 {% include blog.html %}

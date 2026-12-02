@@ -1,8 +1,8 @@
 ---
-title: 常见问题
+title: Help
 lang: zh_CN
 render_toc: true
-header: 常见问题
+header: Questions & Answers
 ---
 
 ## 什么是 Delta Chat？

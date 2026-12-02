@@ -6,41 +6,38 @@ sq:
     rss_news_title: Lajme Delta Chat-i
 
   menu:
-    home: Kreu
     download: Shkarkim
     blog: Blog
     contribute: Jepni ndihmesë
-    help: PBR
+    help: Ndihmë
     forum: Forum
 
-  subscribe_to_feed: Pajtohuni te prurja jonë
-
-  references: Referenca
   donate: Dhuroni
   imprint: Imprint
   privacy: Rregulla Privatësie
   language: Gjuhë
+  news: ""
+  more: ""
 
   download:
     other: Platforma të tjera
-    no_upgrades: ""
-    no_upgrades_note: ""
+    no_upgrades: Mundësi pa përditësime të automatizuara
+    no_upgrades_note: "Mundësitë vijuese për shkarkim nuk këshillohen, ngaqë për to s’ka përditësime të automatizuara"
     source_code: Kod Burim
-    outdated: e vjetruar
     minimum: Domosdoshmëri minuimum
-    no_phone: ""
+    no_phone: Funksionon pa telefon
     dl_flathub: Shkarkojeni nga Flathub
     dl_microsoft: Shkarkojeni nga Microsoft Store
     dl_mac_appstore: Shkarkojeni nga Apple Mac AppStore
     dl_appstore: Shkarkojeni nga Apple AppStore
     dl_fdroid: Merreni nga F-Droid
     gplay: Merreni në Google Play
-    community_packages: ""
-    community_note: ""
-    changelogs: ""
-    verify_downloads: ""
-    copy: ""
-    copied: ""
+    community_packages: Paketa Nga Bashkësia
+    community_note: Falënderime shpërndarjeve Linux dhe bashkësisë për këto paketa! Përditësimet mund të vijnë ca më vonë
+    changelogs: Regjistra ndryshimesh
+    verify_downloads: Verifikoni Shkarkimet
+    copy: Kopjoje
+    copied: U kopjua
 
   help:
     offline_hint: "Jeni me ngut? Mund të lexoni këtë ndihmë me qetësi kurdo që të jetë, brenda aplikacionit, edhe pa internet."

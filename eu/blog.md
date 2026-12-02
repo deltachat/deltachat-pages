@@ -1,8 +1,6 @@
 ---
-title: Bloga
+title: News
 lang: eu
 ---
-
-# Bloga
 
 {% include blog.html %}

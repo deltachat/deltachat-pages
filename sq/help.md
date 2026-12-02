@@ -1,8 +1,8 @@
 ---
-title: PBR
+title: Help
 lang: sq
 render_toc: true
-header: Pyetje të Bëra Rëndom
+header: Questions & Answers
 ---
 
 ## Ç’është Delta Chat-i?

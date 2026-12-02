@@ -13,21 +13,21 @@ lang: it
 </div>
 
 <p style="text-align: center; margin-top: 0!important">
-<a href="download" class="download-btn">Get Delta Chat</a>
+<a href="download" class="download-btn">Ottieni Delta Chat</a>
 </p>
 
 <div class="cards">
 
-<div><b>No Phone Number</b>Chat without phone numbers or other private data. Create as many profiles as you like</div>
+<div><b>Nessun Numero di Telefono</b>Chatta senza numeri di telefono o altri dati privati. Crea tutti i profili che vuoi</div>
 
-<div><b>Mini Apps</b>Use in-chat Mini Apps for gaming, polls, calendars, shopping lists and more</div>
+<div><b>Mini Apps</b>Utilizza le Mini Apps all'interno della chat per giochi, sondaggi, calendari, liste della spesa e altro ancora </div>
 
-<div><b>Secure</b>Video calls, audio calls and messages with audited end-to-end encryption</div>
+<div><b>Sicuro</b>Videochiamate, chiamate audio e messaggi con crittografia end-to-end sottoposta a revisione</div>
 
-<div><b>Multi-Device</b>Pick up your conversations where you left off, on any device</div>
+<div><b>Multi-Dispositivo</b>Riprendi le tue conversazioni da dove le avevi interrotte, su qualsiasi dispositivo</div>
 
-<div><b>Sovereign &amp; Open Source</b>Keep your chats on your device, and not in someone else's cloud</div>
+<div><b>Sovranità &amp; Sorgente Aperto</b>Conserva le tue chat sul tuo dispositivo, non nel cloud di qualcun altro</div>
 
-<div><b>Decentralized</b>Chat without interruptions across independent relays, built on open standards</div>
+<div><b>Decentralizzato</b>Chat senza interruzioni attraverso ripetitori indipendenti, basati su standard aperti</div>
 
 </div>

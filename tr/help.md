@@ -1,8 +1,8 @@
 ---
-title: SSS
+title: Help
 lang: tr
 render_toc: true
-header: Sıkça Sorulan Sorular
+header: Questions & Answers
 ---
 
 ## Delta Chat nedir?

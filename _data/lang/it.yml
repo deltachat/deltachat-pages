@@ -6,41 +6,38 @@ it:
     rss_news_title: Notizie su Delta Chat
 
   menu:
-    home: Home
     download: Scarica
     blog: Blog
     contribute: Supporta
-    help: FAQ
+    help: Aiuto
     forum: Forum
 
-  subscribe_to_feed: Iscriviti al nostro feed
-
-  references: Riferimenti
   donate: Donazioni
   imprint: Imprint
   privacy: Informativa sulla privacy
   language: Lingua
+  news: ""
+  more: ""
 
   download:
     other: Altre piattaforme
-    no_upgrades: ""
-    no_upgrades_note: ""
+    no_upgrades: Opzioni senza aggiornamenti automatici
+    no_upgrades_note: "Le seguenti opzioni di download sono sconsigliate, poiché non prevedono aggiornamenti automatici"
     source_code: Codice sorgente
-    outdated: obsoleto
     minimum: Requisiti minimi
-    no_phone: ""
+    no_phone: Funziona senza telefono.
     dl_flathub: Scarica da Flathub
     dl_microsoft: Scarica da Microsoft Store
     dl_mac_appstore: Scarica da Apple Mac AppStore
     dl_appstore: Scarica da Apple AppStore
     dl_fdroid: Scarica da F-Droid
     gplay: Scarica da Google Play
-    community_packages: ""
-    community_note: ""
-    changelogs: ""
-    verify_downloads: ""
-    copy: ""
-    copied: ""
+    community_packages: Pacchetti Comunità
+    community_note: Grazie alle distribuzioni Linux e alla comunità per questi pacchetti! Gli aggiornamenti potrebbero arrivare con un po' di ritardo.
+    changelogs: Log delle modifiche
+    verify_downloads: Verifica File Scaricato
+    copy: Copia
+    copied: Copiato
 
   help:
     offline_hint: "Di fretta? Puoi leggere questo aiuto rilassato in qualsiasi momento all'interno dell'app, anche senza Internet."

@@ -27,8 +27,8 @@ das funcións e obter apoio.
 - [Asuntos con Delta Chat para iOS](https://github.com/deltachat/deltachat-ios/issues)
 - [Asuntos coa librería do núcleo en Rust Core Library e os vínculos con Python](https://github.com/chatmail/core/issues)
 
-# Become a Tester
+# Axúdanos a examinar
 
-- Preview Builds: [Desktop]({% include desktop-previews-url %}),
-  [Android](https://download.delta.chat/android/beta),
-  [iOS Testflight](https://testflight.apple.com/join/uEMc1NxS)
+- Compilacións preliminares: [Escritorio]({% include desktop-previews-url %}),
+ [Android](https://download.delta.chat/android/beta),
+ [iOS Testflight](https://testflight.apple.com/join/uEMc1NxS)

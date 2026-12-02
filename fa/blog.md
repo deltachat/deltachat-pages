@@ -1,8 +1,6 @@
 ---
-title: وبلاگ
+title: News
 lang: fa
 ---
-
-# وبلاگ
 
 {% include blog.html %}

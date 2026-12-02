@@ -6,27 +6,24 @@ zh_CN:
     rss_news_title: Delta Chat 新闻
 
   menu:
-    home: 主页
     download: 下载
     blog: 博客
     contribute: 贡献
-    help: 常见问题
+    help: ""
     forum: 论坛
 
-  subscribe_to_feed: 订阅我们的订阅源
-
-  references: 参考
   donate: 捐款
   imprint: 印记
   privacy: 隐私政策
   language: 语言
+  news: ""
+  more: ""
 
   download:
     other: 其他平台
     no_upgrades: ""
     no_upgrades_note: ""
     source_code: 源代码
-    outdated: 过时的
     minimum: 最低要求
     no_phone: ""
     dl_flathub: 从 Flathub 下载

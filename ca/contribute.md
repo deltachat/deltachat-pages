@@ -27,7 +27,7 @@ Per a interaccions de la comunitat sobre Delta Chat, llegiu els nostres [Estànd
 - [Problemes amb Delta Chat a iOS](https://github.com/deltachat/deltachat-ios/issues)
 - [Problemes de la biblioteca principal de Rust i dels Bindings de Python](https://github.com/chatmail/core/issues)
 
-# Become a Tester
+# Converteix-te en Tester
 
 - Construccions preliminars: [Escriptori]({% include desktop-previews-url %}),
   [Android](https://download.delta.chat/android/beta),

@@ -6,27 +6,24 @@ fa:
     rss_news_title: اخبار دلتاچت
 
   menu:
-    home: خانه
     download: بارگیری
     blog: وبلاگ
     contribute: مشارکت
-    help: پرسش‌های متداول
+    help: ""
     forum: انجمن
 
-  subscribe_to_feed: مشترک شدن در خوراک ما
-
-  references: مراجع
   donate: حمایت
   imprint: اطلاعات حقوقی
   privacy: سیاست محرمانگی
   language: زبان
+  news: ""
+  more: ""
 
   download:
     other: بستر‌های دیگر
     no_upgrades: ""
     no_upgrades_note: ""
     source_code: کد منبع
-    outdated: منقضی شده
     minimum: پیش‌نیازها
     no_phone: ""
     dl_flathub: بارگیری از فلت‌هاب

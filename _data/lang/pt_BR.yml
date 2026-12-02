@@ -6,27 +6,24 @@ pt_BR:
     rss_news_title: Delta Chat News
 
   menu:
-    home: Início
     download: Baixe
     blog: Blog
     contribute: Contribua
-    help: FAQ
+    help: Perguntas frequentes
     forum: Fórum
 
-  subscribe_to_feed: Subscribe to our feed
-
-  references: Referências
   donate: Doe
   imprint: Aviso legal
   privacy: Política de privacidade
   language: Língua
+  news: ""
+  more: ""
 
   download:
     other: Other platforms
     no_upgrades: ""
     no_upgrades_note: ""
     source_code: Source Code
-    outdated: outdated
     minimum: ""
     no_phone: ""
     dl_flathub: Download from Flathub

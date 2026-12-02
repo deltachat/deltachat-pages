@@ -6,27 +6,24 @@ ru:
     rss_news_title: Новости Delta Chat
 
   menu:
-    home: Главная
     download: Скачать
     blog: Блог
     contribute: Содействие
-    help: FAQ
+    help: Help
     forum: Форум
 
-  subscribe_to_feed: Подписаться на наш канал
-
-  references: Рекомендации
   donate: Пожертвовать
   imprint: Контакты
   privacy: Политика конфиденциальности
   language: Язык
+  news: ""
+  more: ""
 
   download:
     other: Другие платформы
     no_upgrades: ""
     no_upgrades_note: ""
     source_code: Исходный код
-    outdated: устаревшее
     minimum: Минимальные требования
     no_phone: ""
     dl_flathub: Загрузить из Flathub

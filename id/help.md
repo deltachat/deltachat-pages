@@ -1,8 +1,8 @@
 ---
-title: FAQ
+title: Help
 lang: id
 render_toc: true
-header: Pertanyaan yang Sering Diajukan
+header: Questions & Answers
 ---
 
 ## Apa itu Delta Chat?

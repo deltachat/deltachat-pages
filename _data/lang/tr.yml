@@ -6,27 +6,24 @@ tr:
     rss_news_title: Delta Chat Haberleri
 
   menu:
-    home: Ana Sayfa
     download: İndir
     blog: Blog
     contribute: Katkıda Bulun
-    help: SSS
+    help: ""
     forum: Forum
 
-  subscribe_to_feed: Akışımıza abone olun
-
-  references: Referanslar
   donate: ""
   imprint: Künye
   privacy: Gizlilik İlkesi
   language: Dil
+  news: ""
+  more: ""
 
   download:
     other: Diğer platformlar
     no_upgrades: ""
     no_upgrades_note: ""
     source_code: Kaynak Kodu
-    outdated: eski
     minimum: ""
     no_phone: ""
     dl_flathub: Flathub'dan indir

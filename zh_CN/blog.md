@@ -1,8 +1,6 @@
 ---
-title: 博客
+title: News
 lang: zh_CN
 ---
-
-# 博客
 
 {% include blog.html %}

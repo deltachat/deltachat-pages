@@ -6,27 +6,24 @@ uk:
     rss_news_title: Новини Delta Chat
 
   menu:
-    home: Домівка
     download: Завантажити
     blog: Блог
     contribute: Допомогти
-    help: FAQ
+    help: ""
     forum: Форум
 
-  subscribe_to_feed: Підписатись
-
-  references: Публікації
   donate: Пожертвуйте
   imprint: Контакти
   privacy: Політика конфіденційності
   language: Мова
+  news: ""
+  more: ""
 
   download:
     other: Інші платформи
     no_upgrades: ""
     no_upgrades_note: ""
     source_code: Вихідний код
-    outdated: застаріло
     minimum: Мінімальні вимоги
     no_phone: ""
     dl_flathub: Завантажити з Flathub

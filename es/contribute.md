@@ -25,7 +25,7 @@ Para las interacciones comunitarias en torno a Delta Chat, por favor lee nuestra
 - [Errores y mejoras para Delta Chat de iOS](https://github.com/deltachat/deltachat-ios/issues)
 - [Errores y mejoras para la biblioteca del core y las interfaces de Python](https://github.com/chatmail/core/issues)
 
-# Become a Tester
+# Conviertete en Tester
 
 - Versiones preliminares: [Escritorio]({% include desktop-previews-url %}),
   [Android](https://download.delta.chat/android/beta),

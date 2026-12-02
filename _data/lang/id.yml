@@ -6,27 +6,24 @@ id:
     rss_news_title: Delta Chat News
 
   menu:
-    home: Home
     download: Unduh
     blog: Blog
     contribute: Kontribusi
-    help: FAQ
+    help: ""
     forum: Forum
 
-  subscribe_to_feed: Berlangganan feed kami
-
-  references: Referensi
   donate: Donasi
   imprint: Jejak
   privacy: Kebijakan Privasi
   language: Bahasa
+  news: ""
+  more: ""
 
   download:
     other: Platform lainnya
     no_upgrades: ""
     no_upgrades_note: ""
     source_code: Source Code
-    outdated: ketinggalan jaman
     minimum: ""
     no_phone: ""
     dl_flathub: Unduh dari Flathub

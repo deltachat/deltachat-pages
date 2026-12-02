@@ -27,7 +27,7 @@ Për ndërveprime bashkësie rreth Delta Chat-it, ju lutemi, lexoni [Standarded 
 - [Probleme në Delta Chat për iOS](https://github.com/deltachat/deltachat-ios/issues)
 - [Probleme Rust Core Library + Python Bindings](https://github.com/deltachat/deltachat-core-rust/issues)
 
-# Become a Tester
+# Bëhuni një Testues
 
 - Montime Paraparje: [Desktop]({% include desktop-previews-url %}),
   [Android](https://download.delta.chat/android/beta),

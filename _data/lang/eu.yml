@@ -6,27 +6,24 @@ eu:
     rss_news_title: Delta Chat albisteak
 
   menu:
-    home: Hasiera
     download: Deskargatu
     blog: Bloga
     contribute: Lagundu
-    help: MEG
+    help: ""
     forum: Foroa
 
-  subscribe_to_feed: Harpidetu gure jariora
-
-  references: Erreferentziak
   donate: Egin dohaintza
   imprint: Lege-oharra
   privacy: Pribatutasun-politika
   language: Hizkuntza
+  news: ""
+  more: ""
 
   download:
     other: ""
     no_upgrades: ""
     no_upgrades_note: ""
     source_code: Iturburu kodea
-    outdated: zaharkitua
     minimum: Gutxieneko eskakizunak
     no_phone: ""
     dl_flathub: Deskargatu Flathub-etik
