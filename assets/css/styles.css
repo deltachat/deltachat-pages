@@ -105,6 +105,9 @@ nav .logo {
   font-size: 1.25rem;
   font-weight: 700;
 }
+nav .logo:hover {
+  text-decoration: none;
+}
 
 /* small screens: links are behind a hamburger, toggled by a checkbox, no javascript needed */
 #menu-toggle {
