@@ -235,6 +235,20 @@ footer a, footer a:visited {
   display: block;
   margin-bottom: 0.3em;
 }
+/* card icons from Fluent UI System Icons (MIT), set here so that translations need no changes */
+.cards > div::before {
+  content: "";
+  display: block;
+  width: 32px;
+  height: 32px;
+  margin-bottom: 0.5em;
+}
+.cards > div:nth-child(1)::before { background: url(../home/cards/no-phone-number.svg); }
+.cards > div:nth-child(2)::before { background: url(../home/cards/mini-apps.svg); }
+.cards > div:nth-child(3)::before { background: url(../home/cards/secure.svg); }
+.cards > div:nth-child(4)::before { background: url(../home/cards/multi-device.svg); }
+.cards > div:nth-child(5)::before { background: url(../home/cards/open-source.svg); }
+.cards > div:nth-child(6)::before { background: url(../home/cards/decentralized.svg); }
 
 
 /* basic layout: desktop second
