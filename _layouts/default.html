@@ -2,6 +2,13 @@
 <html lang="{{page.lang}}" {% if page.lang == "fa" %}dir="rtl"{% endif %}>
 {% assign tx = site.data.lang[page.lang][page.lang] %}
 {% assign txEn = site.data.lang['en']['en'] %}
+{% comment %} menu entry to mark as current; sub-pages are listed with their menu entry {% endcomment %}
+{% case page.name %}
+  {% when "blog.md" %}{% assign menu = "blog" %}
+  {% when "contribute.md", "donate.md", "community-standards.md" %}{% assign menu = "contribute" %}
+  {% when "help.md", "legacy-move.md" %}{% assign menu = "help" %}
+{% endcase %}
+{% if page.is_post %}{% assign menu = "blog" %}{% endif %}
 
 
 <head>
@@ -23,7 +30,7 @@
 <meta name="twitter:card" content="summary">
 
 <link rel="stylesheet" href="../assets/css/styles.css" type="text/css" />
-<link rel="alternate" href="https://delta.chat/feed.xml" type="application/atom+xml" title="{%if tx.rss_news_title != ""%}{{ tx.rss_news_title }}{%else%}{{ txEn.rss_news_title }}{%endif%}" />
+<link rel="alternate" href="https://delta.chat/feed.xml" type="application/atom+xml" title="{{ tx.meta.rss_news_title | default: txEn.meta.rss_news_title }}" />
 <link rel="apple-touch-icon" href="../assets/logos/apple-touch-icon.png" />
 <script defer src="../libresilient.js"></script>
 </head>
@@ -32,14 +39,23 @@
 
 <header>
 <nav>
+<a class="logo" href="../{{page.lang}}/"><img src="../assets/logos/delta-chat-no-border.svg" width="32" height="32" alt=""/>Delta Chat</a>
+<input type="checkbox" id="menu-toggle" aria-label="Menu">
+<label for="menu-toggle" aria-hidden="true"></label>
 <ul>
-<li><a href="../{{page.lang}}/"><img src="../assets/logos/delta-chat.svg" width="32" height="32" style="position: relative; bottom: -3px;" alt="{%if tx.menu.home != ""%}{{ tx.menu.home }}{%else%}{{ txEn.menu.home }}{%endif%}"/></a></li>
-<li><a href="download">{%if tx.menu.download != ""%}{{ tx.menu.download }}{%else%}{{ txEn.menu.download }}{%endif%}</a></li>
-<li><a href="blog">{%if tx.menu.blog != ""%}{{ tx.menu.blog }}{%else%}{{ txEn.menu.blog }}{%endif%}</a></li>
-<li><a href="contribute">{%if tx.menu.contribute != ""%}{{ tx.menu.contribute }}{%else%}{{ txEn.menu.contribute }}{%endif%}</a></li>
-<li><a href="help">{%if tx.menu.help != ""%}{{ tx.menu.help }}{%else%}{{ txEn.menu.help }}{%endif%}</a></li>
+<li><a href="blog"{% if menu == "blog" %} aria-current="page"{% endif %}>{{ tx.news | default: txEn.news }}</a></li>
+<li><a href="help"{% if menu == "help" %} aria-current="page"{% endif %}>{%if tx.menu.help != ""%}{{ tx.menu.help }}{%else%}{{ txEn.menu.help }}{%endif%}</a></li>
+<li><a href="contribute"{% if menu == "contribute" %} aria-current="page"{% endif %}>{%if tx.menu.contribute != ""%}{{ tx.menu.contribute }}{%else%}{{ txEn.menu.contribute }}{%endif%}</a></li>
+<li><a href="download" class="download-btn">{%if tx.menu.download != ""%}{{ tx.menu.download }}{%else%}{{ txEn.menu.download }}{%endif%}</a></li>
 </ul>
 </nav>
+<script>
+// close the expanded menu when tapping outside; without javascript, ☰ still opens and closes it
+document.addEventListener('click', function (e) {
+	var toggle = document.getElementById('menu-toggle');
+	if (toggle.checked && !toggle.parentNode.contains(e.target)) toggle.checked = false;
+});
+</script>
 </header>
 
 <main>
@@ -66,7 +82,19 @@
     {% include toc.html html=content %}
 {% endif %}
 
-{% include anchor_headings.html html=content anchorClass="anchor" %}
+{{ content }}
+
+{% if page.name == "index.md" %}
+<div class="recent-posts">
+<h2>{{ tx.news | default: txEn.news }}</h2>
+<ul>
+{% for post in site.posts limit:3 %}
+<li><time datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: "%B %Y" }}</time> - <a href="..{{ post.url }}">{{ post.title }}</a></li>
+{% endfor %}
+</ul>
+<p><a href="blog">{{ tx.more | default: txEn.more }}</a></p>
+</div>
+{% endif %}
 
 
 {% if page.is_post == true %}

@@ -4,16 +4,14 @@
 <div class="post-box">
   <a href="..{{ post.url }}">
     {% if post.image %}
-    <div class="featured-image">
-      <img src="{{ post.image }}" />
-    </div>
+    <img class="featured-image" src="{{ post.image }}" alt="" />
     {% endif %}
     <h2>{{ post.title }}</h2>
   </a>
   <p>
-    <time datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: "%B %d, %Y" }}</time> -
-    {{ post.excerpt | strip_html }} 
-    <a href="..{{ post.url }}">Read on...</a>
+    <time datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: "%B %Y" }}</time> -
+    {{ post.excerpt | strip_html | truncatewords: 30 }}
+    <a href="..{{ post.url }}">Read on…</a>
   </p>
 </div>
 {% endfor %}

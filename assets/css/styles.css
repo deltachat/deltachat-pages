@@ -8,7 +8,7 @@ html {
 }
 
 pre {
-  font-family: monospace, monospace;
+  font-family: monospace, monospace;  /* doubled on purpose: avoids browsers' smaller default size for monospace */
   font-size: 1em;
 }
 
@@ -23,7 +23,7 @@ b, strong {
 }
 
 code {
-  font-family: monospace, monospace;
+  font-family: monospace, monospace; /* doubled on purpose: avoids browsers' smaller default size for monospace */
   font-size: 1em;
 }
 
@@ -52,35 +52,105 @@ summary {
 
 
 
+/* colors, used everywhere
+*******************************************************************************/
+
+:root {
+  --text: #1a1a1a;
+  --muted: #888;
+  --accent: #364e59;
+  --link: #0077b6;
+  --surface: #f0f0f0;   /* light grey boxes: cards, notes, comments, code, commands, table headers, footer */
+  --border: #e5e5e5;
+  --shadow: 0 6px 12px rgba(0, 0, 0, 0.08);   /* popovers: menu, language, download commands, changelogs */
+}
+
+
 /* basic layout: mobile first
 *******************************************************************************/
 
-body, nav ul, nav ul li {
+body {
   margin: 0;
-  padding: 0;
+}
+
+header {
+  position: relative;
+  margin-bottom: 1em;
+  border-bottom: 1px solid var(--border);
 }
 
 nav {
-  text-align: center;
-  margin-bottom: 1em;
-  padding: 8px 5px;
-  background-color: #566a73;
-  background-image: linear-gradient(120deg, #77888f, #364e59);
-}
-
-nav ul {
   display: flex;
-  align-items: center;
-  justify-content: center;
   flex-wrap: wrap;
-  gap: 0.5em;
+  align-items: center;
+  gap: 0.5em 1.25em;
+  max-width: 1100px;
+  margin-inline: auto;
+  padding: 12px 16px;
+}
+nav a, nav a:visited {
+  color: var(--text);
+  font-weight: 500;
+}
+nav a[aria-current] {
+  text-decoration: underline;
+  text-decoration-thickness: 2px;
+  text-underline-offset: 6px;
+}
+nav .logo {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  margin-inline-end: auto;
+  font-size: 1.25rem;
+  font-weight: 700;
+}
+nav .logo:hover {
+  text-decoration: none;
 }
 
-nav li {
-  display: inline-block;
+/* small screens: links are behind a hamburger, toggled by a checkbox, no javascript needed */
+#menu-toggle {
+  position: absolute;
+  opacity: 0;
+  pointer-events: none;
 }
-nav li a, nav li a:visited {
-  color: #fff;
+#menu-toggle + label {
+  order: 1;
+  font-size: 2rem;
+  line-height: 1;
+  width: 1em; /* same width for ☰ and ✕ */
+  text-align: center;
+  cursor: pointer;
+}
+#menu-toggle + label::before {
+  content: "☰";
+}
+#menu-toggle:checked + label::before {
+  content: "✕";
+}
+#menu-toggle:focus-visible + label {
+  outline: 2px solid var(--accent);
+}
+/* opened menu: overlay below the header */
+nav ul {
+  position: absolute;
+  top: 100%;
+  left: 0;
+  right: 0;
+  z-index: 2;
+  display: none;
+  flex-direction: column;
+  gap: 0.75em;
+  margin: 0;
+  padding: 0.75em 16px 1em;
+  list-style: none;
+  background: #fff;
+  border-bottom: 1px solid var(--border);
+  box-shadow: var(--shadow);
+}
+#menu-toggle:checked ~ ul {
+  display: flex;
 }
 
 main {
@@ -107,27 +177,27 @@ img[src$="desktop-and-mobile.png"] {
   }
 }
 footer {
-  margin: 1.5em 0 2.5em 0;
-  border-top: 1px solid #BBB;
-  padding: 1em;
-  color: #757575;
+  margin-top: 2em;
+  padding: 1.5em 1em 2.5em;
+  background: var(--surface);
+  color: var(--muted);
   text-align: center;
 }
 
 footer a, footer a:visited {
-  color: #757575;
+  color: var(--muted);
 }
 
 .featured-image {
+  display: block;
   margin-top: 1em;
   margin-bottom: -2em;
-  overflow: hidden;
-  max-height: 180px !important;
-  max-width: 270px;
-}
-
-.featured-image img {
-  width: 100%;
+  width: 220px;
+  height: 150px; /* fixed size, so text does not move when the image loads */
+  max-width: 100%;
+  border-radius: 10px;
+  object-fit: cover;
+  object-position: top;
 }
 
 #homepage-heading ~ p {
@@ -136,32 +206,52 @@ footer a, footer a:visited {
   margin-bottom: 1.6em !important;
 }
 
+/* homepage: the most recent blog posts */
+.recent-posts ul {
+  padding: 0;
+  list-style: none;
+}
+.recent-posts li {
+  margin: 0.5em 0;
+}
+
 #homepage-heading {
   text-align: center;
+  margin-top: 1.5em;
 }
 
 .cards {
   display: grid;
-  grid-template-columns: repeat(2, 1fr);
-  gap: 10px;
-  margin: 2em 0;
+  /* as many columns as fit with at least 220px each: 3 on desktop, 2 on tablets, 1 on phones */
+  grid-template-columns: repeat(auto-fill, minmax(min(220px, 100%), 1fr));
+  gap: 12px;
+  margin: 3em 0;
 }
-
-@media only screen and (max-width: 420px) {
-  .cards {
-    grid-template-columns: 1fr;
-  }
-}
-.cards > div {
-  padding: 1em;
-  background: #eee;
-  border-radius: 8px;
+/* boxes: homepage cards, notes (blockquote), blog comments */
+.cards > div, blockquote, div.comment-content {
+  padding: 1em 1.25em;
+  background: var(--surface);
+  border-radius: 16px;
 }
 
 .cards b {
   display: block;
   margin-bottom: 0.3em;
 }
+/* card icons from Fluent UI System Icons (MIT), set here so that translations need no changes */
+.cards > div::before {
+  content: "";
+  display: block;
+  width: 32px;
+  height: 32px;
+  margin-bottom: 0.5em;
+}
+.cards > div:nth-child(1)::before { background: url(../home/cards/no-phone-number.svg); }
+.cards > div:nth-child(2)::before { background: url(../home/cards/mini-apps.svg); }
+.cards > div:nth-child(3)::before { background: url(../home/cards/secure.svg); }
+.cards > div:nth-child(4)::before { background: url(../home/cards/multi-device.svg); }
+.cards > div:nth-child(5)::before { background: url(../home/cards/open-source.svg); }
+.cards > div:nth-child(6)::before { background: url(../home/cards/decentralized.svg); }
 
 
 /* basic layout: desktop second
@@ -169,19 +259,23 @@ footer a, footer a:visited {
 
 @media only screen and (min-width: 640px) {
   nav {
-    padding: 10px 0;
+    padding: 14px 24px;
+  }
+  #menu-toggle + label {
+    display: none;
   }
   nav ul {
-    gap: 1em;
-  }
-  nav li a, nav li a:visited {
-    font-size: 1.125rem;
-  }
-  .cards {
-    grid-template-columns: repeat(3, 1fr);
+    position: static;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 1.25em;
+    padding: 0;
+    border: none;
+    box-shadow: none;
   }
   .post-box {
-    min-height: 180px;
+    min-height: 150px;
   }
   .featured-image {
     float: right;
@@ -215,33 +309,32 @@ h1:not(:first-child), h2:not(:first-child), h3:not(:first-child) {
 
 p.blogdate {
   margin-bottom: 2em !important;
-  font-style: italic;
+  color: var(--muted);
 }
 
 body {
-  font-family: Arial, Verdana, Helvetica, sans-serif;
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  font-size: 1.0625rem;
   line-height: 1.5;
+  color: var(--text);
 }
 
-nav, h1, h2, h3, h4, h5, h6 {
-  font-family: Tahoma, sans-serif;
+h1, h2, h3, h4 {
+  font-weight: 700;
+  line-height: 1.2;
+  letter-spacing: -0.01em;
 }
 
-h1, h2 {
-  font-weight: normal;
-  font-size: 1.625rem;
+h1 {
+  font-size: clamp(1.75rem, 4vw, 2.25rem);
 }
 
-h3 {
-  color: #159957;
-}
-
-h4 {
-  color: #159957;
+h2 {
+  font-size: 1.5rem;
 }
 
 a, a:visited {
-  color: #1e6bb8;
+  color: var(--link);
   text-decoration: none;
 }
 
@@ -250,21 +343,61 @@ a:hover {
 }
 
 time {
-  font-style: italic;
+  color: var(--muted);
 }
 
-code, pre, blockquote {
-  background-color: #eee;
-  overflow-x: scroll;
+code, pre {
+  background-color: var(--surface);
+  overflow-x: auto;
 }
 
-pre, blockquote {
+pre {
   margin: 0;
   padding: 2px 1em;
 }
 
 blockquote {
+  margin: 1em 0;
   font-style: italic;
+}
+blockquote p {
+  margin: 0.5em 0;
+}
+
+/* command box with copy button, eg. on the download page and below blog posts */
+.command {
+  position: relative;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+}
+.command pre {
+  margin: 0;
+  padding: 0.5em 2.5em 0.5em 0.75em;
+  background: none;
+  line-height: 1.5;
+}
+.command .copy-btn {
+  position: absolute;
+  top: 0;
+  right: 0;
+  display: flex;
+  /* as high as the first line incl. the padding around it, so the icon is centered and no text peeks out */
+  box-sizing: border-box;
+  width: 2.5em;
+  height: 2.5em;
+  padding: 0;
+  font: inherit;
+  align-items: center;
+  justify-content: center;
+  border: none;
+  border-radius: 8px;
+  background: inherit; /* same as the box, also covers scrolled text */
+  color: #333;
+  cursor: pointer;
+}
+.command .copy-btn:hover {
+  background: var(--border);
 }
 
 code {
@@ -286,7 +419,7 @@ table td, table th {
 }
 table th {
   text-align: left;
-  background-color: #eee;
+  background-color: var(--surface);
 }
 
 .socials {
@@ -297,7 +430,6 @@ table th {
   justify-content: center;
   align-items: center;
   gap: 12px;
-  margin-block: 1em;
   /* language menu: list opens as a popup above */
 }
 .socials a {
@@ -329,14 +461,11 @@ table th {
   gap: 0.3em 1.5em;
   padding: 0.8em 1em;
   background: #fff;
-  border: 1px solid #BBB;
+  border: 1px solid var(--border);
   border-radius: 5px;
+  box-shadow: var(--shadow);
   text-align: start;
   white-space: nowrap;
-}
-
-h1:hover .anchor::before, h2:hover .anchor::before, h3:hover .anchor::before, h4:hover .anchor::before, h5:hover .anchor::before, h6:hover .anchor::before {
-  content: "🔗";
 }
 
 .footnotes {
@@ -377,28 +506,19 @@ sup[role=doc-noteref]:after {
   }
 }
 
+
+/* buttons: "Download" in the menu, "Get Delta Chat", "Donate Money" etc. */
+.download-btn, .download-btn:hover, .download-btn:visited,
 .cta-button, .cta-button:hover, .cta-button:visited {
-  border: 1.5px solid #a4c2d0;
-  border-radius: 5px;
-  padding: 10px;
   display: inline-block;
-  margin: 10px 0;
-  background: linear-gradient(120deg, #77888f, #364e59);
-  color: white !important;
-  font-weight: bold;
-}
-
-main h1:hover .anchor::before {
-  content: unset;
-}
-
-.download-btn, .download-btn:hover, .download-btn:visited {
-  border-radius: 5px;
-  padding: 10px;
-  display: inline-block;
-  margin: 10px 0;
-  background: #364e59;
-  color: white !important;
-  font-weight: bold;
+  padding: 0.4em 1.1em;
+  border-radius: 999px;
+  background: var(--accent);
+  color: #fff !important;
+  font-weight: 600;
   text-decoration: none;
+  cursor: pointer;
+}
+main .download-btn, main .cta-button {
+  margin: 10px 0;
 }

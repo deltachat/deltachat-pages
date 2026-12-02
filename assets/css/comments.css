@@ -1,6 +1,5 @@
 img.avatar{
   display: inline-block;
-  flex; 0 0 64px;
   opacity: 0.9;
   float: left;
   border-radius: 30%;
@@ -8,15 +7,8 @@ img.avatar{
 }
 
 div.comment-content{
-  align-items: center;
   min-height: 64px;
-  border-width: 1px;
-  border-style: solid;
-  border-radius: 20px;
-  border-color: #d7d7d7;
-  padding: 0.5em;
-  background-color: #eee;
-  background-image: linear-gradient(120deg, #f3f3f3, #eee);
+  overflow-wrap: anywhere; /* long words or links must not break the layout */
 }
 
 .comment-author{
@@ -26,45 +18,19 @@ div.comment-content{
 
 
 .mastodon-comment{
-    background: var(--code-bg);
-    border-radius: 8px;
-    padding: 1rem 1rem 0;
+    padding: 1rem 0 0;
 }
 .mastodon-comment-content{
-    text-decoration: none;
-    padding-bottom: .6rem;
-    padding-right: .6rem;
-    padding-left: 80px;
+    display: flow-root;
+}
+.mastodon-comment-content p:last-child{
+    margin-bottom: 0;
 }
 
-div.mastodon-username{
-  justify-content: space-between;
-  display: flex;
-  padding-left: 1rem;
+/* "Show Comments" sits where the "Comments" headline appears after loading */
+#load-comment{
+    margin-top: 3em;
 }
-
-div.comment-content .comment-date{
-    font-size: 0.8rem;
-    font-weight: 400;
-    text-align: right;
-}
-
-@media only screen and (max-width: 720px) {
-    div.mastodon-username{
-        display: block;
-        text-align: right;
-    }
-}
-
-.comment-button, .comment-button:hover, .comment-button:visited {
-    	cursor: pointer;
-	border: 1.5px solid #e7e7e7;
-	border-radius: 5px;
-	padding: 10px;
-	display: inline-block;
-	margin: 10px 0;
-
-	background: linear-gradient(120deg, #f3f3f3, #e7e7e7);
-	color: #555 !important;
-	font-weight: bold;
+#comments h1{
+    margin-top: 2em;
 }

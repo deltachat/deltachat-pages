@@ -72,36 +72,7 @@ div.download-content details.install > div {
   left: 2em;
   right: 0;
   z-index: 1;
-  background: #eee;
-  border: 1px solid #BBB;
-  border-radius: 5px;
-}
-div.download-content details.install pre {
-  margin: 0;
-  padding: 0.5em 0.75em;
-  background: none;
-  line-height: 1.5;
-  overflow-x: auto;
-}
-div.download-content button.copy-btn {
-  position: absolute;
-  top: 0;
-  right: 0;
-  display: flex;
-  box-sizing: content-box;
-  width: 32px;
-  height: 32px;
-  padding: 4px 4px 0 0;
-  align-items: center;
-  justify-content: center;
-  border: none;
-  background: #eee;
-  color: #333;
-  cursor: pointer;
-  border-radius: 5px;
-}
-div.download-content button.copy-btn:hover {
-  background: #ddd;
+  box-shadow: var(--shadow);
 }
 
 #boxes-summary[hidden] {
@@ -114,7 +85,7 @@ div.download-content button.copy-btn:hover {
 }
 
 details.noupgrades summary {
-  color: #1e6bb8;
+  color: var(--link);
   cursor: pointer;
   list-style: none;
 }
@@ -132,7 +103,7 @@ div.download-content details.changelogs {
   position: relative;
 }
 div.download-content details.changelogs summary {
-  color: #1e6bb8;
+  color: var(--link);
   cursor: pointer;
   list-style: none;
 }
@@ -147,7 +118,8 @@ div.download-content details.changelogs > div {
   gap: 0.3em;
   padding: 0.8em 1em;
   background: #fff;
-  border: 1px solid #BBB;
+  border: 1px solid var(--border);
   border-radius: 5px;
+  box-shadow: var(--shadow);
   white-space: nowrap;
 }
