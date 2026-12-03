@@ -19,6 +19,9 @@ div.download-content h1 #recommendation {
 div.download-content #boxes h1 {
   margin-top: 2em;
 }
+div.download-content #boxes h1:has(#recommendation) {
+  margin-top: 0;
+}
 div.download-content div.box div.buttons {
   display: flex;
   flex-direction: row;
