@@ -124,12 +124,20 @@ document.addEventListener('click', function (e) {
 var links = document.querySelectorAll('header a, footer > p:first-child a');
 {% if page.is_post %}
     var menu = JSON.parse(localStorage.getItem('menu'));
-    if (menu && menu.labels.length == links.length) links.forEach(function (a, i) {
-        a.pathname = a.pathname.replace(/\/en\//, '/' + menu.lang + '/');
-        if (!a.children.length) {
-            a.textContent = menu.labels[i];
-        }
-    });
+    if (menu && menu.labels.length == links.length) {
+        // pages in menu and footer exist in all languages; switch every link to them, also the ones in the post
+        var pages = [].map.call(links, function (a) { return a.origin + a.pathname; });
+        document.querySelectorAll('main a, header a, footer > p:first-child a').forEach(function (a) {
+            if (pages.indexOf(a.origin + a.pathname) != -1) {
+                a.pathname = a.pathname.replace(/\/en\//, '/' + menu.lang + '/');
+            }
+        });
+        links.forEach(function (a, i) {
+            if (!a.children.length) {
+                a.textContent = menu.labels[i];
+            }
+        });
+    }
 {% else %}
     var labels = [].map.call(links, function (a) { return a.textContent; });
     localStorage.setItem('menu', JSON.stringify({ lang: '{{ page.lang }}', labels: labels }));

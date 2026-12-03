@@ -93,7 +93,7 @@ and getting to know new circles in a people-to-people manner.
 <a href="../assets/blog/tc2026-tree-reflection.jpg"><img src="../assets/blog/tc2026-tree-reflection.jpg" width="240" height="180" loading="lazy" style="object-position: 35% 50%;" alt="Trees and sky reflected in a puddle with floating leaves" /></a>
 <a href="../assets/blog/tc2026-campfire.jpg"><img src="../assets/blog/tc2026-campfire.jpg" width="240" height="180" loading="lazy" style="object-position: 50% 75%;" alt="People around a campfire at night below a tall chimney" /></a>
 <div class="logos">
-<a href="https://delta.chat/en/"><img src="../assets/logos/delta-chat.svg" alt="Delta Chat logo" /></a>
+<a href="./"><img src="../assets/logos/delta-chat.svg" alt="Delta Chat logo" /></a>
 <a href="https://chatmail.at/"><img src="../assets/logos/chatmail.svg" alt="chatmail logo" /></a>
 <a href="https://webxdc.org/"><img src="../assets/logos/webxdc2.png" alt="webxdc logo" /></a>
 </div>
@@ -110,7 +110,7 @@ with some technical and preferably also kitchen infra,
 please be so kind to tell us at [delta@merlinux.eu](mailto:delta@merlinux.eu)
 or DM us on the fediverse at [@delta@chaos.social](https://chaos.social/@delta).
 We can also mobilize some money for renting.
-Oh, and if you want to chip in, [donations](https://delta.chat/en/donate) are always welcome
+Oh, and if you want to chip in, [donations](donate) are always welcome
 and helping exactly such events and contributors's travels costs 💜
 
 

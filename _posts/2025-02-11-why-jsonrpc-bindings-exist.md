@@ -54,7 +54,7 @@ The C Foreign Function Interface, for short CFFI, was the first way to link to c
 It was introduced back when Björn started the Delta Chat project.
 He wrote the [core in C](https://github.com/deltachat/deltachat-core) and forked the Telegram Android app for the UI,
 which is written in Java, so the core is connected via CFFI[^CFFI] and [JNI](https://github.com/deltachat/deltachat-android/blob/main/jni/dc_wrapper.c) (Java Native Interface).
-Later [when we moved the core to Rust](https://delta.chat/en/2019-05-08-xyiv#the-coming-delta-chat-rustocalypse), the CFFI stayed unmodified
+Later [when we moved the core to Rust](2019-05-08-xyiv#the-coming-delta-chat-rustocalypse), the CFFI stayed unmodified
 which greatly helped to keep the ecosystem stable 
 while the infrastructure implementation radically changed. 
 

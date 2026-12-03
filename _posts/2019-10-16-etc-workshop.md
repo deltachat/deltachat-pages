@@ -20,7 +20,7 @@ know everything.
 Donna and Juga gave a workshop there about installing and maintaining mail
 servers - a very interesting topic for me, I installed my first own mail server
 only weeks ago. The workshop was part of the effort to make [burner E-Mail
-accounts](https://delta.chat/en/2018-11-17-deltaxi#new-planned-features-for-at-risk-and-other-users)
+accounts](2018-11-17-deltaxi#new-planned-features-for-at-risk-and-other-users)
 a widespread feature on more mail servers. But the main goal was to teach the
 attendees that managing servers is no witchcraft (not that there would be
 anything to say against witchcraft).

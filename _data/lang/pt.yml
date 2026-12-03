@@ -20,7 +20,7 @@ pt:
   more: Mais…
 
   download:
-    other: Other platforms
+    recommended: ""
     no_upgrades: ""
     no_upgrades_note: ""
     source_code: Source Code

@@ -31,7 +31,7 @@ On some days, some will likely use the opportunity to climb nearby hills, jump i
 or engage in other diversions. 
 Maybe a so called [Union of Egoists](https://en.wikipedia.org/wiki/Union_of_egoists)
 is not an entirely unfitting reference of how our gatherings typically play out. 
-You may also get some vibes by reading a report about a [gathering in Kyiv a few years ago](https://delta.chat/en/2019-05-08-xyiv). 
+You may also get some vibes by reading a report about a [gathering in Kyiv a few years ago](2019-05-08-xyiv). 
 
 The school will be generally open from morning till evening
 and everyone may also cling together in small groups, take a room and also do internal project sessions. 
@@ -44,7 +44,7 @@ is also generally a vacationing area, with quick train rides to Switzerland and 
 
 If you, maybe along with a group of like-minded people, want to join DIFF, that's quite possible still! 
 If you are an individual interested in any of the above, we'll see to help you feel at home and welcome. 
-Please take note of our [Community standards](https://delta.chat/en/community-standards). 
+Please take note of our [Community standards](community-standards). 
 
 Please send a direct message to our Fediverse [@delta@chaos.social](https://chaos.social/@delta)
 or to our [delta team address](mailto:delta@merlinux.eu) ([invite link](https://i.delta.chat/#56136E70473FB9E59331D760C007984652839B20&a=delta%40merlinux.eu&n=Delta%20Chat%20team&i=ZVfPYn6j2fvtpc_0M6V45uEP&s=WWjjkBKJJ3So8AfuHGXNjcyE))

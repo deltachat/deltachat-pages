@@ -48,9 +48,9 @@ and then paste it into the "Scan QR Code" screen of the Delta Chat app.
 
 ## Getting in contact with human fellows 
 
-When using default sign-up with [chatmail servers](/chatmail) 
+When using default sign-up with [chatmail servers](../chatmail) 
 you can only send out end-to-end encrypted messages. 
-You can setup [guaranteed end-to-end encrypted chats](https://delta.chat/en/2024-03-25-crypto-analysis-securejoin) by 
+You can setup [guaranteed end-to-end encrypted chats](2024-03-25-crypto-analysis-securejoin) by 
 
 - adding a new contact through a QR code scan, or 
 
@@ -93,7 +93,7 @@ allowing it to travel to other chatmail and e-mail servers safely.
 Instant message delivery through push notifications is not only 
 available for iOS but now also for Android devices,
 without giving Google and Apple any access to user data. 
-Check out [our new push notifications FAQ section](https://delta.chat/help#instant-delivery) for more details. 
+Check out [our new push notifications FAQ section](help#instant-delivery) for more details. 
 "Messages not arriving or arriving with long delays" has been 
 a recurring real-world issue that we hope is now soon becoming a thing of the past. 
 
@@ -183,7 +183,7 @@ With our new chatmail-based instant onboarding system,
 e-mail addresses are becoming, like in the early 2000s, cheap and virtually free. 
 But this time around, there is no company posturing to "do no evil" 
 luring everyone to their central "ethical" service and then drop the pretense soon after. 
-[Running a chatmail server](https://delta.chat/en/2023-12-13-chatmail) is a cheap activity 
+[Running a chatmail server](2023-12-13-chatmail) is a cheap activity 
 that we want people to be able to do on the side 
 and on low-end hardware all across the world. 
 Chatmail is best described as an ephemeral end-to-end encrypted 

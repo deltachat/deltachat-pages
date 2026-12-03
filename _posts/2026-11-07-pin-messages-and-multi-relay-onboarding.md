@@ -37,7 +37,7 @@ we also took the chance to **renovate** quite a few views and menus.
 
 ## In-app upgrades on Android
 
-If you [download the Android APK directly from us](https://delta.chat/en/download),
+If you [download the Android APK directly from us](download),
 without a big tech store in the middle,
 the app now **notifies you about a new release**
 and lets you **download and install** it right away.
@@ -98,8 +98,8 @@ so an app can tell whether it runs for the person who shared it, or in a channel
 
 ## Mission completed: *decentralized* instant onboarding
 
-In 2024, we [introduced nine.testrun.org](https://delta.chat/en/2024-05-31-instant-onboarding)
-as the default central instant-onboarding [relay](https://delta.chat/en/help#relays)
+In 2024, we [introduced nine.testrun.org](2024-05-31-instant-onboarding)
+as the default central instant-onboarding [relay](help#relays)
 but then immediately engaged in 30 months of work to remove it again.
 Why?
 Most people go with the default choice, understandably so,
@@ -117,7 +117,7 @@ keeping you securely chat-connected during critical times.
 Moreover, the many community [chatmail relay](https://chatmail.at/doc/relay) operators
 can sleep easier, knowing that their users can keep chatting
 even when their server has temporary trouble.
-The [revised privacy policy](https://delta.chat/en/privacy.html) linked during profile creation
+The [revised privacy policy](privacy) linked during profile creation
 is now one policy for all Delta Chat apps instead of a relay's own.
 It starts from the fact that there is no directory of profiles anywhere
 and gives plenty of detail, including legal information.
@@ -179,11 +179,11 @@ and reachable through whichever relays it currently uses.
 Each relay still knows your profile by an address,
 but not one you need to know or hand out.
 In 2024 we said email addresses should
-[recede into the background](https://delta.chat/en/2024-05-31-instant-onboarding#are-we-de-emphasizing-e-mail-addresses-in-the-user-interface),
+[recede into the background](2024-05-31-instant-onboarding#are-we-de-emphasizing-e-mail-addresses-in-the-user-interface),
 and that is where they went.
 
 **No green checkmark and no "introduced by" line in contact profiles.**
-Since the [V2 releases](https://delta.chat/en/2025-08-04-encryption-v2),
+Since the [V2 releases](2025-08-04-encryption-v2),
 every chat with a key-contact is end-to-end encrypted,
 so the mark no longer told you anything.
 Instead, contact lists and chat subtitles now hint
@@ -270,7 +270,7 @@ but does not actively send messages with it yet.
 Phased rollout aims to make the transition smooth for users,
 so future versions can enable PQC for sending without breaking compatibility with older releases.
 This is part of our security-hardening efforts around [Autocrypt v2](https://autocrypt2.org),
-which will also bring [reliable deletion](https://delta.chat/en/help#pfs),
+which will also bring [reliable deletion](help#pfs),
 better known as "Forward Secrecy", to Delta Chat.
 Check out the [FOSDEM 2026 slides](https://autocrypt2.org/#/what-is-autocrypt-v2) for more details.
 
@@ -281,7 +281,7 @@ Visit [get.delta.chat](https://get.delta.chat) or your preferred store to grab t
 
 If you would like to support our efforts, please consider
 
-- [contributing or donating](https://delta.chat/en/contribute),
+- [contributing or donating](contribute),
 
 - [setting up a chatmail relay](https://chatmail.at/doc/relay), or
 

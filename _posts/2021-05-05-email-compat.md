@@ -40,7 +40,7 @@ they are marked by a leading tilde as **~Alice**.
 
 This and several other tiny things needed to be considered to make things work,
 so, we're finally pretty happy to have mailing lists in -
-please [report back if you encounter any issues](https://delta.chat/en/contribute#translations-and-bug-reports),
+please [report back if you encounter any issues](contribute#translations-and-bug-reports),
 so that we can also open mailing lists for **writing** soon™.
 
 
@@ -68,7 +68,7 @@ some other highlights are:
 
 - **Check all server-folders** for new messages from time to time
 
-- [Bots](https://delta.chat/en/2020-03-26-shining-some-light-on-bots) also benefit from several features -
+- [Bots](2020-03-26-shining-some-light-on-bots) also benefit from several features -
   e.g. they also can anonymize users and can send HTML-mails.
 
 - Due to more senders, we added **more and new colors** for contact avatars
@@ -127,4 +127,4 @@ as always, shipping to all stores will take some time.
 
 The versions include even more things to discover,
 improved notifications on iOS, voice-recording-locking on Android
-and [much, much more](https://delta.chat/en/download#changelogs).
+and [much, much more](download#changelogs).

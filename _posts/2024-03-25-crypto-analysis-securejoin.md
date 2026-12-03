@@ -5,14 +5,14 @@ image: ../assets/blog/green-check-chain.png
 com_id: 112156902140296303
 ---
 
-We released [guaranteed end-to-end encryption](https://delta.chat/en/2023-11-23-jumbo-42)
+We released [guaranteed end-to-end encryption](2023-11-23-jumbo-42)
 in November 2023 and were in for a pleasant surprise three months later.
 The [Applied Cryptography Group at ETH Zurich](https://appliedcrypto.ethz.ch/)
 handed us a cryptographic security analysis 
 of our [SecureJoin](https://securejoin.delta.chat) protocol implementation
 which is the basis of Delta Chat's guaranteed end-to-end encryption mechanisms.
 We subsequently fixed 20 identified issues that became part of the 
-[v1.44 release](https://delta.chat/en/2024-03-12-jumbo44)
+[v1.44 release](2024-03-12-jumbo44)
 but only disclose it now
 because we first wanted Delta Chat apps with all fixes to be available on all stores. 
 
@@ -252,7 +252,7 @@ Conversely, guaranteed end-to-end encryption allows to use e-mail addresses
 without having to trust server operators, 
 marking a radical departure from the traditionally required trust 
 that users need to have in e-mail providers.
-Guaranteed E2EE particularly fits well with using [chatmail providers](https://delta.chat/en/2023-12-13-chatmail) 
+Guaranteed E2EE particularly fits well with using [chatmail providers](2023-12-13-chatmail) 
 even if one doesn't know or can't trust the operators,
 because no private data is collected and 
 guaranteed encryption keeps messages and chat groups safe. 

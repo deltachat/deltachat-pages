@@ -5,7 +5,7 @@ image: ../assets/blog/2023-06-imex-00.jpg
 com_id: 110621944095573330
 ---
 
-Earlier this year we worked hard to enforce [WebXDC app privacy](https://delta.chat/en/2023-05-22-webxdc-security) 
+Earlier this year we worked hard to enforce [WebXDC app privacy](2023-05-22-webxdc-security) 
 but what good is having totally private apps if there is no convenient way to exchange data with the rest of the world? 
 With the Delta Chat 1.38 releases we introduced [two new WebXDC APIs](https://docs.webxdc.org/spec.html#sendtochat) 
 to **safely and conveniently exchange data with other tools and apps.**
@@ -59,7 +59,7 @@ We are interested to move WebXDC developments off Github and
 could use some help with making a smooth transition.
 We also have limited funds available. 
 Do you have some experience and could help us? 
-Please [get in contact](https://delta.chat/en/contribute) 
+Please [get in contact](contribute) 
 or checkout [cosmos.delta.chat](https://cosmos.delta.chat) for further links. 
 
 

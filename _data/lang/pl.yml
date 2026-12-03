@@ -20,7 +20,7 @@ pl:
   more: Więcej…
 
   download:
-    other: Inne platformy
+    recommended: ""
     no_upgrades: ""
     no_upgrades_note: ""
     source_code: Kod źródłowy

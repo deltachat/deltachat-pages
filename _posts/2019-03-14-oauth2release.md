@@ -10,7 +10,7 @@ feature requests. Delta Chat remains marked as "Beta" because expectations
 are understandably high when it comes to using a new messenger. 
 However, many of you know from everyday-usage that the Beta series work
 increasingly well. Please continue or consider helping us to evolve Delta Chat 
-by [providing feedback, contributing improvements or a little donation](https://delta.chat/en/contribute).  If you join our channels you'll also get to hear many of the upcoming 
+by [providing feedback, contributing improvements or a little donation](contribute).  If you join our channels you'll also get to hear many of the upcoming 
 good news earlier than here ;) 
 
 But now on to the highlights of this release!
