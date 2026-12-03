@@ -2,10 +2,8 @@ function main() {
     var os = userAgentToOS();
     if (os!=='') {
         var box = document.getElementById(os);
-        var hint = document.getElementById("recommendation");
-        box.querySelector("h1").after(hint);
+        box.querySelector("h1").append(document.getElementById("recommendation"));
         box.parentNode.prepend(box);
-        hint.hidden = false;
     }
 }
 

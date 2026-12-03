@@ -5,7 +5,7 @@
 {% assign VERSION_ANDROID = "2.69.0" %}
 
 <div class="download-content" data-copy-label="{{ tx.download.copy | default: txEn.download.copy }}">
-    <div id="recommendation" hidden>{{ tx.download.recommended | default: txEn.download.recommended }}</div>
+    <span id="recommendation">{{ tx.download.recommended | default: txEn.download.recommended }}</span>
     <div id="boxes">
         <div class="box" id="android">
             <h1>Android</h1>

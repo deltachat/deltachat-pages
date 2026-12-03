@@ -4,8 +4,17 @@
 div.download-content {
   margin-bottom: 2em;
 }
+/* "Recommended for you" is hidden until moved into the headline of the detected system */
 div.download-content #recommendation {
+  display: none;
+}
+div.download-content h1 #recommendation {
+  display: block;
   color: var(--muted);
+  font-size: 1rem;
+  font-weight: normal;
+  letter-spacing: normal;
+  line-height: 1.5;
 }
 div.download-content #boxes h1 {
   margin-top: 2em;
