@@ -19,7 +19,7 @@ lang: gl
 
 <div><b>Seguro</b>Vídeo-chamadas, chamadas de audio e mensaxes con cifrado punta-a-punta auditado</div>
 
-<div><b>Multi-dispositivo</b>Recupere as conversas alí onde as deixou, en calquera dispositivo
+<div><b>Multi-dispositivo</b>Recupere as conversas alí onde as deixou, en calquera dispositivo</div>
 
 <div><b>Soberanía &amp; Código aberto</b>Garde as conversas no seu dispositivo, e non nas nubes doutros</div>
 
