@@ -20,7 +20,7 @@ ru:
   more: Ещё…
 
   download:
-    other: Другие платформы
+    recommended: ""
     no_upgrades: ""
     no_upgrades_note: ""
     source_code: Исходный код

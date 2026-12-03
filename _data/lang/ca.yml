@@ -20,7 +20,7 @@ ca:
   more: Més…
 
   download:
-    other: Altres plataformes
+    recommended: ""
     no_upgrades: Opcions sense actualitzacions automàtiques
     no_upgrades_note: Les següents opcions de descàrrega es desaconsellen ja que no tenen actualitzacions automàtiques
     source_code: Codi font

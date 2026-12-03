@@ -20,7 +20,7 @@ tr:
   more: Daha fazla…
 
   download:
-    other: Diğer platformlar
+    recommended: ""
     no_upgrades: ""
     no_upgrades_note: ""
     source_code: Kaynak Kodu

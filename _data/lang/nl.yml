@@ -20,7 +20,7 @@ nl:
   more: Meer…
 
   download:
-    other: Andere besturingssystemen
+    recommended: ""
     no_upgrades: Downloadopties zonder automatische updates
     no_upgrades_note: "Onderstaande downloadopties worden afgeraden, omdat ze geen ondersteuning hebben voor automatische updates"
     source_code: Broncode

@@ -20,7 +20,7 @@ sq:
   more: Më shumë…
 
   download:
-    other: Platforma të tjera
+    recommended: ""
     no_upgrades: Mundësi pa përditësime të automatizuara
     no_upgrades_note: "Mundësitë vijuese për shkarkim nuk këshillohen, ngaqë për to s’ka përditësime të automatizuara"
     source_code: Kod Burim
