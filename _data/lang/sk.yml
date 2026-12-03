@@ -6,27 +6,24 @@ sk:
     rss_news_title: Delta Chat Novinky
 
   menu:
-    home: Domov
     download: Stiahnuť
     blog: Blog
     contribute: Prispieť
-    help: Často kladené otázky
+    help: Pomocník
     forum: Fórum
 
-  subscribe_to_feed: Prihláste sa na odber nášho kanála
-
-  references: Referencie
-  donate: ""
+  donate: Prispieť
   imprint: Odtlačok
   privacy: "Zásady ochrany osobných údajov "
   language: Jazyk
+  news: Novinky
+  more: Viac…
 
   download:
     other: Iné platformy
     no_upgrades: ""
     no_upgrades_note: ""
     source_code: "Zdrojový kód "
-    outdated: zastarané
     minimum: ""
     no_phone: ""
     dl_flathub: Stiahnite si z Flathub
@@ -37,10 +34,9 @@ sk:
     gplay: Získajte ju v službe Google Play
     community_packages: ""
     community_note: ""
-    changelogs: ""
-    verify_downloads: ""
-    copy: ""
-    copied: ""
+    changelogs: Zoznam zmien
+    verify_downloads: Overiť stiahnuté súbory
+    copy: Kopírovať
 
   help:
     offline_hint: ""

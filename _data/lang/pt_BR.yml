@@ -6,27 +6,24 @@ pt_BR:
     rss_news_title: Delta Chat News
 
   menu:
-    home: Início
     download: Baixe
     blog: Blog
     contribute: Contribua
-    help: FAQ
+    help: Ajuda
     forum: Fórum
 
-  subscribe_to_feed: Subscribe to our feed
-
-  references: Referências
   donate: Doe
   imprint: Aviso legal
   privacy: Política de privacidade
   language: Língua
+  news: Notícias
+  more: Mais…
 
   download:
     other: Other platforms
     no_upgrades: ""
     no_upgrades_note: ""
-    source_code: Source Code
-    outdated: outdated
+    source_code: Código Fonte
     minimum: ""
     no_phone: ""
     dl_flathub: Download from Flathub
@@ -37,10 +34,9 @@ pt_BR:
     gplay: Get it on Google Play
     community_packages: ""
     community_note: ""
-    changelogs: ""
-    verify_downloads: ""
-    copy: ""
-    copied: ""
+    changelogs: Registro de alterações
+    verify_downloads: Verificação de Downloads
+    copy: Copiar
 
   help:
     offline_hint: ""

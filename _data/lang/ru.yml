@@ -6,27 +6,24 @@ ru:
     rss_news_title: Новости Delta Chat
 
   menu:
-    home: Главная
     download: Скачать
     blog: Блог
     contribute: Содействие
-    help: FAQ
+    help: Справка
     forum: Форум
 
-  subscribe_to_feed: Подписаться на наш канал
-
-  references: Рекомендации
   donate: Пожертвовать
   imprint: Контакты
   privacy: Политика конфиденциальности
   language: Язык
+  news: Новости
+  more: Ещё…
 
   download:
     other: Другие платформы
     no_upgrades: ""
     no_upgrades_note: ""
     source_code: Исходный код
-    outdated: устаревшее
     minimum: Минимальные требования
     no_phone: ""
     dl_flathub: Загрузить из Flathub
@@ -37,10 +34,9 @@ ru:
     gplay: Загрузить из Google Play
     community_packages: ""
     community_note: ""
-    changelogs: ""
-    verify_downloads: ""
-    copy: ""
-    copied: ""
+    changelogs: Список изменений
+    verify_downloads: Проверка загрузок
+    copy: Копировать
 
   help:
     offline_hint: "Торопитесь? Вы сможете прочитать раздел Помощь в любое время внутри приложения, даже без подключения к интернету."

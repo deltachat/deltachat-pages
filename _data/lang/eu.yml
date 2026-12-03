@@ -6,27 +6,24 @@ eu:
     rss_news_title: Delta Chat albisteak
 
   menu:
-    home: Hasiera
     download: Deskargatu
     blog: Bloga
     contribute: Lagundu
-    help: MEG
+    help: Laguntza
     forum: Foroa
 
-  subscribe_to_feed: Harpidetu gure jariora
-
-  references: Erreferentziak
   donate: Egin dohaintza
   imprint: Lege-oharra
   privacy: Pribatutasun-politika
   language: Hizkuntza
+  news: Albisteak
+  more: Gehiago…
 
   download:
     other: ""
     no_upgrades: ""
     no_upgrades_note: ""
     source_code: Iturburu kodea
-    outdated: zaharkitua
     minimum: Gutxieneko eskakizunak
     no_phone: ""
     dl_flathub: Deskargatu Flathub-etik
@@ -37,10 +34,9 @@ eu:
     gplay: Lortu Google Play-n
     community_packages: ""
     community_note: ""
-    changelogs: ""
-    verify_downloads: ""
-    copy: ""
-    copied: ""
+    changelogs: Aldaketen erregistroa
+    verify_downloads: Deskargak egiaztatu
+    copy: Kopiatu
 
   help:
     offline_hint: "Presa al duzu? Laguntza-testu hau lasai irakurri ahal izango duzu edonoiz aplikazioaren barruan, baita internetik gabe ere."

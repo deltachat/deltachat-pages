@@ -13,21 +13,21 @@ lang: ca
 </div>
 
 <p style="text-align: center; margin-top: 0!important">
-<a href="download" class="download-btn">Get Delta Chat</a>
+<a href="download" class="download-btn">Obté Delta Chat</a>
 </p>
 
 <div class="cards">
 
-<div><b>No Phone Number</b>Chat without phone numbers or other private data. Create as many profiles as you like</div>
+<div><b>Sense número de telèfon</b>Xateja sense número de telèfon o altres dades privades. Crea tants perfils com vulguis</div>
 
-<div><b>Mini Apps</b>Use in-chat Mini Apps for gaming, polls, calendars, shopping lists and more</div>
+<div><b>Mini Apps</b>Utilitza Mini Apps al xat per jugar, fer enquestes, compartir un calendari, una llista de la compra i més</div>
 
-<div><b>Secure</b>Video calls, audio calls and messages with audited end-to-end encryption</div>
+<div><b>Segur</b>Video trucades, trucades d'audio i missatges amb encriptació d'extrem a extrem auditada</div>
 
-<div><b>Multi-Device</b>Pick up your conversations where you left off, on any device</div>
+<div><b>Multi dispositiu</b>Reprèn les converses allà on les has deixat, en qualsevol dispositiu </div>
 
-<div><b>Sovereign &amp; Open Source</b>Keep your chats on your device, and not in someone else's cloud</div>
+<div><b>Sobirania &amp; Codi Obert</b>mantingues les converses en el teu dispositiu i no en el núvol d'algú altre</div>
 
-<div><b>Decentralized</b>Chat without interruptions across independent relays, built on open standards</div>
+<div><b>Descentralitzat</b>xateja sense interrupcions a través de retransmissors independents, construïts amb estàndards oberts</div>
 
 </div>

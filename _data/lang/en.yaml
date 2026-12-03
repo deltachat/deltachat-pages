@@ -37,7 +37,6 @@ en:
     changelogs: Changelogs
     verify_downloads: Verify Downloads
     copy: Copy
-    copied: Copied
 
   help:
     offline_hint: In a hurry? You can read this help relaxed at anytime within the app, also without internet.

@@ -63,6 +63,17 @@ push_po_sources_to_tx() {
 }
 
 
+# overwrites the yml translations on transifex with _data/lang/*.yml - pull before!
+# (.md files cannot be pushed, they are generated and po files are edited on transifex only)
+push_yml_to_tx() {
+	mkdir -p "translations/delta-chat-pages.yml"
+	for tlang in ${tlangs[@]}; do
+		cp "../_data/lang/${tlang}.yml" "translations/delta-chat-pages.yml/${tlang}.yml"
+	done
+	tx push -t -f delta-chat-pages.yml
+}
+
+
 create_po_sources() {
 	for sfile in ${sfiles[@]}; do
 		mkdir -p "translations/delta-chat-pages.${sfile}po"
@@ -121,6 +132,8 @@ if [ $1 == "pull" ]; then
 	cd ..
 	./tools/check-translations.sh
 	cd tools
+elif [ $1 == "push-yml" ]; then
+	push_yml_to_tx
 elif [ $1 == "push--do-this-only-from-main" ]; then
 	create_po_sources
 	push_po_sources_to_tx
@@ -136,8 +149,8 @@ elif [ $1 == "reset-md" ]; then
 else
 	echo "pull translations: ./t-dance pull"
 	echo "push sources:      ./t-dance push--do-this-only-from-main"
+	echo "push yml:          ./t-dance push-yml (overwrites yml translations on transifex, pull before)"
 	echo "debug usage:       ./t-dance {create-po-sources|create-md|reset-md}"
-	echo "to push a single language, copy the files to translations/delta-chat-pages.<file>po/<lang>.po and call: tx push -t -l <lang>"
 fi
 
 

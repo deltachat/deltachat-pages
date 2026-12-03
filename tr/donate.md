@@ -1,5 +1,5 @@
 ---
-title: Donate Money
+title: Katkıda Bulun
 lang: tr
 ---
 

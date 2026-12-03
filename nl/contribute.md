@@ -27,7 +27,7 @@ Als je wilt meepraten in de Delta Chat-gemeenschap, neem dan onze [gemeenschapsr
 - [Delta Chat voor iOS-problemen](https://github.com/deltachat/deltachat-ios/issues)
 - [Rust-kernbibliotheek- en Python Bindings-problemen](https://github.com/deltachat/deltachat-core-rust/issues)
 
-# Become a Tester
+# Word tester
 
 - Vooraf vrijgegeven versies: [Computer]({% include desktop-previews-url %}),
   [Android](https://download.delta.chat/android/beta),

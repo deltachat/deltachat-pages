@@ -6,27 +6,24 @@ cs:
     rss_news_title: Novinky v Delta Chatu
 
   menu:
-    home: Hlavní stránka
     download: Stáhnout
     blog: Blog
     contribute: Přispět
-    help: Časté dotazy
+    help: Nápověda
     forum: Fórum
 
-  subscribe_to_feed: Odebírat novinky
-
-  references: Napsali o nás
   donate: Darovat
   imprint: Impressum
   privacy: Zásady ochrany osobních údajů
   language: Jazyk
+  news: Novinky
+  more: Více…
 
   download:
     other: Jíné technologie
     no_upgrades: ""
     no_upgrades_note: ""
     source_code: Zdrojový kód
-    outdated: zastaralé
     minimum: Minimální požadavky
     no_phone: ""
     dl_flathub: Stáhnout z Flathubu
@@ -37,10 +34,9 @@ cs:
     gplay: Získat z Google Play
     community_packages: ""
     community_note: ""
-    changelogs: ""
-    verify_downloads: ""
-    copy: ""
-    copied: ""
+    changelogs: Seznam změn
+    verify_downloads: Ověření stažených souborů
+    copy: Kopírovat
 
   help:
     offline_hint: "Spěcháte? Tuto nápovědu si můžete v klidu přečíst kdykoliv přímo v aplikaci, a to i bez internetu."

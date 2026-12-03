@@ -6,27 +6,24 @@ id:
     rss_news_title: Delta Chat News
 
   menu:
-    home: Home
     download: Unduh
     blog: Blog
     contribute: Kontribusi
-    help: FAQ
+    help: Bantuan
     forum: Forum
 
-  subscribe_to_feed: Berlangganan feed kami
-
-  references: Referensi
   donate: Donasi
   imprint: Jejak
   privacy: Kebijakan Privasi
   language: Bahasa
+  news: Berita
+  more: Selengkapnya…
 
   download:
     other: Platform lainnya
     no_upgrades: ""
     no_upgrades_note: ""
     source_code: Source Code
-    outdated: ketinggalan jaman
     minimum: ""
     no_phone: ""
     dl_flathub: Unduh dari Flathub
@@ -37,10 +34,9 @@ id:
     gplay: Dapatkan di Google Play
     community_packages: ""
     community_note: ""
-    changelogs: ""
-    verify_downloads: ""
-    copy: ""
-    copied: ""
+    changelogs: Catatan perubahan
+    verify_downloads: Verifikasi Unduhan
+    copy: Salin
 
   help:
     offline_hint: "Terburu-buru? Anda dapat membaca bantuan ini dengan santai kapan saja di dalam aplikasi, juga tanpa internet."

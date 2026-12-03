@@ -3,17 +3,17 @@ title: Gemeenschapsstandaarden
 lang: nl
 ---
 
-# Community Standards
+# Gemeenschapsstandaarden
 
-In the interest of fostering an open and welcoming environment,
-we as contributors and maintainers strive to make participation
-in our communities a pleasurable, harassment-free experience.
+We willen een transparante, gezellige gemeenschap, dus is het belangrijk
+dat zowel bijdragers als beheerders het zo makkelijk en leuk als mogelijk maken
+om deel te nemen aan Delta Chat. Onze gemeenschap moet een veilige, intimidatievrije plaats zijn.
 
 We also recognize that authentic human-to-human collaboration and
 collective maintenance of our repositories are key to keeping
 our development sustainable and resilient.
 
-## Participation Standards
+## Deelnamestandaarden
 
 Voorbeelden van goed gedrag:
 
@@ -31,11 +31,12 @@ Voorbeelden van slecht gedrag:
 * Het zonder toestemming openbaarmaken van privé-informatie, zoals huis- of
    online-adressen.
 
-We recognize that sometimes people may have a bad day, or may be unaware of
-the impact of their behavior. When that happens, you may carefully remind
-them in public or private, whatever is more appropriate. Assume good faith;
-it's more likely that participants are unaware than that they are intentionally
-trying to denigrate others or reduce the quality of discussion.
+Uiteraard kan het voorkomen dat iemand een keer met het verkeerde been uit bed is gestapt of gewoon niet bewust is
+van ongewenst gedrag. Als dat het geval is,
+stuur dan een net bericht (openbaar of privé) waarin je
+aangeeft wat er niet goed ging. Ga altijd uit van goede intenties;
+meestal zijn mensen zich niet bewust van hun gedrag en
+dus niet expliciet uit op conflicten of op andere wijzen slecht omgaan met anderen of discussies.
 
 ## Collective Maintenance Standards
 

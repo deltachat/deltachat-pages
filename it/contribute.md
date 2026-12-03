@@ -27,7 +27,7 @@ il codice delle applicazioni DeltaChat e di questo sito web.
 - [Problemi con Delta Chat iOS](https://github.com/deltachat/deltachat-ios/issues)
 - [Problemi con la libreria Rust Core + i collegamenti Python](https://github.com/deltachat/deltachat-core-rust/issues)
 
-# Become a Tester
+# Diventa un Tester
 
 - Build Anteprima: [Desktop]({% include desktop-previews-url %}),
 [Android](https://download.delta.chat/android/beta),

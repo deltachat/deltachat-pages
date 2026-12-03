@@ -7,7 +7,6 @@ function addCopyButtons() {
     // translated labels are set on the download page, other pages use english
     var root = document.querySelector('[data-copy-label]');
     var label = root ? root.dataset.copyLabel : 'Copy';
-    var copied = root ? root.dataset.copiedLabel : 'Copied';
     document.querySelectorAll('.command pre').forEach(function (pre) {
         var text = pre.textContent;
         var btn = document.createElement('button');
@@ -20,12 +19,8 @@ function addCopyButtons() {
         btn.addEventListener('click', function () {
             navigator.clipboard.writeText(text).then(function () {
                 btn.innerHTML = CHECK_ICON;
-                btn.title = copied;
-                btn.setAttribute('aria-label', copied);
                 setTimeout(function () {
                     btn.innerHTML = COPY_ICON;
-                    btn.title = label;
-                    btn.setAttribute('aria-label', label);
                 }, 1500);
             });
         });

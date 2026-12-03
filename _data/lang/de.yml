@@ -6,27 +6,24 @@ de:
     rss_news_title: Delta-Chat-Neuigkeiten
 
   menu:
-    home: Startseite
     download: Herunterladen
     blog: Blog
     contribute: Mitwirken
-    help: FAQ
+    help: Hilfe
     forum: Forum
 
-  subscribe_to_feed: Abonniere unseren RSS-Feed!
-
-  references: Referenzen
   donate: Spenden
   imprint: Impressum
   privacy: Datenschutzerklärung
   language: Sprache
+  news: Aktuelles
+  more: Mehr…
 
   download:
     other: Andere Plattformen
     no_upgrades: Downloads ohne automatische Updates
     no_upgrades_note: "Von den folgenden Download-Optionen wird abgeraten, da sie keine automatischen Updates bieten"
     source_code: Quellcode
-    outdated: veraltet
     minimum: Systemanforderungen
     no_phone: Funktioniert ohne ein Telefon.
     dl_flathub: Download von Flathub
@@ -40,7 +37,6 @@ de:
     changelogs: Änderungsprotokolle
     verify_downloads: Downloads verifizieren
     copy: Kopieren
-    copied: Kopiert
 
   help:
     offline_hint: "In Eile? Du kannst diese Hilfe jederzeit entspannt in der App lesen, auch ohne Internet."

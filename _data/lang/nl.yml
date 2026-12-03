@@ -6,41 +6,37 @@ nl:
     rss_news_title: Delta Chat-nieuws
 
   menu:
-    home: Startpagina
     download: Downloaden
     blog: Blog
     contribute: Bijdragen
-    help: Veelgestelde vragen
+    help: Hulp
     forum: Forum
 
-  subscribe_to_feed: Abonneren op onze feed
-
-  references: Verwijzingen
   donate: Doneren
   imprint: Over Delta Chat
   privacy: Privacybeleid
   language: Taal
+  news: Nieuws
+  more: Meer…
 
   download:
     other: Andere besturingssystemen
-    no_upgrades: ""
-    no_upgrades_note: ""
+    no_upgrades: Downloadopties zonder automatische updates
+    no_upgrades_note: "Onderstaande downloadopties worden afgeraden, omdat ze geen ondersteuning hebben voor automatische updates"
     source_code: Broncode
-    outdated: verouderd
     minimum: Minimale vereisten
-    no_phone: ""
+    no_phone: Werkt zonder telefoon.
     dl_flathub: Installeren via Flathub
     dl_microsoft: Installeren via de Microsoft Store
     dl_mac_appstore: Installeren via de Apple App Store (macOS)
     dl_appstore: Installeren via de Apple App Store (iOS)
     dl_fdroid: Installeren via F-Droid
     gplay: Installeren via Google Play
-    community_packages: ""
-    community_note: ""
-    changelogs: ""
-    verify_downloads: ""
-    copy: ""
-    copied: ""
+    community_packages: Gemeenschapspakketten
+    community_note: "Met dank aan Linuxdistributies en hun gemeenschappen! Let op: updates kunnen iets later dan normaal beschikbaar zijn."
+    changelogs: Wijzigingslogs
+    verify_downloads: Downloads verifiëren
+    copy: Kopiëren
 
   help:
     offline_hint: "Heb je weinig tijd? Dan kun je deze hulppagina ook in de app openen, zelfs zónder internet."

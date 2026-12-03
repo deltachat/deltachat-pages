@@ -8,21 +8,21 @@ lang: gl
 <div style="text-align: center"> <picture> <source srcset="../assets/home/screenshots/desktop-and-mobile-thumbnail.webp" type="image/webp" /> <img src="../assets/home/screenshots/desktop-and-mobile.png" style="width:500px; max-width:100%; height:auto;" alt="Unha captura de pantalla de Delta Chat en PC e teléfono móbil" /> </picture> </div> 
 
 <p style="text-align: center; margin-top: 0!important">
-<a href="download" class="download-btn">Get Delta Chat</a>
+<a href="download" class="download-btn">Obteña Delta Chat</a>
 </p>
 
 <div class="cards">
 
-<div><b>No Phone Number</b>Chat without phone numbers or other private data. Create as many profiles as you like</div>
+<div><b>Sen número de teléfono</b>Converse sen números de teléfono ou outros datos privados. Crea tantos perfís como desexes</div>
 
-<div><b>Mini Apps</b>Use in-chat Mini Apps for gaming, polls, calendars, shopping lists and more</div>
+<div><b>Mini Apps</b>Empregue Mini Apps nas conversas para xogos, cuestionarios, axendas, listas da compra e máis</div>
 
-<div><b>Secure</b>Video calls, audio calls and messages with audited end-to-end encryption</div>
+<div><b>Seguro</b>Vídeo-chamadas, chamadas de audio e mensaxes con cifrado punta-a-punta auditado</div>
 
-<div><b>Multi-Device</b>Pick up your conversations where you left off, on any device</div>
+<div><b>Multi-dispositivo</b>Recupere as conversas alí onde as deixou, en calquera dispositivo
 
-<div><b>Sovereign &amp; Open Source</b>Keep your chats on your device, and not in someone else's cloud</div>
+<div><b>Soberanía &amp; Código aberto</b>Garde as conversas no seu dispositivo, e non nas nubes doutros</div>
 
-<div><b>Decentralized</b>Chat without interruptions across independent relays, built on open standards</div>
+<div><b>Descentralizado</b>Converse sen interrupcióms mediante repetidores independentes, deseñados con estándares abertos</div>
 
 </div>
