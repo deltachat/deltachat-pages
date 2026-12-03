@@ -75,9 +75,6 @@ div.download-content div.box div.buttons small {
   font-size: 0.75rem;
   font-weight: normal;
 }
-div.download-content div.box div.descr {
-  color: #222;
-}
 /* install buttons, the command opens as a popup below the button, indented to make clear it is on top */
 div.download-content details.install summary {
   list-style: none;

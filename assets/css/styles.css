@@ -396,7 +396,7 @@ blockquote p {
   border: none;
   border-radius: 8px;
   background: inherit; /* same as the box, also covers scrolled text */
-  color: #333;
+  color: var(--text);
   cursor: pointer;
 }
 .command .copy-btn:hover {
@@ -417,7 +417,7 @@ table {
   border-collapse: collapse;
 }
 table td, table th {
-  border: 1px solid #ccc;
+  border: 1px solid var(--border);
   padding: 0.2em 0.4em;
 }
 table th {
@@ -478,16 +478,16 @@ table th {
 
 .footnotes:before {
   content: "_______________________";
-  color: #999;
+  color: var(--muted);
 }
 
 .footnotes li {
-  color: #999;
+  color: var(--muted);
   font-size: 0.75rem;
 }
 
 .footnotes li a {
-  color: #999;
+  color: var(--muted);
   text-decoration: underline;
 }
 
