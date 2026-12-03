@@ -22,6 +22,11 @@ div.download-content #boxes h1 {
 div.download-content #boxes h1:has(#recommendation) {
   margin-top: 0;
 }
+/* align text in the recommended box with the other headlines; 1em fits into the page padding on phones */
+div.download-content div.box:has(#recommendation) {
+  margin-inline: -1em;
+  padding-inline: 1em;
+}
 div.download-content div.box div.buttons {
   display: flex;
   flex-direction: row;
