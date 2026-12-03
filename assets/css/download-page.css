@@ -27,6 +27,12 @@ div.download-content div.box:has(#recommendation) {
   margin-inline: -1em;
   padding-inline: 1em;
 }
+/* on phones, the recommended box spans the full screen width */
+@media only screen and (max-width: 640px) {
+  div.download-content div.box:has(#recommendation) {
+    border-radius: 0;
+  }
+}
 div.download-content div.box div.buttons {
   display: flex;
   flex-direction: row;
