@@ -1,9 +1,9 @@
 function main() {
     var os = userAgentToOS();
     if (os!=='') {
-        document.getElementById("boxes").removeAttribute("open");
-        document.getElementById("boxes-summary").hidden = false;
-        document.getElementById("recommendation").appendChild(document.getElementById(os));
+        var box = document.getElementById(os);
+        box.querySelector("h1").append(document.getElementById("recommendation"));
+        box.parentNode.prepend(box);
     }
 }
 

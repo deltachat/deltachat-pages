@@ -226,8 +226,8 @@ footer a, footer a:visited {
   gap: 12px;
   margin: 3em 0;
 }
-/* boxes: homepage cards, notes (blockquote), blog comments */
-.cards > div, blockquote, div.comment-content {
+/* boxes: homepage cards, notes (blockquote), blog comments, recommended download */
+.cards > div, blockquote, div.comment-content, div.box:has(#recommendation) {
   padding: 1em 1.25em;
   background: var(--surface);
   border-radius: 16px;

@@ -4,12 +4,35 @@
 div.download-content {
   margin-bottom: 2em;
 }
-div.download-content #recommendation:empty {
+/* "Recommended for you" is hidden until moved into the headline of the detected system */
+div.download-content #recommendation {
   display: none;
 }
-/* same space above all headlines, except for the recommended os on top */
+div.download-content h1 #recommendation {
+  display: block;
+  color: var(--muted);
+  font-size: 1rem;
+  font-weight: normal;
+  letter-spacing: normal;
+  line-height: 1.5;
+}
 div.download-content #boxes h1 {
   margin-top: 2em;
+}
+div.download-content #boxes h1:has(#recommendation) {
+  margin-top: 0;
+}
+/* align text in the recommended box with the other headlines; 1em fits into the page padding on phones */
+div.download-content div.box:has(#recommendation) {
+  margin-inline: -1em;
+  margin-top: 2em; /* collapses with the 1em below the menu, so this adds 1em */
+  padding-inline: 1em;
+}
+/* on phones, the recommended box spans the full screen width */
+@media only screen and (max-width: 640px) {
+  div.download-content div.box:has(#recommendation) {
+    border-radius: 0;
+  }
 }
 div.download-content div.box div.buttons {
   display: flex;
@@ -73,15 +96,6 @@ div.download-content details.install > div {
   right: 0;
   z-index: 1;
   box-shadow: var(--shadow);
-}
-
-#boxes-summary[hidden] {
-  display: none; /* the attribute "hidden" applied to <summary> is ignored by browsers as Safari in 2026 */
-}
-#boxes-summary {
-  margin-top: 3em;
-  font-weight: bold;
-  cursor: pointer;
 }
 
 details.noupgrades summary {

@@ -5,9 +5,8 @@
 {% assign VERSION_ANDROID = "2.69.0" %}
 
 <div class="download-content" data-copy-label="{{ tx.download.copy | default: txEn.download.copy }}">
-    <div id="recommendation"></div>
-    <details id="boxes" open>
-        <summary id="boxes-summary" hidden>{%if tx.download.other != ""%}{{ tx.download.other }}{%else%}{{ txEn.download.other }}{%endif%}</summary>
+    <span id="recommendation">{{ tx.download.recommended | default: txEn.download.recommended }}</span>
+    <div id="boxes">
         <div class="box" id="android">
             <h1>Android</h1>
             <div class="buttons">
@@ -151,7 +150,7 @@ sudo apt update &amp;&amp; sudo apt install deltachat-desktop</pre></div>
                 </div>
             </details>
 
-            <h1>{{ tx.download.community_packages | default: txEn.download.community_packages }}</h1>
+            <h2>{{ tx.download.community_packages | default: txEn.download.community_packages }}</h2>
             <div class="descr">{{ tx.download.community_note | default: txEn.download.community_note }}</div>
             <div class="buttons">
                 <details class="install" name="install">
@@ -187,7 +186,7 @@ sudo apt update &amp;&amp; sudo apt install deltachat-desktop</pre></div>
                 See <a href="https://delta.chat/en/2023-07-02-deltatouch">blog</a> for details about this community driven effort<br />
             </div>
         </div>
-    </details>
+    </div>
     <div class="more">
         <details class="changelogs" id="changelogs">
             <summary>{{ tx.download.changelogs | default: txEn.download.changelogs }}</summary>
