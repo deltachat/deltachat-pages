@@ -73,8 +73,15 @@ body {
   margin: 0;
 }
 
+html {
+  scroll-padding-top: 5rem; /* anchor jumps should not land below the sticky header */
+}
+
 header {
-  position: relative;
+  position: sticky;
+  top: 0;
+  z-index: 3; /* above the opened mobile menu and download-page boxes */
+  background: #fff;
   margin-bottom: 1em;
   border-bottom: 1px solid var(--border);
 }
