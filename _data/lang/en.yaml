@@ -20,7 +20,7 @@ en:
   more: More…
 
   download:
-    other: Other platforms
+    recommended: Recommended for you
     no_upgrades: Options without automatic updates
     no_upgrades_note: The following download options are discouraged as they do not have automatic updates
     source_code: Source Code

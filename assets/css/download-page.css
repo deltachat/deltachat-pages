@@ -4,10 +4,9 @@
 div.download-content {
   margin-bottom: 2em;
 }
-div.download-content #recommendation:empty {
-  display: none;
+div.download-content #recommendation {
+  color: var(--muted);
 }
-/* same space above all headlines, except for the recommended os on top */
 div.download-content #boxes h1 {
   margin-top: 2em;
 }
@@ -73,15 +72,6 @@ div.download-content details.install > div {
   right: 0;
   z-index: 1;
   box-shadow: var(--shadow);
-}
-
-#boxes-summary[hidden] {
-  display: none; /* the attribute "hidden" applied to <summary> is ignored by browsers as Safari in 2026 */
-}
-#boxes-summary {
-  margin-top: 3em;
-  font-weight: bold;
-  cursor: pointer;
 }
 
 details.noupgrades summary {

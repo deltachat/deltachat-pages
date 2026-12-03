@@ -1,9 +1,11 @@
 function main() {
     var os = userAgentToOS();
     if (os!=='') {
-        document.getElementById("boxes").removeAttribute("open");
-        document.getElementById("boxes-summary").hidden = false;
-        document.getElementById("recommendation").appendChild(document.getElementById(os));
+        var box = document.getElementById(os);
+        var hint = document.getElementById("recommendation");
+        box.querySelector("h1").after(hint);
+        box.parentNode.prepend(box);
+        hint.hidden = false;
     }
 }
 
