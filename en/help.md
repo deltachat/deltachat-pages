@@ -854,8 +854,8 @@ Delta Chat does not query, publish or interact with any OpenPGP key servers.
 
 All messages in Delta Chat are **end-to-end encrypted**.
 
-Since the [Delta Chat Version 2.70 announcement](https://delta.chat/en/2026-11-07-pin-messages-and-multi-relay-onboarding#delta-chat-will-soon-stop-supporting-unencrypted-email)
-messages can't be unencrypted anymore.
+Delta Chat does not send or download unencrypted messages.
+See the [november 2026 announcement of dropping support for unencrypted email](https://delta.chat/en/2026-11-07-pin-messages-and-multi-relay-onboarding#delta-chat-will-soon-stop-supporting-unencrypted-email).
 
 
 ### Are attachments (pictures, files, audio etc.) end-to-end encrypted?
