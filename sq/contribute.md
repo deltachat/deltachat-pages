@@ -3,7 +3,7 @@ title: Jepni ndihmesë
 lang: sq
 ---
 
-# Kanale dhe depo
+# Kanale dhe Depo
 
 Për ndërveprime bashkësie rreth Delta Chat-it, ju lutemi, lexoni [Standarded e Bashkësisë tonë](community-standards).
 
@@ -12,8 +12,8 @@ Për ndërveprime bashkësie rreth Delta Chat-it, ju lutemi, lexoni [Standarded 
 - [Forum asistence për Delta Chat-in](https://support.delta.chat) për
   diskutime më të gjera dhe për të marrë asistencë.
 
-- [Depo Delta Chat](https://github.com/deltachat/) ku mund
-  të gjeni kodin për aplikacionet DeltaChat dhe këtë sajt.
+- [Depo](https://github.com/deltachat/) ku mund të gjeni
+  kodin për aplikacionet DeltaChat.
 
 - Më tepër lidhje mund të gjenden te [cosmos](https://cosmos.delta.chat)
 
@@ -25,7 +25,7 @@ Për ndërveprime bashkësie rreth Delta Chat-it, ju lutemi, lexoni [Standarded 
 - [Probleme në Delta Chat për Android](https://github.com/deltachat/deltachat-android/issues)
 - [Probleme në Delta Chat për Desktop](https://github.com/deltachat/deltachat-desktop/issues)
 - [Probleme në Delta Chat për iOS](https://github.com/deltachat/deltachat-ios/issues)
-- [Probleme Rust Core Library + Python Bindings](https://github.com/deltachat/deltachat-core-rust/issues)
+- [Probleme në Bibliotekën Bazë Rust + Python Bindings](https://github.com/chatmail/core/issues)
 
 # Bëhuni një Testues
 
