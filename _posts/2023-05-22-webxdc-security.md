@@ -5,7 +5,7 @@ image: ../assets/blog/2023-05-20-fourth-security-audit.png
 com_id: 110412649302291193
 ---
 
-Delta Chat's ["web apps shared in a chat"](https://delta.chat/en/2022-06-14-webxdcintro) 
+Delta Chat's ["web apps shared in a chat"](2022-06-14-webxdcintro) 
 come with a unique privacy promise but in January it was shown to be compromised. 
 We got into a surprising struggle with Web browser sandboxing issues
 that took us several months to come out ahead of. 
@@ -22,7 +22,7 @@ while maintaining **the industries strongest privacy promise:**
 web app developers or distributors can not track or control you
 because web apps run in a browser sandbox without internet access
 and can only exchange messages with other app instances by relaying through our
-[security-audited Rust core library](https://delta.chat/en/2023-03-27-third-independent-security-audit). 
+[security-audited Rust core library](2023-03-27-third-independent-security-audit). 
 Delta Chat completely bars browsers from doing any network requests themselves. 
 
 Enforcing this privacy promise depends on our ability to safely run
@@ -255,5 +255,5 @@ Maybe it becomes feasible to integrate Servo at some point?
 For sure, [webxdc apps](https://webxdc.org) are a young feature
 which we want to further evolve in 2023, exploring and creating realities 
 where open web technology integrates with E2E messaging instead of 
-today's centralized platforms. Please see our [donate page](https://delta.chat/en/donate) 
+today's centralized platforms. Please see our [donate page](donate) 
 if you can support us or want to get involved. Thanks!

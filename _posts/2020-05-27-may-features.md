@@ -14,7 +14,7 @@ overview of what to expect:**
 - Scan QR codes on desktop to verify chats or join groups
 - Pin chats to the top if you need them often
 - Change the names of your contacts to tell them apart
-- For new accounts, ed25519 keys are generated. The new keys are smaller and faster. [This saves traffic](https://delta.chat/en/2020-03-11-reduced-message-size) and time.
+- For new accounts, ed25519 keys are generated. The new keys are smaller and faster. [This saves traffic](2020-03-11-reduced-message-size) and time.
 
 ![A Screenshot of the Delta Chat Desktop Client, scanning a QR code.](../assets/blog/screenshots/2020-05-06-delta-chat-desktop-scan-qr-code.jpg)
 
@@ -26,7 +26,7 @@ overview of what to expect:**
 - Have more than one account and switch between them (experimental)
 - Search messages in a chat
 - Search through the in-app help
-- For new accounts, Ed25519 keys are generated. The new keys are smaller and faster. [This saves traffic](https://delta.chat/en/2020-03-11-reduced-message-size) and time.
+- For new accounts, Ed25519 keys are generated. The new keys are smaller and faster. [This saves traffic](2020-03-11-reduced-message-size) and time.
 
 ![Search through chats in the Android App](../assets/blog/screenshots/2020-05-06-delta-chat-android-chat-search.png)
 
@@ -38,7 +38,7 @@ overview of what to expect:**
 - Get started easier with the new welcome screen
 - Create account by scanning a QR code
 - Basic Share-to-Delta function
-- For new accounts, Ed25519 keys are generated. The new keys are smaller and faster. [This saves traffic](https://delta.chat/en/2020-03-11-reduced-message-size) and time.
+- For new accounts, Ed25519 keys are generated. The new keys are smaller and faster. [This saves traffic](2020-03-11-reduced-message-size) and time.
 
 ![Delete Messages Automatically on iOS and Android.](../assets/blog/screenshots/2020-05-06-delta-chat-ios-autodelete.jpg)
 

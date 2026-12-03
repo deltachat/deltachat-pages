@@ -59,7 +59,7 @@ Providing smooth distributed upgrading across the ecosystem is a key UX goal whi
 Our centralized core Rust architecture and mature email protocols with transport/content separation help
 but do not guarantee that we never have to ask users unpleasant questions or for forgiveness. 
 "Nothing works all the time" is a long-running meme in chatmail circles, with a double meaning. 
-It was probably coined around the second [10-day gathering in Kyiv 2019](https://delta.chat/en/2019-05-08-xyiv). 
+It was probably coined around the second [10-day gathering in Kyiv 2019](2019-05-08-xyiv). 
 
 
 ## Chatmail relays: a second layer of E2E enforcement
@@ -114,8 +114,8 @@ to identify group members and chat partners more easily.
 
 All Delta Chat clients now provide direct access in the chat title bar to recently used [webxdc apps](https://webxdc.org/apps).
 For more background, we recently wrote about refined app discovery, notifications and home screen integration 
-at [Replacing billionarish platforms with zip-files](https://delta.chat/en/2025-01-23-webxdc-no-billionaires),
-and about the introduction of [realtime Peer-to-Peer networking](https://delta.chat/en/2024-11-20-webxdc-realtime),
+at [Replacing billionarish platforms with zip-files](2025-01-23-webxdc-no-billionaires),
+and about the introduction of [realtime Peer-to-Peer networking](2024-11-20-webxdc-realtime),
 followed by [running a Quake multiplayer game co-ordinated between chatmail peers](https://chaos.social/@delta/114517181096683376). 
 
 <img src="../assets/blog/2025-07-app-quick-start.png" style="width:500px; margin-right:.5em; margin-bottom:.2em;" />
@@ -146,7 +146,7 @@ All federation protocols and IETF standards are implemented in this one centrali
 with a single database schema, whereas Signal's Android, iOS and Desktop versions 
 each use different databases (making migration between platforms hard)
 and different languages to implement networking, higher level data structures 
-or even some cryptographic properties like [Sealed Sender](https://delta.chat/en/help#sealedsender). 
+or even some cryptographic properties like [Sealed Sender](help#sealedsender). 
 
 In the cryptographic machine rooms,
 centralized chatmail core efforts co-evolve with the security-audited [rPGP Rust library](https://github.com/rpgp/rpgp)
@@ -156,7 +156,7 @@ that chatmail only uses a *minimal carefully selected subset* of OpenPGP,
 and that current-day OpenPGP collaboration between various players is pretty enjoyable. 
 Chatmail clients are not implementing any aspect of OpenPGP, TLS or email protocols. 
 The embedded chatmail Rust core and rPGP do all the heavy lifting,
-both backed by multiple [security audits](https://delta.chat/en/help#security-audits). 
+both backed by multiple [security audits](help#security-audits). 
 
 To make a longer story short, we recently posted about [our commitments to federation](https://chaos.social/@delta/114710708299242142):
 
@@ -170,10 +170,10 @@ To make a longer story short, we recently posted about [our commitments to feder
 
 ## PPS: What some of you may be curious about
 
-We revised our [Encryption and security FAQ](https://delta.chat/en/help#e2ee) 
-and include notes on [Forward Secrecy](https://delta.chat/en/help#pfs),
-[Sealed Sender](https://delta.chat/en/help#sealedsender)
-and [Post Quantum Cryptography](https://delta.chat/en/help#pqc). 
+We revised our [Encryption and security FAQ](help#e2ee) 
+and include notes on [Forward Secrecy](help#pfs),
+[Sealed Sender](help#sealedsender)
+and [Post Quantum Cryptography](help#pqc). 
 To hear about our conceptions of usable security and future plans
 you may watch [two security talks from June 2025](https://chaos.social/@delta/114794093068029745).
 

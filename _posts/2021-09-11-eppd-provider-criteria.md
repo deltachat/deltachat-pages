@@ -15,6 +15,6 @@ Early this year we applied for EU [NGI](https://www.ngi.eu/) funding to come up 
     <b>Download</b> eppd_criteria_final.pdf
 </a>
 
-Based on these criteria we are now to evaluate roughly 20 providers in the upcoming months. Many thanks to [Gerry](https://github.com/gerryfrancis) who majorly helped with identifying an initial provider list and collect information about them. Apart from making it easier for Delta Chat users to choose a provider, we are to use these findings to make Delta Chat easier to use. In fact, the recent [Connectivity and Quota improvements](https://delta.chat/en/2021-08-24-updates#connectivity-and-quota) already originate in our EPPD effort. 
+Based on these criteria we are now to evaluate roughly 20 providers in the upcoming months. Many thanks to [Gerry](https://github.com/gerryfrancis) who majorly helped with identifying an initial provider list and collect information about them. Apart from making it easier for Delta Chat users to choose a provider, we are to use these findings to make Delta Chat easier to use. In fact, the recent [Connectivity and Quota improvements](2021-08-24-updates#connectivity-and-quota) already originate in our EPPD effort. 
 
 If you have any additional input or questions on this please mention "EPPD" in a post on our [support forum](https://support.delta.chat) -- you can login with your Delta Chat app there through a QR scan btw :) 

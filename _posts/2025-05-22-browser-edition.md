@@ -59,7 +59,7 @@ There are many more ways this web version could be used besides the ones already
 
 To make the Web UI of Delta Chat Desktop independent of Electron, we needed to make our code more modular:
 
-- We switched to the JSON-RPC API, which we highlighted in a [previous blog post](https://delta.chat/en/2025-02-11-why-jsonrpc-bindings-exist).
+- We switched to the JSON-RPC API, which we highlighted in a [previous blog post](2025-02-11-why-jsonrpc-bindings-exist).
 - We created a new `Runtime` interface and moved all direct calls to Electron into a `RuntimeElectron` class that implements this interface.
 - We also moved nearly all the logic to the frontend/UI code, so the runtimes are even simpler to make and maintain because they contain less and simpler code.
 
@@ -96,7 +96,7 @@ The code of the runtime interface: <https://github.com/deltachat/deltachat-deskt
         <li>viewing HTML emails</li>
     </ul> 
     <p>
-        These missing features, and especially the webxdc app sandboxing, require more work. See <a href="https://delta.chat/en/2023-05-22-webxdc-security">Webxdc security blog post</a> for a deep dive into the issues. 
+        These missing features, and especially the webxdc app sandboxing, require more work. See <a href="2023-05-22-webxdc-security">Webxdc security blog post</a> for a deep dive into the issues. 
     </p>
 </details>
 
@@ -119,11 +119,11 @@ But no worries, even if you are a programmer, or even with ourselves as matter e
 
 ## Invitation to DIFF June 7-17th in Freiburg
 
-The best way to discuss with many of us is by making it to an in-person community gathering. This crazy year of 2025 around we are [inviting to the DIFF gathering](https://delta.chat/en/2025-05-12-diff-invitation) starting in just a few weeks.  
+The best way to discuss with many of us is by making it to an in-person community gathering. This crazy year of 2025 around we are [inviting to the DIFF gathering](2025-05-12-diff-invitation) starting in just a few weeks.  
 
 ## Donations needed
 
-While some of our work is funded through public bodies, a lot of it is not.  Please consider [sending a monetary contribution](https://delta.chat/en/donate) if you can and appreciate our efforts and want to enable more. Thanks! 
+While some of our work is funded through public bodies, a lot of it is not.  Please consider [sending a monetary contribution](donate) if you can and appreciate our efforts and want to enable more. Thanks! 
 
 If you want to try the experimental browser version yourself, then you can find the instructions at <https://github.com/deltachat/deltachat-desktop/blob/main/packages/target-browser/Readme.md>.
 

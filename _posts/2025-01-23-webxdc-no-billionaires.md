@@ -17,7 +17,7 @@ Joined by XMPP-messengers [Cheogram](https://cheogram.com) and [Monocles](https:
 and supported by many contributing experts in the background, 
 we are playfully addressing the no-billionaire-platforms challenge with 
 [webxdc](https://webxdc.org), a container format and API for "chat-shared web apps". 
-Technically, webxdc apps are [network-sandboxed HTML5 apps](https://delta.chat/en/2023-05-22-webxdc-security)
+Technically, webxdc apps are [network-sandboxed HTML5 apps](2023-05-22-webxdc-security)
 and instead of the HTTP protocol
 they use [Peer-to-Peer send/receive APIs](https://webxdc.org/docs/spec/sendUpdate.html) 
 implemented by webxdc-capable messengers,
@@ -63,7 +63,7 @@ Anyone can run their own curation pipelining and [re-use the web interface](http
 The new webxdc "app-store" web view was designed to integrate well
 with webxdc-supporting messengers through an "attach-app" action of the chat message input field. 
 Apart from Cheogram, Monocles and the mainline Delta Chat apps, 
-also [ArcaneChat (a soft Android-fork)](https://arcanechat.me/) and [DeltaTouch (a Lomiri-based UI for UbuntuTouch phones and some desktop environments)](https://delta.chat/en/2023-07-02-deltatouch) 
+also [ArcaneChat (a soft Android-fork)](https://arcanechat.me/) and [DeltaTouch (a Lomiri-based UI for UbuntuTouch phones and some desktop environments)](2023-07-02-deltatouch) 
 offer this new instant attach-app action. 
 Delta Chat apps run the app-picker with cached data so it works during offline times. 
 Most messengers also allow to configure a different URL for an alternative app-picker web page. 
@@ -71,7 +71,7 @@ Most messengers also allow to configure a different URL for an alternative app-p
 Note that webxdc app store sites *seed* apps but don't control anything afterwards. 
 They can not collect any metadata or content data about their usage. 
 It's like distributing `.exe` files in former times, 
-only [safer](https://delta.chat/en/2023-05-22-webxdc-security)
+only [safer](2023-05-22-webxdc-security)
 and more convenient through permission-free and decentralized web-app curation sites. 
 Sorry GAFAM, not sorry. 
 
@@ -102,7 +102,7 @@ and how many bytes an application update can carry.
 The [updated editor app](https://webxdc.org/apps/#webxdc-editor) now respects 
 [sendUpdate limits](https://webxdc.org/docs/spec/sendUpdate.html#messaging-layer-limits-for-sendupdate),
 providing for a smoother transport-adaptive user experience. 
-The [recently introduced webxdc realtime channels](https://delta.chat/en/2024-11-20-webxdc-realtime) have a specified 128KB size limit for ephemeral application updates. 
+The [recently introduced webxdc realtime channels](2024-11-20-webxdc-realtime) have a specified 128KB size limit for ephemeral application updates. 
 Ephemeral realtime application updates 
 are only distributed between devices actively running a webxdc app
 that called the [joinRealtime API](https://webxdc.org/docs/spec/joinRealtimeChannel.html). 
@@ -120,7 +120,7 @@ All webxdc app state is local, and each webxdc app sends and receives updates
 by interacting with "localhost" only, 
 leaving all actual network routing to messengers,
 while being itself
-[blocked from leaking anything to the Internet](https://delta.chat/en/2023-05-22-webxdc-security). 
+[blocked from leaking anything to the Internet](2023-05-22-webxdc-security). 
 
 
 # Replacing VC-funded platforms with a ZIP file ... 

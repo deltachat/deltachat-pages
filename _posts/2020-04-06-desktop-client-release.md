@@ -52,7 +52,7 @@ happen. Here is a quick overview:
 - In the media app, you can look at images in fullscreen.
 
 - There is now also the Saved Messages & Device Chat which you might know already 
-  from [the mobile apps](https://delta.chat/en/2019-12-18-google-play-store-release).
+  from [the mobile apps](2019-12-18-google-play-store-release).
 
 - With version 1.2.0, you can adjust the font size in the top level menu.
   Choose it with a click on "View -> Zoom Factor".
