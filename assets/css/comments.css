@@ -8,7 +8,6 @@ img.avatar{
 
 div.comment-content{
   min-height: 64px;
-  overflow-wrap: anywhere; /* long words or links must not break the layout */
 }
 
 .comment-author{

@@ -155,6 +155,7 @@ nav ul {
 
 main {
   padding: 0em 1em 0.5em 1em;
+  overflow-wrap: anywhere; /* if normal wrapping fails, break long words, URLs, hashes, fingerprints etc. to avoid horizontal scrolling */
 }
 
 main p img {
