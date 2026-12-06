@@ -84,6 +84,8 @@ document.addEventListener('click', function (e) {
 
 {{ content }}
 
+<script>{% include heading-links.js %}</script>
+
 {% if page.name == "index.md" %}
 <div class="recent-posts">
 <h2>{{ tx.news | default: txEn.news }}</h2>
