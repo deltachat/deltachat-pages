@@ -344,6 +344,13 @@ h3 {
   font-size: 1.35rem;
 }
 
+/* section headings link to themselves, but only for people who know */
+.heading-link, .heading-link:visited, .heading-link:hover {
+  color: inherit;
+  text-decoration: none;
+  cursor: auto;
+}
+
 a, a:visited {
   color: var(--link);
   text-decoration: none;
