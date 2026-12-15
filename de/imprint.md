@@ -7,9 +7,9 @@ lang: de
 
 Delta Chat ist ein [quelloffenes Gemeinschaftsprojekt](https://github.com/deltachat). Verantwortlich für den Inhalt unserer Webseiten ist:
 
-merlinux GmbH
-Reichsgrafenstr. 20
-79102 Freiburg, Deutschland
+> merlinux GmbH<br>
+> Reichsgrafenstr. 20<br>
+> 79102 Freiburg, Germany
 
 E-Mail: {% include email-link %}
 

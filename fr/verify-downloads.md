@@ -50,9 +50,9 @@ Pour afficher les empreintes SHA256 du certificat de signature de l'APK vous pou
    ```
 
    Assurez-vous que l'empreinte corresponde et que le fichier que vous voulez vérifier est listé.
-   L'alerte (warning) est normale puisque vous n'avez pas explicitement défini la clé comme de confiance.
+   L'alerte (warning) est normale puisque vous n'avez pas explicitement défini la clé comme étant de confiance.
 
 Si gpg ne fonctionne pas sur votre système, vous pouvez faire  
-`cat signed-checksums.txt | rsop inline-verify deltachat_certificate.asc.txt` or  
+`cat signed-checksums.txt | rsop inline-verify deltachat_certificate.asc.txt` ou  
 `cat signed-checksums.txt | grep deltachat | shasum -a 512 --ignore-missing -c -` -
 Notez que les commandes précédentes contrôlent l'intégrité mais _pas_ la clé du développeur.

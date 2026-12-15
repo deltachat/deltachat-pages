@@ -7,9 +7,9 @@ lang: uk
 
 Delta.Chat базується на [програмному забезпеченні з відкритим вихідним кодом](https://github.com/deltachat), що розробляється спільнотою. Відповідальний за зміст наших веб-сторінок:
 
-    merlinux GmbH
-    Reichsgrafenstr. 20
-    79102 Freiburg, Germany
+> merlinux GmbH<br>
+> Reichsgrafenstr. 20<br>
+> 79102 Freiburg, Germany
 
 Електронна пошта: {% include email-link %}
 

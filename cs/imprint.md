@@ -7,9 +7,9 @@ lang: cs
 
 Delta Chat je [otevřený komunitní projekt](https://github.com/deltachat). Za obsah našich webových stránek zodpovídá:
 
-    merlinux GmbH
-    Reichsgrafenstr. 20
-    79102 Freiburg, Germany
+> merlinux GmbH<br>
+> Reichsgrafenstr. 20<br>
+> 79102 Freiburg, Germany
 
 E-mail: {% include email-link %}
 

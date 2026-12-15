@@ -5,15 +5,15 @@ lang: eu
 
 # Kanalak eta biltegiak
 
-Delta Chat-en inguruko komunitate-elkarreraginetarako, irakurri, mesedez, gure [Komunitate-arauak](community-standards).
+Delta Chat-en inguruko komunitate-elkarrekintzetarako, irakurri, mesedez, gure [Komunitate-arauak](community-standards).
 
-- [Fedibertsoa](https://chaos.social/web/@delta) iragarpenetarako eta iritzia emateko.
+- [Fedibertsoa](https://chaos.social/web/@delta), iragarpenetarako eta iritzia emateko.
 
-- [Delta laguntza foroak](https://support.delta.chat) funtzionalitateei buruzko eztabaida zabalagoetarako eta laguntza jasotzeko.
+- [Delta Chat-en laguntza-foroa](https://forum.delta.chat), funtzionalitateei buruzko eztabaida zabalagoetarako eta laguntza jasotzeko.
 
-- [Delta Chat biltegiak](https://github.com/deltachat/) hemen aurki dezakezu DeltaChat aplikazioen eta webgune honen kodea.
+- [Delta Chat biltegiak](https://github.com/deltachat/): Delta Chat aplikazioen eta webgune honen kodea aurkituko dituzu hor.
 
-- Esteka gehiago aurki ditzakezu [cosmos-en](https://cosmos.delta.chat).
+- Esteka gehiago dituzu [cosmos-en](https://cosmos.delta.chat).
 
 [Diruz lagundu](donate){: .cta-button}
 
@@ -25,8 +25,8 @@ Delta Chat-en inguruko komunitate-elkarreraginetarako, irakurri, mesedez, gure [
 - [Delta Chat iOS arazoak](https://github.com/deltachat/deltachat-ios/issues)
 - [Rust Core liburutegia + Python Bindings arazoak](https://github.com/deltachat/deltachat-core-rust/issues)
 
-# Become a Tester
+# Probatzaile izan nahi?
 
-- Aurreikuspen-bertsioak (Beta): [Mahaigaina]({% include desktop-previews-url %}),
+- Probako bertsioak (Beta): [Mahaigaina]({% include desktop-previews-url %}),
   [Android](https://download.delta.chat/android/beta),
   [iOS Testflight](https://testflight.apple.com/join/uEMc1NxS)

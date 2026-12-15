@@ -25,6 +25,6 @@ Aby zapoznać się z interakcjami społeczności wokół Delta Chat, przeczytaj 
 - [Problemy z Delta Chat iOS](https://github.com/deltachat/deltachat-ios/issues)
 - [Problemy z Core Library + Python Bindings](https://github.com/chatmail/core/issues)
 
-# Become a Tester
+# Zostań testerem
 
 - Wersje zapoznawcze: [Desktop]({% include desktop-previews-url %}),  [Android](https://download.delta.chat/android/beta),  [iOS Testflight](https://testflight.apple.com/join/uEMc1NxS)

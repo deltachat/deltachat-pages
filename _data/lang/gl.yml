@@ -20,7 +20,7 @@ gl:
   more: Máis…
 
   download:
-    recommended: ""
+    recommended: Recomendado para ti
     no_upgrades: Opcións sen actualizacións automáticas
     no_upgrades_note: "Non aconsellamos as seguintes opcións de descarga, pois non teñen actualizacións automáticas"
     source_code: Código Fonte

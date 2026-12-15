@@ -7,9 +7,9 @@ lang: nl
 
 Delta Chat is een [opensource-gemeenschapsproject](https://github.com/deltachat). De verantwoordelijkheid van de pagina-inhoud ligt bij:
 
-    Merlinux GmbH
-    Reichsgrafenstr. 20
-    79102 Freiburg, Duitsland
+> merlinux GmbH<br>
+> Reichsgrafenstr. 20<br>
+> 79102 Freiburg, Germany
 
 E-mailadres: {% include email-link %}
 

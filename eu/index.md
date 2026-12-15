@@ -3,7 +3,7 @@ title: Delta Chat, mezularitza seguru deszentralizatua
 lang: eu
 ---
 
-# Mezu-trukatze dezentralizatu eta segurua {#homepage-heading}
+# Mezularitza deszentralizatu eta segurua {#homepage-heading}
 
 <div style="text-align: center">
 <picture>
@@ -13,21 +13,21 @@ lang: eu
 </div>
 
 <p style="text-align: center; margin-top: 0!important">
-<a href="download" class="download-btn">Get Delta Chat</a>
+<a href="download" class="download-btn">Lortu Delta Chat</a>
 </p>
 
 <div class="cards">
 
-<div><b>No Phone Number</b>Chat without phone numbers or other private data. Create as many profiles as you like</div>
+<div><b>Telefono-zenbakirik gabe</b>Txateatu telefono-zenbakirik edo bestelako datu pribaturik eman gabe. Sortu zuk nahi bezainbeste profil.</div>
 
-<div><b>Mini Apps</b>Use in-chat Mini Apps for gaming, polls, calendars, shopping lists and more</div>
+<div><b>Mini App-ak</b>Erabili txatetan Mini App-ak, jolasteko, inkestak egiteko, egutegiak partekatzeko, erosketa-zerrendetarako... </div>
 
-<div><b>Secure</b>Video calls, audio calls and messages with audited end-to-end encryption</div>
+<div><b>Segurua</b>Bideo-deiak, audio-deiak eta mezuak muturretik muturrerako zifratze auditatuarekin.</div>
 
-<div><b>Multi-Device</b>Pick up your conversations where you left off, on any device</div>
+<div><b>Gailu askotan</b>Jarraitu elkarrizketak utzitako lekutik, edozein gailutan.</div>
 
-<div><b>Sovereign &amp; Open Source</b>Keep your chats on your device, and not in someone else's cloud</div>
+<div><b>Burujabetza eta kode irekia</b>Eduki zure txatak zure gailuan, eta ez beste norbaiten hodeian.</div>
 
-<div><b>Decentralized</b>Chat without interruptions across independent relays, built on open standards</div>
+<div><b>Deszentralizatua</b>Txateatu etenik gabe, estandar irekietan oinarritutako errele independenteen bidez.</div>
 
 </div>
