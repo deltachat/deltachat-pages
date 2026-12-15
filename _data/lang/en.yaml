@@ -34,6 +34,9 @@ en:
     gplay: Get it on Google Play
     community_packages: Community Packages
     community_note: Thanks to Linux distributions and the community for these packages! Updates may arrive a bit later
+    and_compatible: and compatible
+    experimental: (experimental)
+    ubuntu_touch_note: See [blog] for details about this community driven effort
     changelogs: Changelogs
     verify_downloads: Verify Downloads
     copy: Copy
