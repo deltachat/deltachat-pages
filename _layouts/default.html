@@ -75,10 +75,10 @@ document.addEventListener('click', function (e) {
 {% endif %}
 
 {% if page.name == "help.md" %}
-    <blockquote>
-    <p>{{ tx.help.offline_hint | default: txEn.help.offline_hint }}</p>
-    <p>{{ tx.help.forum_hint | default: txEn.help.forum_hint | replace: "[", '<a href="https://forum.delta.chat">' | replace: "]", "</a>" }}</p>
-    </blockquote>
+    <div class="cards hints">
+    <div>{{ tx.help.offline_hint | default: txEn.help.offline_hint }}</div>
+    <div>{{ tx.help.forum_hint | default: txEn.help.forum_hint | replace: "[", '<a href="https://forum.delta.chat">' | replace: "]", "</a>" }}</div>
+    </div>
 {%endif%}
 
 {% if page.render_toc == true %}

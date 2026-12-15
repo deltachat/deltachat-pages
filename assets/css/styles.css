@@ -229,8 +229,9 @@ footer a, footer a:visited {
 
 .cards {
   display: grid;
-  /* as many columns as fit with at least 220px each: 3 on desktop, 2 on tablets, 1 on phones */
-  grid-template-columns: repeat(auto-fill, minmax(min(220px, 100%), 1fr));
+  /* as many columns as fit with at least 220px each: 3 on desktop, 2 on tablets, 1 on phones;
+     auto-fit lets fewer cards share the full width */
+  grid-template-columns: repeat(auto-fit, minmax(min(220px, 100%), 1fr));
   gap: 12px;
   margin: 3em 0;
 }
@@ -259,6 +260,7 @@ footer a, footer a:visited {
 .cards > div:nth-child(4)::before { background: url(../home/cards/multi-device.svg); }
 .cards > div:nth-child(5)::before { background: url(../home/cards/open-source.svg); }
 .cards > div:nth-child(6)::before { background: url(../home/cards/decentralized.svg); }
+.hints > div::before { display: none; } /* help page hints use the card boxes without icons */
 
 
 /* basic layout: desktop second
