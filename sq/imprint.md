@@ -7,9 +7,9 @@ lang: sq
 
 Delta.Chat është [projekt bashkësie burimi të hapur](https://github.com/deltachat). Përgjegjës për lëndën e sajteve tona është:
 
-    merlinux GmbH
-    Reichsgrafenstr. 20
-    79102 Freiburg, Germany
+> merlinux GmbH<br>
+> Reichsgrafenstr. 20<br>
+> 79102 Freiburg, Germany
 
 E-mail: {% include email-link %}
 

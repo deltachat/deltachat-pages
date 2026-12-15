@@ -20,20 +20,20 @@ ru:
   more: Ещё…
 
   download:
-    recommended: ""
-    no_upgrades: ""
-    no_upgrades_note: ""
+    recommended: Рекомендуется для вас
+    no_upgrades: Варианты без автоматического обновления
+    no_upgrades_note: "Следующие варианты не рекомендуются: они не обновляются автоматически"
     source_code: Исходный код
     minimum: Минимальные требования
-    no_phone: ""
+    no_phone: Работает без телефона.
     dl_flathub: Загрузить из Flathub
     dl_microsoft: Загрузить из Microsoft Store
     dl_mac_appstore: Загрузить из Apple Mac AppStore
     dl_appstore: Загрузить из Apple AppStore
     dl_fdroid: Загрузить из F-Droid
     gplay: Загрузить из Google Play
-    community_packages: ""
-    community_note: ""
+    community_packages: Пакеты сообщества
+    community_note: Спасибо дистрибутивам Linux и сообществу за эти пакеты. Обновления могут приходить с небольшой задержкой
     changelogs: Список изменений
     verify_downloads: Проверка загрузок
     copy: Копировать

@@ -7,9 +7,9 @@ lang: ca
 
 Delta Chat és un [projecte comunitari de programari obert](https://github.com/deltachat). El responsable del contingut de la nostra web és:
 
-    merlinux GmbH
-    Reichsgrafenstr. 20
-    79102 Freiburg, Alemanya
+> merlinux GmbH<br>
+> Reichsgrafenstr. 20<br>
+> 79102 Freiburg, Germany
 
 Correu-e: {% include email-link %}
 

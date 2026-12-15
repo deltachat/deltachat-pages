@@ -27,7 +27,7 @@ lang: ru
 - [Проблемы Delta Chat на iOS](https://github.com/deltachat/deltachat-ios/issues)
 - [Проблемы Rust Core Library + Python Bindings](https://github.com/chatmail/core/issues)
 
-# Become a Tester
+# Стать тестировщиком
 
 - Предварительные сборки: [ПК]({% include desktop-previews-url %}),
   [Android](https://download.delta.chat/android/beta),

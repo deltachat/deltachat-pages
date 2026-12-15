@@ -7,9 +7,9 @@ lang: eu
 
 Delta Chat [iturburu irekiko komunitate-proiektu](https://github.com/deltachat) bat da. Gure webguneetako edukiaren arduraduna hau da:
 
-    merlinux GmbH
-    Reichsgrafenstr. 20
-    79102 Freiburg, Alemania
+> merlinux GmbH<br>
+> Reichsgrafenstr. 20<br>
+> 79102 Freiburg, Germany
 
 E-posta: {% include email-link %}
 

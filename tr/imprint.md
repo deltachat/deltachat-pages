@@ -7,9 +7,9 @@ lang: tr
 
 Delta Chat, [açık kaynaklı bir topluluk projesidir](https://github.com/deltachat). Web sitelerimizin içeriği için sorumlu:
 
-    merlinux GmbH
-    Reichsgrafenstr. 20
-    79102 Freiburg, Almanya
+> merlinux GmbH<br>
+> Reichsgrafenstr. 20<br>
+> 79102 Freiburg, Germany
 
 E-posta: {% include email-link %}
 

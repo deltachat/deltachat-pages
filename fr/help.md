@@ -25,7 +25,7 @@ Delta Chat est une application de messagerie fiable, décentralisée et sécuris
 
 Delta Chat est une application de messagerie privée. Il n'y a pas de mécanisme de découverte publique des utilisateurs et utilisatrices. _Vous_ décidez avec qui vous échangez dans Delta Chat.
 
-- En **présence physique** de vos amis ou de membres de votre famille, appuyez sur l'icône **QR code** <img style="vertical-align:middle; height:1.3em; margin:1px" src="../assets/help/qr-icon.png" /> sur l'écran principal. Demandez à votre contact de **scanner** le QR code avec leur application Delta Chat.
+- En **présence physique** de vos amis ou de membres de votre famille, appuyez sur l'icône **QR code** <img style="vertical-align:middle; height:1.3em; margin:1px" src="../assets/help/qr-icon.png" /> sur l'écran principal. Demandez à votre contact de **scanner** le QR code avec son application Delta Chat.
 
 - Pour la mise en place d'un échange **à distance**, cliquez sur l'icône **QR code** sur l'écran principal, puis sur le bouton "Lien", puis sur "Copier" ou "Partager" et envoyez le lien d'invitation via une autre messagerie privée.
 
@@ -37,7 +37,7 @@ Il suffit ensuite d'attendre que la connexion soit établie.
 
 Félicitations !
 Vous utiliserez désormais le [chiffrement de bout-en-bout](#e2ee) avec ce contact.
-Si vous vous ajoutez à des discussions de [groupe](#groups) le chiffrement de bout-en-bout sera établi entre tous les membres de la discussion.
+Si vous vous ajoutez mutuellement à des discussions de [groupe](#groups) le chiffrement de bout-en-bout sera établi entre tous·tes les membres de la discussion.
 
 ### Pourquoi une discussion est marquée comme "invitation" ?
 
@@ -47,7 +47,7 @@ Vos contacts peuvent cependant partager votre profil avec d'autres personnes, ce
 
 - Vous devez d'abord **accepter** pour pouvoir répondre au message.
 
-- Vous pouvez également choisir de **supprimer** l'invitation si vous ne souhaitez pas discuter avec cet inconnu maintenant.
+- Vous pouvez également choisir de **supprimer** l'invitation si vous ne souhaitez pas discuter avec cette personne pour le moment.
 
 - Si vous supprimez une invitation, les futurs messages de ce contact apparaîtront
 de nouveau comme des invitations, de sorte que vous pouvez changer d'avis par la suite. Si vous ne voulez vraiment pas
@@ -55,10 +55,10 @@ recevoir de messages de cette personne, nous vous conseillons de la **bloquer**.
 
 ### Comment mettre deux personnes en relation entre elles ?
 
-Joignez le premier contact à votre discussion avec le second en utilisant <img style="vertical-align:middle; width:1.0em; margin:1px" src="../assets/help/paperclip.png" alt="Paperclip"/> **Bouton pièce jointe → Contact**.
-Profitez-en pour ajouter un message de présentation.
+Joignez le premier contact dans votre discussion avec le second en utilisant <img style="vertical-align:middle; width:1.0em; margin:1px" src="../assets/help/paperclip.png" alt="Paperclip"/> **Bouton pièce jointe → Contact**.
+Vous pouvez également ajouter un message de présentation.
 
-Le deuxième contact recevra une **carte** qu'il pourra cliquer pour commencer une discussion avec le premier.
+Le deuxième contact recevra une **carte** sur laquelle il pourra cliquer pour démarrer une discussion avec le premier contact.
 
 ### À quoi correspondent les profils ? Comment est-ce que je peux passer de l'un à l'autre ? {#multiple-accounts}
 
@@ -122,11 +122,11 @@ Les messages restent enregistrés même lorsqu'ils sont édités ou supprimés, 
 **Épinglez les messages importants** comme une adresse, une heure de rendez-vous ou le règlement d'un groupe,
 afin que tout le monde puisse les trouver rapidement.
 Contrairement aux [Discussions épinglées](#pin-chats) qui ne servent qu'à organiser _votre_ liste de discussion,
-les messages épinglés sont visibles par **tous les membres de discussion **.
+les messages épinglés sont visibles par **tous·tes les membres de la discussion**.
 
 - Dans une discussion, appuyez longuement ou faites un clic droit sur un message, puis sélectionnez <img style="vertical-align:middle; height:1.2em; margin:1px" src="../assets/help/pin-icon.png" alt=""/> **Épingler**.
   Pour le désépingler, sélectionnez <img style="vertical-align:middle; height:1.2em; margin:1px" src="../assets/help/unpin-icon.png" alt=""/> **Désépingler** dans le même menu.
-  Le fait de désépingler un message s'applique à tous les membres de la discussion, pas seulement à vous.
+  Le fait de désépingler un message s'applique à tous·tes les membres de la discussion, pas seulement à vous.
 
 - Les messages épinglés s'affichent dans une **barre en haut de la discussion**.
   Appuyez sur la barre pour accéder au message épinglé.
@@ -135,7 +135,7 @@ les messages épinglés sont visibles par **tous les membres de discussion **.
 - Si vous épinglez une [appli](#webxdc), un bouton **Démarrer** s'affiche,
   ce qui permet à tout le monde d'y accéder facilement, sans avoir à faire défiler la page ni à chercher.
 
-- Il n'y a pas de limite du nombre de messages épinglés ni de durée pendant laquelle ils restent épinglés.
+- Il n'y a pas de limite au nombre de messages épinglés, ni de durée pendant laquelle ils restent épinglés.
 
 Pour conserver des messages rien que pour vous, utilisez la fonction [Messages enregistrés](#save).
 
@@ -152,7 +152,7 @@ Ceci n'est donc pas un indicateur temps réel de présence en ligne et vos conta
 
 - **Deux marques** <img style="vertical-align:middle; width:1.5em; margin:1px" src="../assets/help/tick2.png" alt=""/> indiquent que votre contact a lu le message.
 
-Au sein des [groupes](#groups) la seconde marque veut dire qu'au moins un membre du groupe a pu lire le message.
+Au sein des [groupes](#groups), la seconde marque veut dire qu'au moins un·e membre du groupe a pu lire le message.
 
 La seconde marque ne peut s'afficher que si vous et l'un des destinataires ayant lu le message avez activé **Paramètres → Discussions → Accusés de lecture**.
 
@@ -164,7 +164,7 @@ La seconde marque ne peut s'afficher que si vous et l'un des destinataires ayant
 
 Les messages modifiés seront indiqués par le mot "Modifié" à côté de l'horodatage du message, tandis que les messages supprimés le sont sans notification, ni dans la discussion, ni sur l'appareil, et peuvent l'être sans limite dans le temps.
 
-Remarque : le message original peut toutefois encore exister s'il a déjà été transféré, enregistré, ou si l'un des membres de la discussion en a fait une copie ou une capture d'écran.
+Remarque : le message original peut toutefois encore exister s'il a déjà été transféré, enregistré, ou si l'un·e des membres de la discussion en a fait une copie ou une capture d'écran.
 
 ### Comment est gérée la qualité des médias envoyés ? {#mediaquality}
 
@@ -174,13 +174,13 @@ Des images, vidéos, fichiers, messages vocaux, etc, peuvent être envoyés avec
 
 - Dans les régions avec une connectivité limitée il est possible de choisir une compression plus forte dans **Paramètres → Discussions → Qualité du média en sortie**.
 
-- Si vous souhaitez absolument transmettre un fichier en **qualité originale**, utilisez <img style="vertical-align:middle; width:1.0em; margin:1px" src="../assets/help/paperclip.png" alt="Paperclip"/> **Pièce jointe → Fichier** dans la discussion. Pensez à utiliser cette fonctionnalité avec parcimonie pour limiter l'utilisation des données par toutes les personnes dans la discussion.
+- Si vous souhaitez absolument transmettre un fichier en **qualité originale**, utilisez <img style="vertical-align:middle; width:1.0em; margin:1px" src="../assets/help/paperclip.png" alt="Paperclip"/> **Pièce jointe → Fichier** dans la discussion. Pensez à utiliser cette fonctionnalité avec parcimonie pour limiter l'utilisation des données pour toutes les personnes dans la discussion.
 
 ### Comment fonctionnent les messages éphémères ? {#ephemeralmsgs}
 
 Vous pouvez activer les "Messages éphémères" dans les paramètres d'une discussion, dans le menu en haut à droite, en choisissant une durée prédéfinie entre 5 min et 1 an.
 
-Tant que le paramètre reste activé, les applications de chacun des membres se chargent de supprimer les messages qui dépassent la durée définie. La durée est comptabilisée à partir du moment où le message est vu pour la première fois, et le message est supprimé au sein de l'application et sur le serveur.
+Tant que le paramètre reste activé, les applications de chacun·e des membres se chargent de supprimer les messages qui dépassent la durée définie. La durée est comptabilisée à partir du moment où le message est vu pour la première fois, et le message est supprimé au sein de l'application et sur le serveur.
 
 Remarque : ne faites confiance au réglage "Messages éphémères" que si vous faites confiance aux membres de la discussion. Des membres mal intentionné⋅es peuvent très bien prendre des photos, copier, sauvegarder, transférer un message avant qu'il ne soit supprimé.
 
@@ -190,7 +190,8 @@ Enfin, si l'un⋅e des membres d'une discussion désinstalle l'application Delta
 
 Vous pouvez choisir de supprimer automatiquement les anciens messages pour libérer de l'espace de stockage sur votre appareil.
 
-Pour activer cette option, ouvrez les paramètres des "Discussions et fichiers multimédias" et cliquez sur "Supprimer les anciens messages de l'appareil". Vous pouvez définir le délai après lequel *tous* les messages seront supprimés de votre appareil, parmi plusieurs choix allant de "Immédiatement" à "Après 1 année".
+Pour activer cette option, allez dans **Paramètres → Discussions → Supprimer les messages de l'appareil**.
+Vous pouvez définir le délai après lequel *tous* les messages seront supprimés de votre appareil, parmi plusieurs choix allant de "Après 1 heure" à "Après 1 an".
 
 ### Comment puis-je supprimer un profil de discussion ? {#remove-account}
 
@@ -221,16 +222,16 @@ Puisque tous les membres d'une discussion ont les mêmes droits, les groupes fon
 Tous les membres d'un groupe disposent des **mêmes droits**.
 C'est pourquoi chacun peut supprimer des membres ou en ajouter de nouveaux.
 
-- Pour **ajouter ou supprimer des mambres**, cliquez sur le nom du groupe dans la discussion et sélectionnez le membre à ajouter ou supprimer.
+- Pour **ajouter ou supprimer des membres**, cliquez sur le nom du groupe dans la discussion et sélectionnez la personne à ajouter ou supprimer.
 
-- Si le membre ne figure pas encore dans votre liste de contacts, mais qu’il se trouve **face à vous**,
+- Si le·la membre ne figure pas encore dans votre liste de contacts, mais qu’iel se trouve **face à vous**,
   depuis le même écran, affichez un **code QR**.  
   Demandez à votre partenaire de **scanner** le QR code avec son application Delta Chat en appuyant sur
  <img style="vertical-align:middle; height:1.3em; margin:1px" src="../assets/help/qr-icon.png" /> sur l’écran principal.
 
-- Pour ajouter un membre **à distance**,
+- Pour ajouter un·e membre **à distance**,
   cliquez sur "Copier" ou "Partager" et envoyez le **lien d'invitation**
-  au nouveau membre via un autre message privé.
+  à la nouvelle personne via un autre message privé.
 
 Le QR code et le lien d'invitation peuvent être utilisés pour ajouter plusieurs membres.
 Toutefois, les groupes étant [destinés à des personnes de confiance](#groups), évitez de les partager publiquement.
@@ -257,7 +258,7 @@ ou pour exclure des membres sans qu'ils puissent s'en apercevoir.
 - Définissez un nouveau nom, choisissez un avatar et modifiez la liste des membres si nécessaire.
 
 Le nouveau groupe est **totalement indépendant** de l'original,
-qui continuer de fonctionner comme auparavant.
+qui, lui, continue de fonctionner comme avant.
 
 ### Combien de membres peut contenir un groupe ?
 
@@ -287,12 +288,12 @@ Dès que le propriétaire du canal sera en ligne, votre demande d'accès sera tr
 Comme l'ensemble de Delta Chat, les canaux sont privés et décentralisés,
 il n'y a pas de découverte publique.
 
-Les autres abonnés du canal ne verront pas que vous vous êtes abonné et ne pourront pas vous envoyer de messages.
-Le propriétaire du canal, en revanche, pourra vous envoyer des messages.
-Il verra également que vous avez lu un message, sauf si vous avez désactivé les confirmations de lecture.
+Les autres abonné·es du canal ne verront pas que vous vous êtes abonné·e et ne pourront pas vous envoyer de messages.
+Le·la propriétaire du canal, en revanche, pourra vous envoyer des messages.
+Iel verra également que vous avez lu un message, sauf si vous avez désactivé les confirmations de lecture.
 
 Si vous ne souhaitez pas partager votre profil principal,
-vous pouvez également créer une [profil dédié](#multiple-accounts) pour rejoindre un canal.
+vous pouvez également créer un [profil dédié](#multiple-accounts) pour rejoindre un canal.
 
 ### Créer un canal
 
@@ -304,22 +305,22 @@ vous pouvez également créer une [profil dédié](#multiple-accounts) pour rejo
 
 - Depuis le profil du canal, **partagez le QR code ou le lien d'invitation avec d'autres personnes**.
 
-Les abonnés recevront vos messages,
-mais ils ne pourront pas envoyer de messages dans votre canal.
-Lorsqu'ils s'abonneront, ils recevront **quelques-uns des derniers messages de l'historique de la chaîne**.
+Les abonné·es recevront vos messages,
+mais iels ne pourront pas envoyer de messages dans votre canal.
+Lorsqu'iels s'abonneront, iels recevront **quelques-uns des derniers messages de l'historique de la chaîne**.
 
 Vous pouvez voir le **nombre de vues** à côté de chaque message.
-Notez que ce chiffre ne prend en compte que les abonnés ayant activé les accusés de lecture ;
+Notez que ce chiffre ne prend en compte que les abonné·es ayant activé les accusés de lecture ;
 le nombre réel de vues peut donc être plus élevé.
 
-### Combien d'abonnés un canal peut-il avoir ?
+### Combien d'abonné·es un canal peut-il avoir ?
 
 Les canaux sont destinées à un public bien plus large que les [groupes](#groups).
 
 La limite pratique dépend des [relais](#relays) utilisés,
 il n'existe donc pas de chiffre fixe unique valable dans tous les cas.
 
-Pour les canaux de très grande taille comptant plusieurs dizaines de milliers d'abonnés,
+Pour les canaux de très grande taille comptant plusieurs dizaines de milliers d'abonné·es,
 nous vous recommandons d'utiliser un [profil dédié](#multiple-accounts) pour le canal
 et de vérifier si le relai est adapté.
 
@@ -486,7 +487,7 @@ Voici comment Delta Chat effectue la distribution des notifications Push:
   Le service Push central Apple/Google ne voit jamais aucune données de profil (émetteur ou destinataire)
   et également, ne voit jamais aucun contenu de message (y compris non chiffré).
 
-Le proxy central de notification Delta Chat [est un petit programme entièrement, implémenté en Rust](https://github.com/deltachat/notifiers)
+Le proxy central de notification Delta Chat [est un petit programme entièrement implémenté en Rust](https://github.com/deltachat/notifiers)
 et efface les jetons d'appareil dès qu'Apple, Google, etc les ont traités,
 généralement en quelques millisecondes.
 
@@ -990,10 +991,10 @@ pour nos travaux sur [webxdc PUSH](https://nlnet.nl/project/WebXDC-Push/),
   sortir les versions iOS de Delta Chat, de convertir notre bibliothèque centrale en Rust et
   de proposer de nouvelles fonctionnalités sur toutes les plateformes.
 
-- The [NEXTLEAP](https://nextleap.eu) EU project funded the research
-  and implementation of verified groups and setup contact protocols
-  in 2017 and 2018 and also helped to integrate end-to-end Encryption
-  through [Autocrypt](https://autocrypt.org).
+- Le projet européen [NEXTLEAP](https://nextleap.eu) a financé la recherche
+  et l’implémentation des protocoles de mise en relation vérifiée des contacts et des groupes
+  en 2017 et 2018, et a aussi aidé à intégrer le chiffrement de bout en bout
+  via [Autocrypt](https://autocrypt.org).
 
 - Nous recevons parfois des dons ponctuels de la part de personnes privées. 
  En 2021 par exemple, une généreuse personne nous a envoyé 4000€ par virement bancaire, avec l'intitulé "continuez votre super travail de développement !". 💜 

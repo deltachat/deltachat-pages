@@ -20,20 +20,20 @@ pl:
   more: Więcej…
 
   download:
-    recommended: ""
-    no_upgrades: ""
-    no_upgrades_note: ""
+    recommended: Polecany dla ciebie
+    no_upgrades: Opcje bez automatycznych aktualizacji
+    no_upgrades_note: "Poniższe opcje pobierania nie są zalecane, ponieważ nie oferują automatycznych aktualizacji"
     source_code: Kod źródłowy
     minimum: Minimalne wymagania
-    no_phone: ""
+    no_phone: Działa bez telefonu.
     dl_flathub: Pobierz z Flathub
     dl_microsoft: Pobierz z Microsoft Store
     dl_mac_appstore: Pobierz z Apple Mac AppStore
     dl_appstore: Pobierz z Apple AppStore
     dl_fdroid: Pobierz z F-Droid
     gplay: Pobierz z Google Play
-    community_packages: ""
-    community_note: ""
+    community_packages: Pakiety społecznościowe
+    community_note: Podziękowania dla dystrybutorów Linuxa oraz społeczności za te pakiety! Aktualizacje mogą pojawiać się z pewnym opóźnieniem.
     changelogs: Lista zmian
     verify_downloads: Weryfikacja pobranych plików
     copy: Kopiuj

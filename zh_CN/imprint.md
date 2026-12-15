@@ -7,9 +7,9 @@ lang: zh_CN
 
 Delta Chat 是一个[开源社区项目](https://github.com/deltachat)。 负责网站内容的是：
 
-merlinux GmbH
-Reichsgrafenstr. 20
-79102  弗莱堡, 德国
+> merlinux GmbH<br>
+> Reichsgrafenstr. 20<br>
+> 79102 Freiburg, Germany
 
 电子邮件：{% include email-link %}
 

@@ -25,7 +25,7 @@ Veuillez lire nos [Standards de la communauté](community-standards) pour en sav
 - [Bugs Delta Chat iOS](https://github.com/deltachat/deltachat-ios/issues)
 - [Rust Core Library + Python Bindings Issues](https://github.com/deltachat/deltachat-core-rust/issues)
 
-# Become a Tester
+# Devenez testeur
 
 - Preview Builds: [Desktop]({% include desktop-previews-url %}),
   [Android Beta](https://download.delta.chat/android/beta),

@@ -7,9 +7,9 @@ lang: id
 
 Delta Chat adalah [proyek komunitas sumber terbuka](https://github.com/deltachat). Bertanggung jawab atas isi website kami adalah:
 
-    merlinux GmbH
-    Reichsgrafenstr. 20
-    79102 Freiburg, Germany
+> merlinux GmbH<br>
+> Reichsgrafenstr. 20<br>
+> 79102 Freiburg, Germany
 
 E-mail: {% include email-link %}
 

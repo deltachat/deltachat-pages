@@ -13,21 +13,21 @@ lang: ru
 </div>
 
 <p style="text-align: center; margin-top: 0!important">
-<a href="download" class="download-btn">Get Delta Chat</a>
+<a href="download" class="download-btn">Скачать Delta Chat</a>
 </p>
 
 <div class="cards">
 
-<div><b>No Phone Number</b>Chat without phone numbers or other private data. Create as many profiles as you like</div>
+<div><b>Без номера телефона</b>Чаты без номера телефона и других личных данных. Профилей — сколько угодно</div>
 
-<div><b>Mini Apps</b>Use in-chat Mini Apps for gaming, polls, calendars, shopping lists and more</div>
+<div><b>Мини-приложения</b>Мини-приложения прямо в чате: игры, опросы, календари, списки покупок и многое другое</div>
 
-<div><b>Secure</b>Video calls, audio calls and messages with audited end-to-end encryption</div>
+<div><b>Безопасность</b>Видео- и аудиозвонки и сообщения со сквозным шифрованием, прошедшим независимый аудит</div>
 
-<div><b>Multi-Device</b>Pick up your conversations where you left off, on any device</div>
+<div><b>Несколько устройств</b>Переписка продолжается с того же места на любом устройстве</div>
 
-<div><b>Sovereign &amp; Open Source</b>Keep your chats on your device, and not in someone else's cloud</div>
+<div><b>Независимость и открытый код</b>Чаты хранятся на вашем устройстве, а не в чужом облаке</div>
 
-<div><b>Decentralized</b>Chat without interruptions across independent relays, built on open standards</div>
+<div><b>Децентрализация</b>Общение без перебоев через независимые релеи на основе открытых стандартов</div>
 
 </div>

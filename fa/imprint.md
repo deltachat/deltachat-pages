@@ -7,9 +7,9 @@ lang: fa
 
 دلتاچت یک [پروژه متن‌باز جامعه‌محور](https://github.com/deltachat) است. کسانی که پاسخگوی محتوای وبگاه ما هستند:
 
-    merlinux GmbH
-    Reichsgrafenstr. 20
-    79102 Freiburg, Germany
+> merlinux GmbH<br>
+> Reichsgrafenstr. 20<br>
+> 79102 Freiburg, Germany
 
 رایانامه: {% include email-link %}
 
