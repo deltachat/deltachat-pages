@@ -94,7 +94,7 @@
                 <div class="descr">
                     {{ tx.download.no_upgrades_note | default: txEn.download.no_upgrades_note }}<br />
                     <a href="https://download.delta.chat/desktop/v{{VERSION_DESKTOP}}/DeltaChat-{{VERSION_DESKTOP}}-Setup.x64.exe">Setup.exe</a><br>
-                    <a href="https://download.delta.chat/desktop/v{{VERSION_DESKTOP}}/DeltaChat-{{VERSION_DESKTOP}}-Portable.x64.exe">Portable .exe (experimental)</a>
+                    <a href="https://download.delta.chat/desktop/v{{VERSION_DESKTOP}}/DeltaChat-{{VERSION_DESKTOP}}-Portable.x64.exe">Portable .exe {{ tx.download.experimental | default: txEn.download.experimental }}</a>
                 </div>
             </details>
         </div>
@@ -129,7 +129,7 @@ sudo apt update &amp;&amp; sudo apt install deltachat-desktop</pre></div>
             <div class="descr">
                 {{ tx.download.no_phone | default: txEn.download.no_phone }}
                 {{ tx.download.minimum | default: txEn.download.minimum }}:
-                Ubuntu 18.04, Fedora 29, Debian 10 and compatible
+                Ubuntu 18.04, Fedora 29, Debian 10 {{ tx.download.and_compatible | default: txEn.download.and_compatible }}
             </div>
             <details class="noupgrades">
                 <summary>
@@ -183,7 +183,7 @@ sudo apt update &amp;&amp; sudo apt install deltachat-desktop</pre></div>
                 Ubuntu Touch 20.04
             </div>
             <div class="descr">
-                See <a href="https://delta.chat/en/2023-07-02-deltatouch">blog</a> for details about this community driven effort<br />
+                {{ tx.download.ubuntu_touch_note | default: txEn.download.ubuntu_touch_note | replace: "[", '<a href="https://delta.chat/en/2023-07-02-deltatouch">' | replace: "]", "</a>" }}<br />
             </div>
         </div>
     </div>
