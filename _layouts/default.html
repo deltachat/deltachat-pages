@@ -75,8 +75,11 @@ document.addEventListener('click', function (e) {
     {% include download-boxes.html %}
 {% endif %}
 
-{% if page.name == "help.md" and tx.help.offline_hint != ""%}
-    <blockquote><p>{{ tx.help.offline_hint }}</p></blockquote>
+{% if page.name == "help.md" %}
+    <blockquote>
+    <p>{{ tx.help.offline_hint | default: txEn.help.offline_hint }}</p>
+    <p>{{ tx.help.forum_hint | default: txEn.help.forum_hint }} <a href="https://forum.delta.chat">forum.delta.chat</a></p>
+    </blockquote>
 {%endif%}
 
 {% if page.render_toc == true %}
