@@ -76,7 +76,7 @@ document.addEventListener('click', function (e) {
 
 {% if page.name == "help.md" %}
     <div class="cards hints">
-    <div>{{ tx.help.offline_hint | default: txEn.help.offline_hint }}</div>
+    {% if tx.help.offline_hint != "" %}<div>{{ tx.help.offline_hint }}</div>{% endif %}
     <div>{{ tx.help.forum_hint | default: txEn.help.forum_hint | replace: "[", '<a href="https://forum.delta.chat">' | replace: "]", "</a>" }}</div>
     </div>
 {%endif%}
