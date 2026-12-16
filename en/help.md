@@ -781,7 +781,7 @@ double notifications, accidentally deleted emails or similar annoyances.
 
 You can configure a email address for chatting at **New Profile → Use Other Server → Use Classic Mail as Relay**.
 Note that classic email providers will generally not support [Push Notifications](#instant-delivery)
-and have other limitations, see [Provider Overview](https://providers.delta.chat).
+and have other limitations.
 Chatmail uses the default INBOX for relay; ensure the provider setup does too. 
 
 Also note that Delta Chat does not support sending or receiving unencrypted emails.
