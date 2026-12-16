@@ -303,7 +303,7 @@ Because all members have the same rights, groups work best among **trusted frien
 
 ### Creation of a group
 
-- Select **New chat** and then **New group** from the menu in the upper right corner or hit the corresponding button on Android/iOS.
+- Select <img style="vertical-align:middle; width:1.2em; margin:1px" src="../assets/help/new-chat-icon.png" alt=""/> **New chat** and then **New group**.
 
 - On the following screen, select the **group members** and define a **group name**. You can also select a **group avatar**.
 
@@ -397,7 +397,7 @@ you can also create a [dedicated profile](#multiple-accounts) for joining a chan
 
 ### Create a channel
 
-- Tap **New Chat** and choose **New Channel**.
+- Tap <img style="vertical-align:middle; width:1.2em; margin:1px" src="../assets/help/new-chat-icon.png" alt=""/> **New Chat** and choose **New Channel**.
 
 - Enter a **name**, optionally set an **image** and **description**, and hit the **Create** button.
 
