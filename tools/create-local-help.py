@@ -43,6 +43,7 @@ linked_files = [
     "assets/help/go-to-original.png",
     "assets/help/green-dot.png",
     "assets/help/mic.png",
+    "assets/help/new-chat-icon.png",
     "assets/help/pin-icon.png",
     "assets/help/paperclip.png",
     "assets/help/qr-icon.png",
