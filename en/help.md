@@ -744,8 +744,8 @@ so you do not need to care about that.
 However, if you want to,
 you can configure relays at **Settings → Advanced → Relays**:
 
-- You can **remove** a relay from the relay list (by long-tapping on it)
-  and choosing the remove action. Before you remove your last relay,
+- To **remove** a relay, long-tap or right click it
+  and choose the remove action. Before you remove your last relay,
   you will need to add another relay first.
 
 - You can **add** a relay by scanning its QR code or pasting its invite link;
