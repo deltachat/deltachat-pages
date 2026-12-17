@@ -34,9 +34,13 @@ nl:
     gplay: Installeren via Google Play
     community_packages: Gemeenschapspakketten
     community_note: "Met dank aan Linuxdistributies en hun gemeenschappen! Let op: updates kunnen iets later dan normaal beschikbaar zijn."
+    and_compatible: en compatibel
+    experimental: (experimenteel)
+    ubuntu_touch_note: "Meer informatie over deze gemeenschapsaanpak is te vinden op ons [blog]"
     changelogs: Wijzigingslogs
     verify_downloads: Downloads verifiëren
     copy: Kopiëren
 
   help:
-    offline_hint: "Heb je weinig tijd? Dan kun je deze hulppagina ook in de app openen, zelfs zónder internet."
+    offline_hint: "Geen tijd? Deze hulppagina is ook te vinden in de app en werkt zelfs offline."
+    forum_hint: "Heb je nog vragen? Stel ze op [forum.delta.chat]."

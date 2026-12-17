@@ -9,7 +9,7 @@ Delta Chat ist ein [quelloffenes Gemeinschaftsprojekt](https://github.com/deltac
 
 > merlinux GmbH<br>
 > Reichsgrafenstr. 20<br>
-> 79102 Freiburg, Germany
+> 79102 Freiburg, Deutschland
 
 E-Mail: {% include email-link %}
 

@@ -22,7 +22,7 @@ fr:
   download:
     recommended: Recommandé pour vous
     no_upgrades: Options sans mises à jour automatiques
-    no_upgrades_note: Les options de téléchargement suivantes sont déconseillées car elles ne reçoivent pas de mises à jour automatique
+    no_upgrades_note: Les options de téléchargement suivantes sont déconseillées car elles ne reçoivent pas de mises à jour automatiques
     source_code: Code source
     minimum: Prérequis minimum
     no_phone: Fonctionne sans téléphone.
@@ -34,9 +34,13 @@ fr:
     gplay: Obtenez-le sur Google Play
     community_packages: Paquets de la communauté
     community_note: Merci aux distributions Linux et à la communauté pour ces paquets! Les mises à jour peuvent arriver avec un peu de retard
+    and_compatible: et compatibles
+    experimental: (expérimental)
+    ubuntu_touch_note: "Consultez le [blog] pour plus de détails sur cette initiative portée par la communauté"
     changelogs: Journal des modifications
     verify_downloads: Vérifier téléchargements
     copy: Copier
 
   help:
-    offline_hint: "Vous n'avez pas le temps ? Vous pouvez lire la rubrique d'aide dès que vous aurez un peu de tranquillité, puisqu'elle reste accessible sur votre application à tout moment et sans connexion internet."
+    offline_hint: "Vous n'avez pas le temps ? Cette page d'aide est aussi consultable dans l'application, même sans connexion internet."
+    forum_hint: "D'autres questions ?  Trouvez de l'aide sur [forum.delta.chat]"

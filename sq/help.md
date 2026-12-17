@@ -283,7 +283,7 @@ Because all members have the same rights, groups work best among **trusted frien
 
 ### Krijimi i një grupi
 
-- Prej menusë në cepin e sipërm djathtas, përzgjidhni **Fjalosje e re** dhe mandej **Grup i ri**, ose shtypni butonin përgjegjës në Android/iOS.
+- Select <img style="vertical-align:middle; width:1.2em; margin:1px" src="../assets/help/new-chat-icon.png" alt=""/> **New chat** and then **New group**.
 
 - Te skena vijuese, përzgjidhni **anëtarë grupi** dhe përcaktoni një **emër grupi**. Mund të përzgjidhni edhe një **avatar grupi**.
 
@@ -371,7 +371,7 @@ you can also create a [dedicated profile](#multiple-accounts) for joining a chan
 
 ### Create a channel
 
-- Tap **New Chat** and choose **New Channel**.
+- Tap <img style="vertical-align:middle; width:1.2em; margin:1px" src="../assets/help/new-chat-icon.png" alt=""/> **New Chat** and choose **New Channel**.
 
 - Enter a **name**, optionally set an **image** and **description**, and hit the **Create** button.
 
@@ -697,8 +697,8 @@ so you do not need to care about that.
 However, if you want to,
 you can configure relays at **Settings → Advanced → Relays**:
 
-- You can **remove** a relay from the relay list (by long-tapping on it)
-  and choosing the remove action. Before you remove your last relay,
+- To **remove** a relay, long-tap or right click it
+  and choose the remove action. Before you remove your last relay,
   you will need to add another relay first.
 
 - You can **add** a relay by scanning its QR code or pasting its invite link;
@@ -733,11 +733,10 @@ double notifications, accidentally deleted emails or similar annoyances.
 
 You can configure a email address for chatting at **New Profile → Use Other Server → Use Classic Mail as Relay**.
 Note that classic email providers will generally not support [Push Notifications](#instant-delivery)
-and have other limitations, see [Provider Overview](https://providers.delta.chat).
+and have other limitations.
 Chatmail uses the default INBOX for relay; ensure the provider setup does too. 
-A chat profile using a classic email address allows to to send and receive unencrypted messages.
-These messages, and the chats they appear in, are marked with an email icon
-<img style="vertical-align:middle; width:1.2em; margin:1px" src="../assets/help/email-icon.png" alt="email"/>.
+
+Also note that Delta Chat does not support sending or receiving unencrypted emails.
 
 ### I want to manage my own server for Delta Chat. What do you recommend?
 
@@ -797,21 +796,12 @@ to provide automatic end-to-end encryption using these protocols:
 
 Delta Chat does not query, publish or interact with any OpenPGP key servers. 
 
-### How can I know if messages are end-to-end encrypted? {#whene2e}
+### Are messages end-to-end encrypted? {#whene2e}
 
-All messages in Delta Chat are **end-to-end encrypted by default**.
-Since the Delta Chat Version 2 release series (July 2025) 
-there are no lock or similar markers on end-to-end encrypted messages, anymore. 
+All messages in Delta Chat are **end-to-end encrypted**.
 
-### Can I still receive or send messages without end-to-end encryption?
-
-If you use default [chatmail relays](https://chatmail.at/relays),
-it is impossible to receive or send messages without end-to-end encryption. 
-
-If you instead use a [classic email server](#classic-email),
-you can send and receive messages with or without end-to-end encryption.
-Messages lacking end-to-end encryption are marked with an email icon
-<img style="vertical-align:middle; width:1.2em; margin:1px" src="../assets/help/email-icon.png" alt="email"/>.
+Delta Chat does not send or download unencrypted messages.
+See the [november 2026 announcement of dropping support for unencrypted email](https://delta.chat/en/2026-11-07-pin-messages-and-multi-relay-onboarding#delta-chat-will-soon-stop-supporting-unencrypted-email).
 
 ### Are attachments (pictures, files, audio etc.) end-to-end encrypted?
 
@@ -857,38 +847,7 @@ to improve actual user outcomes against security threats.
 The wire protocol and standard for establishing end-to-end encryption is
 only one part of "user outcomes",
 see also our answers to [device-seizure](#device-seizure)
-and [message-metadata](#message-metadata) questions. 
-
-### A mund të preket Delta Chat-i nga EFAIL?
-
-Jo, [Delta Chat s’qe kurrë i cenueshëm nga EFAIL](https://delta.chat/en/2018-05-15-delta-chat-not-vulnerable-to-efail)
-ngaqë sendërtimi në të i OpenPGP-së [rPGP](https://github.com/rpgp/rpgp) 
-përdor Kod Pikasje Ndryshimesh, kur fshehtëzohen mesazhe
-dhe shfaq [një gabim](https://docs.rs/pgp/latest/pgp/errors/enum.Error.html#variant.MdcError)
-nëse Kodi i Pikasjes së Ndryshimeve është i pasaktë.
-
-Delta Chat also never was vulnerable to the "Direct Exfiltration" EFAIL attack
-because it only decrypts `multipart/encrypted` messages
-which contain exactly one encrypted and signed part,
-as defined by the Autocrypt Level 1 specification. 
-
-### Are messages marked with the mail icon exposed on the Internet? {#tls}
-
-If you are sending or receiving email messages without end-to-end encryption (using a classic email server),
-they are still protected from cell or cable companies who can not read or modify your email messages.
-But both your and your recipient's email providers
-may read, analyze or modify your messages, including any attachments. 
-
-Delta Chat by default uses strict 
-[TLS encryption](https://en.wikipedia.org/wiki/Transport_Layer_Security) 
-which secures connections between your device and your email provider.
-All of Delta Chat's TLS-handling has been independently [security audited](#security-audits).
-Moreover, the connection between your and the recipient's email provider
-will typically be transport-encrypted as well.
-If the involved email servers support [MTA-STS](https://datatracker.ietf.org/doc/html/rfc8461)
-then transport encryption will be enforced between email providers
-in which case Delta Chat communications will never be exposed in cleartext to the Internet
-even if the message was not end-to-end encrypted.
+and [message-metadata](#message-metadata) questions.
 
 ### Si i mbron Delta Chat-i tejtëdhënat në mesazhe? {#message-metadata}
 

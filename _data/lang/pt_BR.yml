@@ -34,9 +34,13 @@ pt_BR:
     gplay: Get it on Google Play
     community_packages: ""
     community_note: ""
+    and_compatible: ""
+    experimental: (experimental)
+    ubuntu_touch_note: ""
     changelogs: Registro de alterações
     verify_downloads: Verificação de Downloads
     copy: Copiar
 
   help:
     offline_hint: ""
+    forum_hint: ""

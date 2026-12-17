@@ -32,11 +32,15 @@ pl:
     dl_appstore: Pobierz z Apple AppStore
     dl_fdroid: Pobierz z F-Droid
     gplay: Pobierz z Google Play
-    community_packages: Pakiety społecznościowe
+    community_packages: Pakiety społeczności
     community_note: Podziękowania dla dystrybutorów Linuxa oraz społeczności za te pakiety! Aktualizacje mogą pojawiać się z pewnym opóźnieniem.
+    and_compatible: i kompatybilne
+    experimental: (eksperymentalne)
+    ubuntu_touch_note: "Więcej informacji na temat tej inicjatywy tworzonej przez społeczność znajdziesz na [blogu]"
     changelogs: Lista zmian
     verify_downloads: Weryfikacja pobranych plików
     copy: Kopiuj
 
   help:
-    offline_hint: "Spieszysz się? W każdej chwili możesz przeczytać tę pomoc w aplikacji, także bez internetu."
+    offline_hint: "Spieszysz się? Ta pomoc jest dostępna również w aplikacji – nawet w trybie offline."
+    forum_hint: "Masz jeszcze pytania? Znajdź wsparcie wśród innych użytkowników na [forum.delta.chat]"

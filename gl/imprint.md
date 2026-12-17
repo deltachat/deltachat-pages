@@ -9,7 +9,7 @@ Delta Chat é un [proxecto comunitario de software libre](https://github.com/del
 
 > merlinux GmbH<br>
 > Reichsgrafenstr. 20<br>
-> 79102 Freiburg, Germany
+> 79102 Friburgo, Alemaña
 
 Email:  {% include email-link %}
 

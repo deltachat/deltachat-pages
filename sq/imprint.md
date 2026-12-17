@@ -17,4 +17,4 @@ Amtsgericht Freiburg: HRB709589
 VAT: DE814082730  
 Drejtor Ekzekutiv: Holger Krekel
 
-[Website Privacy Policy](gdpr-website)
+[Rregulla Privatësie Sajti](gdpr-website)

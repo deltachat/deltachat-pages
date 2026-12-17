@@ -34,9 +34,13 @@ tr:
     gplay: Google Play'den alın
     community_packages: ""
     community_note: ""
+    and_compatible: ""
+    experimental: (deneysel)
+    ubuntu_touch_note: ""
     changelogs: Değişiklik günlüğü
     verify_downloads: İndirmeleri Doğrula
     copy: Kopyala
 
   help:
     offline_hint: ""
+    forum_hint: ""

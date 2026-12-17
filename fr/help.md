@@ -211,7 +211,7 @@ Puisque tous les membres d'une discussion ont les mêmes droits, les groupes fon
 
 ### Création d'un groupe
 
-- Sélectionnez **Nouvelle discussion** puis **Nouveau groupe** dans le menu à trois points situé en haut à droite de la fenêtre ou son équivalent sous Android et iOS.
+- Sélectionnez <img style="vertical-align:middle; width:1.2em; margin:1px" src="../assets/help/new-chat-icon.png" alt=""/> **Nouvelle discussion** puis **Nouveau groupe**.
 
 - Sur l'écran suivant, sélectionnez **Ajouter des participants** et choisissez un **Nom du groupe**. Vous pouvez aussi choisir une **image de groupe**.
 
@@ -297,7 +297,7 @@ vous pouvez également créer un [profil dédié](#multiple-accounts) pour rejoi
 
 ### Créer un canal
 
-- Appuyez sur **Nouvelle discussion**, puis sélectionnez **Nouveau canal**.
+- Sélectionnez <img style="vertical-align:middle; width:1.2em; margin:1px" src="../assets/help/new-chat-icon.png" alt=""/> **Nouvelle discussion** puis **Nouveau canal**.
 
 - Choisissez un **nom**, éventuellement choisissez une **image** et une **description**, et cliquez sur le bouton **Créer**.
 
@@ -614,9 +614,9 @@ donc vous n'avez pas besoin de vous en soucier.
 Cependant, si vous voulez,
 vous pouvez configurer les relais dans **Paramètres → Avancé → Relais**:
 
-- Vous pouvez **supprimer** un relai de la liste (en appuyant longuement dessus)
-  et en sélectionnant l'action de suppression. Avant de supprimer votre dernière relai,
-  vous devrez d'abord en ajouter un autre.
+- Pour **supprimer** un relai, appuyer longuement ou faites un clic-droit dessus
+  et sélectionnez l'action de suppression. Avant de supprimer votre dernier relai,
+  vous devrez ajouter un autre relai.
 
 - Vous pouvez **ajouter** un relai en scannant son QR code ou en collant son lien d'invitation;
   [chatmail.at/relays](https://chatmail.at/relays) liste quelques relais publics connus.
@@ -649,11 +649,10 @@ double notifications, accidentally deleted emails or similar annoyances.
 
 You can configure a email address for chatting at **New Profile → Use Other Server → Use Classic Mail as Relay**.
 Note that classic email providers will generally not support [Push Notifications](#instant-delivery)
-and have other limitations, see [Provider Overview](https://providers.delta.chat).
+and have other limitations.
 Chatmail uses the default INBOX for relay; ensure the provider setup does too. 
-A chat profile using a classic email address allows to to send and receive unencrypted messages.
-These messages, and the chats they appear in, are marked with an email icon
-<img style="vertical-align:middle; width:1.2em; margin:1px" src="../assets/help/email-icon.png" alt="email"/>.
+
+Enfin, notez que Delta Chat ne prend pas en charge l'envoi et la réception de courriels non chiffrés.
 
 ### Je veux gérer mon propre serveur pour Delta Chat. Que recommandez-vous ?
 
@@ -712,21 +711,12 @@ pour fournir du chiffrement de bout en bout automatique, en utilisant ces protoc
 
 Delta Chat n'interroge, ne publie ni n'interagit avec aucun serveur de clés OpenPGP. 
 
-### Comment je peux savoir si les messages sont chiffrés de bout en bout ? {#whene2e}
+### Est-ce que les messages sont chiffrés de bout en bout ? {#whene2e}
 
-Tous les messages de Delta Chat sont **chiffrés de bout en bout par défaut**.
-Depuis les versions 2 de Delta Chat (juillet 2025), 
-les messages chiffrés de bout en bout ne comportent plus de marqueurs de verrouillage ni d'autres marqueurs similaires. 
+Dans Delta Chat, tous les messages sont **chiffrés de bout en bout**.
 
-### Puis-je toujours recevoir ou envoyer des messages sans chiffrement de bout en bout ?
-
-Si vous utilisez les [relais chatmail](https://chatmail.at/relays) par défaut,
-c'est impossible de recevoir en envoyer des messages sans chiffrement de bout en bout.
-
-Si vous utilisez plutôt un [serveur de courriel classique](#classic-email),
-vous pouvez envoyer et recevoir des messages avec ou sans chiffrement de bout en bout..
-Les messages sans chiffrement de bout en bout sont indiqués avec une icône enveloppe 
-<img style="vertical-align:middle; width:1.2em; margin:1px" src="../assets/help/email-icon.png" alt="email"/>.
+Delta Chat n'envoie pas ou ne télécharge pas de messages non chiffrés.
+Consultez [l'annonce de l'abandon de la prise en charge des courriels non chiffrés, de novembre 2026](https://delta.chat/en/2026-11-07-pin-messages-and-multi-relay-onboarding#delta-chat-will-soon-stop-supporting-unencrypted-email).
 
 ### Est-ce que les pièces jointes (images, fichiers, audio, etc) sont chiffrés de bout en bout ?
 
@@ -764,40 +754,14 @@ mais leur adoption impliquerait de rompre l'interopérabilité du chiffrement de
 Ce ne serait donc pas une décision à prendre à la légère 
 et il faudrait que cela apporte des améliorations concrètes aux utilisateurs. 
 
-Delta Chat adopte une approche globale axée sur la « sécurité utilisable » et collabore avec un large éventail de groupes militants ainsi qu’avec des chercheurs de renom, tels que ceux de [TeamUSEC](https://teamusec.de), afin d’améliorer concrètement la protection des utilisateurs face aux menaces de sécurité.
-Le protocole réseau et la norme permettant d’établir un chiffrement de bout
-ne constituent qu’un aspect de cette protection.
-Consultez également nos réponses aux questions de [saisie d'appareil](#device-seizure)
-et [des métadonnées des messages](#message-metadata). 
-
-### Est-ce que Delta Chat est vulnérable à EFAIL?
-
-Non, [Delta Chat n'a jamais été vulnérable à EFAIL](https://delta.chat/en/2018-05-15-delta-chat-not-vulnerable-to-efail)
-puisque son implémentation d'OpenPGP,  [rPGP](https://github.com/rpgp/rpgp), 
-utilise Modification Detection Code lors du chiffrement des messages
-et retourne [une erreur](https://docs.rs/pgp/latest/pgp/errors/enum.Error.html#variant.MdcError)
-si Modification Detection Code est incorrect.
-
-De plus, Delta Chat n'a jamais été vulnérable à l'attaque EFAIL "Direct Exfiltration"
-parce que, tel que défini dans la spécification Autocrypt Level 1, Delta Chat déchiffre uniquement les messages `multipart/encrypted` qui contiennent exactement une partie chifrée et signée.
-
-### Are messages marked with the mail icon exposed on the Internet? {#tls}
-
-If you are sending or receiving email messages without end-to-end encryption (using a classic email server),
-they are still protected from cell or cable companies who can not read or modify your email messages.
-But both your and your recipient's email providers
-may read, analyze or modify your messages, including any attachments. 
-
-Delta Chat by default uses strict 
-[TLS encryption](https://en.wikipedia.org/wiki/Transport_Layer_Security) 
-which secures connections between your device and your email provider.
-All of Delta Chat's TLS-handling has been independently [security audited](#security-audits).
-Moreover, the connection between your and the recipient's email provider
-will typically be transport-encrypted as well.
-If the involved email servers support [MTA-STS](https://datatracker.ietf.org/doc/html/rfc8461)
-then transport encryption will be enforced between email providers
-in which case Delta Chat communications will never be exposed in cleartext to the Internet
-even if the message was not end-to-end encrypted.
+Delta Chat adopte une approche globale axée sur la « sécurité utilisable » 
+et collabore avec un large éventail de groupes militants ainsi 
+qu’avec des chercheur·euse·s de renom, tels que ceux de [TeamUSEC](https://teamusec.de) 
+afin d’améliorer concrètement la protection des utilisateur·rice·s face aux menaces sur la sécurité. 
+Le protocole réseau et la norme permettant d’établir un chiffrement de bout ne constituent
+qu’un aspect de cette protection.
+Consultez également nos réponses aux questions sur la [saisie d’appareil](#device-seizure)
+et [les métadonnées des messages.](#message-metadata).
 
 ### Comment Delta Chat protège les métadonnées des messages ? {#message-metadata}
 

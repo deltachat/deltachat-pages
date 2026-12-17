@@ -34,9 +34,13 @@ uk:
     gplay: Отримати з Google Play
     community_packages: ""
     community_note: ""
+    and_compatible: ""
+    experimental: (експеримент)
+    ubuntu_touch_note: ""
     changelogs: Список змін
     verify_downloads: Перевірка завантажених файлів
     copy: Копіювати
 
   help:
-    offline_hint: "Поспішаєте? Ви можете спокійно почитати цю довідку в будь-який час у додатку, навіть без Інтернету."
+    offline_hint: ""
+    forum_hint: ""

@@ -276,7 +276,7 @@ For more info, please refer to the respective page from your [3rd party chatmail
 
 ### ایجاد یک گروه
 
-- **گپ جدید** را برگزینید و سپس **گروه جدید** را از منوی گوشهٔ بالا سمت راست انتخاب کنید یا دکمهٔ مربوطه را در اندروید/iOS بزنید.
+- Select <img style="vertical-align:middle; width:1.2em; margin:1px" src="../assets/help/new-chat-icon.png" alt=""/> **New chat** and then **New group**.
 
 - در صفحهٔ بعدی، **اعضای گروه** را برگزینید و **نام گروه** را تعریف کنید. می‌توانید **نمایه گروه** را هم انتخاب کنید.
 
@@ -363,7 +363,7 @@ For more info, please refer to the respective page from your [3rd party chatmail
 
 ### ساخت یک کانال
 
-- روی **گپ جدید** ضربه بزنید و **کانال جدید** را برگزینید.
+- Tap <img style="vertical-align:middle; width:1.2em; margin:1px" src="../assets/help/new-chat-icon.png" alt=""/> **New Chat** and choose **New Channel**.
 
 - یک **نام** وارد کنید، به‌اختیار **تصویر** و **توضیح** تنظیم کنید، و دکمهٔ **ساختن** را بزنید.
 
@@ -684,8 +684,8 @@ so you do not need to care about that.
 However, if you want to,
 you can configure relays at **Settings → Advanced → Relays**:
 
-- You can **remove** a relay from the relay list (by long-tapping on it)
-  and choosing the remove action. Before you remove your last relay,
+- To **remove** a relay, long-tap or right click it
+  and choose the remove action. Before you remove your last relay,
   you will need to add another relay first.
 
 - You can **add** a relay by scanning its QR code or pasting its invite link;
@@ -718,13 +718,12 @@ so they start or stop using a relay for chatting with you, respectively.
 مگر اینکه آمادهٔ برخورد با پیام‌های رمزنگاری‌شده در صندوق ورودی،
 آگاه‌سازهای دوگانه، رایانامه‌های پاک‌شده به اشتباه یا آزارهای مشابه باشید.
 
-می‌توانید یک نشانی رایانامه را برای گپ زدن در **نمایهٔ جدید → استفاده از کارساز دیگر → استفاده از رایانامهٔ کلاسیک به‌عنوان گذرگاه** پیکربندی کنید.
-توجه کنید که فراهم‌کنندگان رایانامهٔ کلاسیک عموماً از [آگاه‌سازهای پوش](#instant-delivery) پشتیبانی نمی‌کنند
-و محدودیت‌های دیگری دارند، به [بررسی فراهم‌کنندگان](https://providers.delta.chat) مراجعه کنید.
-چت‌میل از INBOX پیش‌فرض برای گذرگاه استفاده می‌کند؛ مطمئن شوید تنظیم فراهم‌کننده هم همین کار را می‌کند. 
-یک نمایهٔ گپ که از نشانی رایانامهٔ کلاسیک استفاده می‌کند اجازهٔ فرستادن و دریافت پیام‌های بدون رمزنگاری را می‌دهد.
-این پیام‌ها، و گپ‌هایی که در آنها ظاهر می‌شوند، با نماد رایانامه علامت‌گذاری می‌شوند
-<img style="vertical-align:middle; width:1.2em; margin:1px" src="../assets/help/email-icon.png" alt="email"/>.
+You can configure a email address for chatting at **New Profile → Use Other Server → Use Classic Mail as Relay**.
+Note that classic email providers will generally not support [Push Notifications](#instant-delivery)
+and have other limitations.
+Chatmail uses the default INBOX for relay; ensure the provider setup does too. 
+
+Also note that Delta Chat does not support sending or receiving unencrypted emails.
 
 ### می‌خواهم کارساز خودم را برای دلتاچت مدیریت کنم. چه توصیه‌ای دارید؟
 
@@ -784,21 +783,12 @@ so they start or stop using a relay for chatting with you, respectively.
 
 دلتاچت هیچ کارسازی کلید OpenPGP را پرس‌وجو، منتشر یا تعامل نمی‌کند. 
 
-### چگونه می‌توانم بدانم پیام‌ها رمزنگاری سراسری هستند؟ {#whene2e}
+### Are messages end-to-end encrypted? {#whene2e}
 
-همهٔ پیام‌ها در دلتاچت **به‌طور پیش‌فرض رمزنگاری سراسری هستند**.
-از سری نگارش ۲ دلتاچت (ژوئیهٔ ۲۰۲۵) 
-دیگر هیچ قفل یا نشانگر مشابهی روی پیام‌های رمزنگاری سراسری وجود ندارد. 
+All messages in Delta Chat are **end-to-end encrypted**.
 
-### آیا هنوز می‌توانم پیام‌هایی بدون رمزنگاری سراسری دریافت یا بفرستم؟
-
-اگر از [گذرگاه‌های چت‌میل](https://chatmail.at/relays) پیش‌فرض استفاده کنید،
-دریافت یا فرستادن پیام بدون رمزنگاری سراسری غیرممکن است. 
-
-اگر به جای آن از [کارساز رایانامهٔ کلاسیک](#classic-email) استفاده کنید،
-می‌توانید پیام‌ها را با یا بدون رمزنگاری سراسری بفرستید و دریافت کنید.
-پیام‌هایی که فاقد رمزنگاری سراسری هستند با نماد رایانامه علامت‌گذاری می‌شوند
-<img style="vertical-align:middle; width:1.2em; margin:1px" src="../assets/help/email-icon.png" alt="email"/>.
+Delta Chat does not send or download unencrypted messages.
+See the [november 2026 announcement of dropping support for unencrypted email](https://delta.chat/en/2026-11-07-pin-messages-and-multi-relay-onboarding#delta-chat-will-soon-stop-supporting-unencrypted-email).
 
 ### آیا پیوست‌ها (تصاویر، پرونده‌ها، صدا و غیره) رمزنگاری سراسری می‌شوند
 
@@ -837,44 +827,14 @@ OpenPGP به‌خودی‌خود ناامن نیست.
 پس تصمیم سبکی نخواهد بود 
 و باید بهبودهای ملموسی برای کاربران وجود داشته باشد. 
 
-دلتاچت رویکرد جامع «امنیت قابل استفاده» را اتخاذ می‌کند 
-و با طیف گسترده‌ای از گروه‌بندی‌های فعال و همچنین 
-پژوهشگران شناخته‌شده مانند [TeamUSEC](https://teamusec.de) 
-همکاری می‌کند تا نتایج واقعی کاربر را در برابر تهدیدهای امنیتی بهبود بخشد. 
-پروتکل سیم و استاندارد برای برقراری رمزنگاری سراسری
-تنها بخشی از «نتایج کاربر» است،
-همچنین به پاسخ‌های ما به سؤالات [مصادرهٔ دستگاه](#device-seizure)
-و [فرادادهٔ پیام](#message-metadata) مراجعه کنید. 
-
-### آیا دلتاچت در برابر EFAIL آسیب‌پذیر است؟
-
-خیر، [دلتاچت هرگز در برابر EFAIL آسیب‌پذیر نبود](https://delta.chat/en/2018-05-15-delta-chat-not-vulnerable-to-efail)
-چون پیاده‌سازی OpenPGP آن [rPGP](https://github.com/rpgp/rpgp) 
-هنگام رمزنگاری پیام‌ها از کد تشخیص تغییر استفاده می‌کند
-و اگر کد تشخیص تغییر نادرست باشد [خطا](https://docs.rs/pgp/latest/pgp/errors/enum.Error.html#variant.MdcError) برمی‌گرداند.
-
-دلتاچت همچنین هرگز در برابر حملهٔ «Direct Exfiltration» EFAIL آسیب‌پذیر نبود
-چون تنها پیام‌های `multipart/encrypted` را رمزگشایی می‌کند
-که دقیقاً شامل یک بخش رمزنگاری‌شده و امضا‌شده است،
-مانند آنچه در مشخصهٔ سطح ۱ Autocrypt تعریف شده است. 
-
-### آیا پیام‌های علامت‌گذاری‌شده با نماد رایانامه روی اینترنت افشا می‌شوند؟ {#tls}
-
-اگر پیام‌های رایانامه را بدون رمزنگاری سراسری (با استفاده از کارساز رایانامهٔ کلاسیک) می‌فرستید یا دریافت می‌کنید،
-هنوز در برابر شرکت‌های تلفن همراه یا کابلی محافظت می‌شوند که نمی‌توانند پیام‌های رایانامهٔ شما را بخوانند یا تغییر دهند.
-اما هم فراهم‌کنندهٔ رایانامهٔ شما و هم گیرنده
-ممکن است پیام‌های شما را بخوانند، تحلیل کنند یا تغییر دهند، شامل هر پیوستی. 
-
-دلتاچت به‌طور پیش‌فرض از 
-[رمزنگاری TLS](https://en.wikipedia.org/wiki/Transport_Layer_Security) سختگیرانه استفاده می‌کند 
-که ارتباطات بین دستگاه شما و فراهم‌کنندهٔ رایانامه‌تان را امن می‌کند.
-همهٔ مدیریت TLS دلتاچت به‌طور مستقل [بررسی امنیتی شده](#security-audits).
-علاوه بر این، ارتباط بین فراهم‌کنندهٔ رایانامهٔ شما و گیرنده
-معمولاً نیز رمزنگاری‌شده در سطح انتقال خواهد بود.
-اگر کارسازهای رایانامهٔ درگیر از [MTA-STS](https://datatracker.ietf.org/doc/html/rfc8461) پشتیبانی کنند
-پس رمزنگاری انتقال بین فراهم‌کنندگان رایانامه اعمال خواهد شد
-در این صورت ارتباطات دلتاچت هرگز به‌صورت متن روشن روی اینترنت افشا نخواهند شد
-حتی اگر پیام رمزنگاری سراسری نشده باشد.
+Delta Chat takes a holistic "usable security" approach 
+and works with a wide range of activist groupings as well as 
+renowned researchers such as [TeamUSEC](https://teamusec.de) 
+to improve actual user outcomes against security threats. 
+The wire protocol and standard for establishing end-to-end encryption is
+only one part of "user outcomes",
+see also our answers to [device-seizure](#device-seizure)
+and [message-metadata](#message-metadata) questions.
 
 ### دلتاچت چگونه فراداده را در پیام‌ها محافظت می‌کند؟ {#message-metadata}
 

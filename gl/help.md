@@ -275,7 +275,7 @@ Porque todas as persoas teñen os mesmos dereitos, os grupos funcionan mellor en
 
 ### Crear un grupo
 
-- Selecciona **Nova conversa** e despois **Novo grupo** no menú da esquina superior dereita ou preme o botón correspondente en Android/iOS.
+- Escoller <img style="vertical-align:middle; width:1.2em; margin:1px" src="../assets/help/new-chat-icon.png" alt=""/> **Nova conversa** e entón **Novo grupo**.
 
 - Na seguinte pantalla, selecciona as persoas a engadir ao grupo e define un nome para o grupo. Tamén podes seleccionar un avatar para o grupo.
 
@@ -362,7 +362,7 @@ Se non queres compartir o teu perfil principal,
 
 ### Crear unha canle
 
-- Preme en **Nova conversa** e escolle **Nova canle**.
+- Premer <img style="vertical-align:middle; width:1.2em; margin:1px" src="../assets/help/new-chat-icon.png" alt=""/> **Nova conversa** e escoller **Novo canal**.
 
 - Introduce un **nome**, opcionalmente establece unha **imaxe** e unha **descrición**, e preme o botón **Crear**.
 
@@ -667,9 +667,9 @@ de maneira que non debes preocuparte ao respecto.
 Non obstante, se queres,
 podes configurar os repetidores en **Configuración → Avanzado → Repetidores**:
 
-Pode **eliminar** un repetidor da lista de repetidores (premendo algún tempo nel e)
-escollendo a acción de borrar. Antes de eliminar o seu último repetidor,
- necesitará engadir outro repetidor primeiro.
+- Para **eliminar** un repetidor, prema tempo dabondo ou faga clic co botón dereito nel
+e escolla a acción eliminar. Antes de elimina-lo último repetidor,
+necesitará engadir outro repetidor primeiro.
 
 Pode **engadir** un repetidor escaneando o código QR ou pegando a súa ligazón de convite;
  [chatmail.at/relays](https://chatmail.at/relays) mostra algúns públicos e coñecidos.
@@ -700,13 +700,12 @@ En primeiro lugar, **por favor, non uses o mesmo enderezo de correo electrónico
 a non ser que queiras ter mensaxes cifradas na bandexa de entrada,
 notificacións dobres, correos eliminados por accidente ou molestias similares.
 
-Podes configurar unha dirección de correo electrónico para conversar en **Novo Perfil → Usar outro servidor → Usar Correo Clásico como reenvío**.
-Ten en conta que os provedores de correo electrónico clásico xeralmente non soportan [Notificacións Push](#instant-delivery)
-e teñen outras limitacións, véxase [Visión xeral dos provedores](https://providers.delta.chat).
-Chatmail usa a INBOX predeterminada para o reenvío; asegúrate de que a configuración do provedor tamén o faga. 
-Un perfil que use un enderezo de correo electrónico clásico permite enviar e recibir mensaxes non cifradas.
-Estas mensaxes, e as conversas nas que aparecen, están marcadas cunha icona de correo electrónico
-<img style="vertical-align:middle; width:1.2em; margin:1px" src="../assets/help/email-icon.png" alt="email"/>.
+Pode configurar unha nova dirección de correo electrónico para conversar en **Novo perfil  → Empregar outro servidor  → Empregar correo electrónico clásico como repetidor**.
+Repare en que, en xeral, os provedores de correo electrónco clásico non soportan [Notificacións empuxón](#instant-delivery)
+e teñen outras limitacións.
+Chatmail emprega a CAIXA DE ENTRADA predeterminada como repetidor; asegúrese que a configuración do provedor fai o mesmo.
+
+Repare tamén en que Delta Chat non admite enviar ou recibir correos electrónicos non cifrados.
 
 ### Quero xestionar o meu propio servidor para Delta Chat. Que me recomendas?
 
@@ -764,20 +763,12 @@ nunha conversa](https://github.com/chatmail/core/blob/main/spec.md#attaching-a-c
 
 Delta Chat non consulta, publica nin interactúa con ningún servidor de chaves OpenPGP. 
 
-### Como podo saber se as mensaxes están cifradas de extremo a extremo? {#whene2e}
+### As mensaxes están cifradas extremo a extremo? {#whene2e}
 
-Todas as mensaxes en Delta Chat están **cifradas de extremo a extremo por defecto**.
-Dende o lanzamento da versión 2 de Delta Chat (xullo de 2025) 
-xa non hai marcadores de cadeado ou similares nas mensaxes cifradas de extremo a extremo. 
+Tódalas mensaxes en Delta Chat son **cifradas extremo a extremo**.
 
-### Podo aínda recibir ou enviar mensaxes sen cifrado de extremo a extremo?
-
-Se utilizas os [repetidores predeterminados de chatmail](https://chatmail.at/relays), é imposible recibir ou enviar mensaxes sen cifrado de extremo a extremo. 
-
-Se en vez diso usas un [servidor de correo electrónico clásico](#classic-email),
-podes enviar e recibir mensaxes con ou sen cifrado de extremo a extremo.
-As mensaxes que non teñen cifrado de extremo a extremo márcanse cunha icona de correo electrónico
-<img style="vertical-align:middle; width:1.2em; margin:1px" src="../assets/help/email-icon.png" alt="email"/>.
+Delta Chat non envía nin descarga mensaxes non cifradas.
+Vexa o [anuncio de novembro de 2026 da fin de mantenza de correo electrónico non cifrado](https://delta.chat/en/2026-11-07-pin-messages-and-multi-relay-onboarding#delta-chat-will-soon-stop-supporting-unencrypted-email).
 
 ### Están os anexos (imaxes, ficheiros, sons, etc.) cifrados de extremo a extremo?
 
@@ -810,41 +801,13 @@ que foi adoptado, afortunadamente, no verán de 2023.
 
 Si, estamos a seguir esforzos como [MLS](https://en.wikipedia.org/wiki/Messaging_Layer_Security) pero adoptalos significaría romper a interoperabilidade do cifrado de extremo a extremo. Así que non sería unha decisión lixeira de tomar e debe haber melloras importantes para as persoas usuarias.
 
-Delta Chat adopta un enfoque holístico de "seguridade útil"
-e colabora cunha ampla variedade de grupos activistas, así como con
- grupos de investigación de renome como [TeamUSEC](https://teamusec.de), 
-para mellorar os resultados reais das persoa usuarias fronte ás ameazas de seguridade. 
-O protocolo de comunicación e o estándar para establecer cifrado de extremo a extremo é
- só unha parte dos "resultados da persoa usuarias", 
-véxanse tamén as nosas respostas ás preguntas [incautación de dispositivos](#device-seizure) e [metadatos da mensaxe](#message-metadata). 
-
-### É Delta Chat vulnerable a EFAIL?
-
-Non, [Delta Chat nunca foi vulnerable a EFAIL](https://delta.chat/en/2018-05-15-delta-chat-not-vulnerable-to-efail)
-porque a súa implantación de OpenPGP [rPGP](https://github.com/rpgp/rpgp) 
-usa Código de Detección de Modificacións ao cifrar mensaxes
-e devolve [un erro](https://docs.rs/pgp/latest/pgp/errors/enum.Error.html#variant.MdcError)
-se o Código de Detección de Modificacións é incorrecto.
-
-Delta Chat tampouco foi nunca vulnerable ao ataque EFAIL de "Exfiltración Directa"
- porque só descifra mensaxes `multipart/encrypted` 
-que conteñen exactamente unha parte cifrada e asinada,
- tal como se define na especificación Autocrypt Nivel 1. 
-
-### Están expostas en Internet as mensaxes marcadas co símbolo do correo? {#tls}
-
-Se está a enviar ou recibir mensaxes de correo electrónico sen cifrado de extremo a extremo (utilizando un servidor de correo electrónico clásico),
- aínda están protexidas fronte ás compañías de telefonía móbil ou por cable, que non poden ler nin modificar as súas mensaxes de correo electrónico.
- Pero tanto o servizo provedor de correo electrónico como o da persoa destinataria poden ler, analizar ou modificar as súas mensaxes, incluídos os anexos. 
-
-Delta Chat usa por defecto un [cifrado TLS](https://en.wikipedia.org/wiki/Transport_Layer_Security) estrito,
- que garante a seguridade das conexións entre o teu dispositivo e o teu servizo provedor de correo electrónico.
- Todo o tratamento de TLS de Delta Chat foi [auditado de xeito independente en materia de seguridade](#security-audits).
-Ademais, a conexión entre o teu servizo provedor de correo electrónico e o da persoa destinataria normalmente tamén estará cifrada de transporte.
-Se os servidores de correo electrónico implicados soportan [MTA-STS](https://datatracker.ietf.org/doc/html/rfc8461)
-entón aplicarase o cifrado de transporte entre provedores de correo electrónico
-e, neste caso, as comunicacións de Delta Chat nunca se expoñen en texto plano a Internet
-aínda que a mensaxe non estivese cifrada de extremo a extremo.
+Delta Chat emprega unha aproximación á "seguridade utilizábel" holística
+e traballa cun rango amplo de agrupacións activistas así como
+investigadores de renome tales como [TeamUSEC](https://teamusec.de) 
+para mellorar o resultado final para o usuario fronte ás ameazas de seguridade.
+O protocolo e estándar de cable para o establecemento do cifrado extremo a extremo é só unha parte dos "resultados finais para o usuario",
+vexa tamén as respostas ás preguntas [dispositivo-incautado](#device-seizure)
+e [metadatos nas mensaxes](#message-metadata).
 
 ### Como protexe Delta Chat os metadatos nas mensaxes? {#message-metadata}
 
