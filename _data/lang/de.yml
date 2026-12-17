@@ -34,9 +34,13 @@ de:
     gplay: Beziehe es auf Google Play
     community_packages: Community-Pakete
     community_note: Vielen Dank an die Linux-Distributionen und die Community für diese Pakete! Updates können etwas länger dauern
+    and_compatible: und kompatibel
+    experimental: (experimentell)
+    ubuntu_touch_note: "Mehr zu dieser Community-Initiative im [Blog]"
     changelogs: Änderungsprotokolle
     verify_downloads: Downloads verifizieren
     copy: Kopieren
 
   help:
-    offline_hint: "In Eile? Du kannst diese Hilfe jederzeit entspannt in der App lesen, auch ohne Internet."
+    offline_hint: "In Eile? Diese Hilfe ist auch in der App, auch offline."
+    forum_hint: "Immer noch Fragen? Hier findest du gegenseitige Hilfe: [forum.delta.chat]"

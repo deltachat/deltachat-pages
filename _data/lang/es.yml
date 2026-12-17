@@ -34,9 +34,13 @@ es:
     gplay: Consíguelo en Google Play
     community_packages: Paquetes comunitarios
     community_note: ¡Gracias a las distribuciones de Linux y a la comunidad por estos paquetes! Es posible que las actualizaciones tarden un poco más en llegar.
+    and_compatible: ""
+    experimental: (experimental)
+    ubuntu_touch_note: ""
     changelogs: Registro de cambios
     verify_downloads: Verificar descargas
     copy: Copiar
 
   help:
-    offline_hint: "¿Tienes prisa? Puedes leer esta ayuda de forma relajada en cualquier momento dentro de la aplicación, también sin conexión a internet."
+    offline_hint: ""
+    forum_hint: ""

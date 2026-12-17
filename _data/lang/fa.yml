@@ -34,9 +34,13 @@ fa:
     gplay: دریافت از پلی گوگل
     community_packages: ""
     community_note: ""
+    and_compatible: ""
+    experimental: (ِآزمایشی)
+    ubuntu_touch_note: ""
     changelogs: گزارش تغییرات
     verify_downloads: راستی‌آزمایی بارگیری‌ها
     copy: کپی
 
   help:
-    offline_hint: عجله دارید؟ می‌توانید این راهنما را در خود برنامه هر زمان حتی بدون اینترنت بخوانید.
+    offline_hint: ""
+    forum_hint: ""

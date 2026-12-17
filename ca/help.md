@@ -234,7 +234,7 @@ Com que tots els membres tenen els mateixos drets, els grups funcionen millor en
 
 ### Creació d'un grup
 
-- Selecciona **Xat nou**, el botó circular amb un '+' que hi ha abaix de la llista de contactes i llavors **Grup nou** a la nova finestra que ha aparegut.
+- Select <img style="vertical-align:middle; width:1.2em; margin:1px" src="../assets/help/new-chat-icon.png" alt=""/> **New chat** and then **New group**.
 
 - A la pantalla següent, selecciona els **membres del grup** i defineix un **nom del grup**. També pots seleccionar un **avatar del grup**.
 
@@ -312,7 +312,7 @@ també pots crear un [perfil dedicat](#multiple-accounts) per unir-vos a un cana
 
 ### Crea un canal
 
-- Toca **Xat nou** i tria **Canal nou**.
+- Tap <img style="vertical-align:middle; width:1.2em; margin:1px" src="../assets/help/new-chat-icon.png" alt=""/> **New Chat** and choose **New Channel**.
 
 - Introdueix un **nom**, opcionalment configura una **imatge** i **descripció**, i prem el botó **Crea**.
 
@@ -562,7 +562,9 @@ així que no us n'heu de preocupar.
 No obstant això, si ho desitgeu,
 podeu configurar els retransmissors a **Configuració → Avançat → Relés**:
 
-- Pots **eliminar** un retransmissor de la llista de retransmissors (tocant-lo llargament) i seleccionant l'acció d'eliminació. Abans d'eliminar el teu últim retransmissor, primer hauràs d'afegir-ne un altre.
+- To **remove** a relay, long-tap or right click it
+  and choose the remove action. Before you remove your last relay,
+  you will need to add another relay first.
 
 - Pots **afegir** un ** retransmissor ** escanejant el seu codi QR o enganxant-hi l'enllaç d'invitació;
   [chatmail.at/relays](https://chatmail.at/relays) en mostra alguns de coneguts públicament.
@@ -586,13 +588,12 @@ Com puc configurar un perfil de xat amb una adreça de correu electrònic clàss
 
 En primer lloc, **si us plau, no utilitzis la mateixa adreça de correu electrònic clàssica que també feu servir en aplicacions de correu clàssic** a menys que estigueu preparats per gestionar missatges xifrats a la bústia d'entrada, notificacions dobles, correus electrònics eliminats per accident o molèsties similars.
 
-Pots configurar una adreça de correu electrònic per xatejar a **Perfil nou → Utilitza un altre servidor → Utilitza el correu clàssic com a retransmissor**.
-Tingueu en compte que els proveïdors de correu clàssic generalment no admeten [Notificacions push](#instant-delivery)
-i tenen altres limitacions, visita [Vista general dels proveïdors](https://providers.delta.chat).
-Chatmail utilitza la safata d'entrada (INBOX) per defecte per a retransmetre; assegureu-vos que la configuració del proveïdor també ho faci.
-Un perfil de xat que utilitza una adreça de correu electrònic clàssica permet enviar i rebre missatges sense xifrar.
-Aquests missatges, i els xats en què apareixen, estan marcats amb una icona de correu electrònic
-<img style="vertical-align:middle; width:1.2em; margin:1px" src="../assets/help/email-icon.png" alt="email"/>.
+You can configure a email address for chatting at **New Profile → Use Other Server → Use Classic Mail as Relay**.
+Note that classic email providers will generally not support [Push Notifications](#instant-delivery)
+and have other limitations.
+Chatmail uses the default INBOX for relay; ensure the provider setup does too. 
+
+Also note that Delta Chat does not support sending or receiving unencrypted emails.
 
 ### Vull gestionar el meu propi servidor per a Delta Chat. Què em recomanes?
 
@@ -640,15 +641,12 @@ Delta Chat utilitza un [subconjunt segur de l'estandard OpenPGP](#openpgp-secure
 
 Delta Chat no consulta, publica ni interactua amb cap servidor de claus OpenPGP. 
 
-### Com puc saber si els missatges són xifrats d'extrem a extrem? {#whene2e}
+### Are messages end-to-end encrypted? {#whene2e}
 
-Tots els missatges a Delta Chat són **xifrats d'extrem a extrem per defecte**. Desde el llançament de la versió 2 de Delta Chat (Juliol 2025) ja no hi haurà més candaus o marques semblants als missatges xifrats d'extrem a extrem.
+All messages in Delta Chat are **end-to-end encrypted**.
 
-### Encara es pot rebre missatges sense xifrat d'extrem a extrem?
-
-Si utilitzes el [retransmissor de chatmail](https://chatmail.at/relays) per defecte, no és possible rebre o enviar missatges sense xifrar d'extrem a extrem.
-
-Si enlloc d'això utilitzes un [servidor de correu clàssic](#classic-email), podràs enviar i rebre missatges amb o sense xifrat d'extrem a extrem. Els missatges que no vagin xifrats d'extrem a extrem es marcaran amb la icona de correu-e <img style="vertical-align:middle; width:1.2em; margin:1px" src="../assets/help/email-icon.png" alt="email"/>.
+Delta Chat does not send or download unencrypted messages.
+See the [november 2026 announcement of dropping support for unencrypted email](https://delta.chat/en/2026-11-07-pin-messages-and-multi-relay-onboarding#delta-chat-will-soon-stop-supporting-unencrypted-email).
 
 ### Els adjunts (imatges, fitxers, audio, etc.) es xifren d'extrem a extrem?
 
@@ -674,23 +672,14 @@ Tenim com a objectiu, juntament amb altres implementadors d'OpenPGP, millorar en
 
 Sí, estem seguint iniciatives com [MLS](https://en.wikipedia.org/wiki/Messaging_Layer_Security), però adoptar-les significaria trencar la interoperabilitat del xifrat d'extrem a extrem. Per tant, no seria una decisió fàcil de prendre i hi hauria d'haver millores tangibles per a les usuaries. 
 
-Delta Chat adopta un enfocament holístic de "seguretat usable" i treballa amb una àmplia gamma de col·lectius activistes, així com amb investigadors de renom com [TeamUSEC](https://teamusec.de), per millorar els resultats reals dels usuaris davant de les amenaces de seguretat. El protocol i estàndard de xifrat d'extrem a extrem és només una part dels "resultats per a l'usuari", vegeu les respostes a les preguntes sobre [confiscació del dispositiu](#device-seizure) i [metadades dels missatge](#message-metadata). 
-
-### És Delta Chat vulnerable a EFAIL?
-
-No, [Delta Chat mai va ser vulnerable a EFAIL](https://delta.chat/en/2018-05-15-delta-chat-not-vulnerable-to-efail)
-perquè la seva implementació d'OpenPGP [rPGP](https://github.com/rpgp/rpgp) 
-utilitza el Codi de Detecció de Modificacions en xifrar missatges
-i retorna [un error](https://docs.rs/pgp/latest/pgp/errors/enum.Error.html#variant.MdcError)
-si el Codi de Detecció de Modificacions és incorrecte.
-
-Delta Chat tampoc no va ser mai vulnerable a l'atac EFAIL de «Direct Exfiltration» perquè només desxifra els missatges 'multipart/encrypted' que contenen exactament una part xifrada i signada, tal com es defineix a l'especificació Autocrypt Level 1. 
-
-Els missatges marcats amb la icona del correu electrònic estan exposats a Internet? {#tls}
-
-Si envieu o rebeu missatges de correu electrònic sense xifratge de punta a punta (fent servir un servidor de correu electrònic clàssic), encara estan protegits de les companyies de telefonia mòbil o per cable, que no poden llegir ni modificar els vostres missatges de correu electrònic. Però tant el vostre proveïdor de correu electrònic com el del destinatari poden llegir, analitzar o modificar els vostres missatges, inclosos els fitxers adjunts. 
-
-Delta Chat utilitza per defecte un [xifrat TLS](https://en.wikipedia.org/wiki/Transport_Layer_Security) estricte, que protegeix les connexions entre el teu dispositiu i el teu proveïdor de correu electrònic. Tota la gestió de TLS de Delta Chat ha estat objecte d'una [auditoria de seguretat](#security-audits) independent. A més a més, la connexió entre el vostre proveïdor de correu electrònic i el del destinatari també sol xifrar les comunicacions. Si els servidors de correu electrònic implicats admeten [MTA-STS](https://datatracker.ietf.org/doc/html/rfc8461), aleshores es xifraran les comunicacions entre els proveïdors de correu electrònic, i en aquest cas les comunicacions de Delta Chat mai no estaran exposades en text pla a Internet, fins i tot si el missatge no estava xifrat d'extrem a extrem.
+Delta Chat takes a holistic "usable security" approach 
+and works with a wide range of activist groupings as well as 
+renowned researchers such as [TeamUSEC](https://teamusec.de) 
+to improve actual user outcomes against security threats. 
+The wire protocol and standard for establishing end-to-end encryption is
+only one part of "user outcomes",
+see also our answers to [device-seizure](#device-seizure)
+and [message-metadata](#message-metadata) questions.
 
 ### Com protegeix Delta Chat les metadades dels missatges? {#message-metadata}
 

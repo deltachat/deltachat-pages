@@ -34,9 +34,13 @@ eu:
     gplay: Lortu Google Play-n
     community_packages: Komunitate-paketeak
     community_note: Eskerrik asko Linux banaketei eta komunitateari pakete hauengatik! Baliteke eguneratzeak pixka bat beranduago iristea.
+    and_compatible: eta bateragarriak.
+    experimental: (esperimentala)
+    ubuntu_touch_note: "Komunitateak bultzatutako ekimen honi buruz gehiago jakiteko, kontsultatu [bloga]."
     changelogs: Aldaketen erregistroa
     verify_downloads: Deskargak egiaztatu
     copy: Kopiatu
 
   help:
-    offline_hint: "Presa al duzu? Laguntza-testu hau lasai irakurri ahal izango duzu edonoiz aplikazioaren barruan, baita Internetik gabe ere."
+    offline_hint: "Presaka zabiltza? Laguntza-testu hau aplikazioan bertan ere baduzu (offline zaudenean ere bai)."
+    forum_hint: "Zalantzak dituzu oraindik? Bilatu beste erabiltzaile batzuen laguntza hemen: [forum.delta.chat]"

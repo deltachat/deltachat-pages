@@ -209,7 +209,7 @@ For more info, please refer to the respective page from your [3rd party chatmail
 
 ### Створення групи
 
-- Оберіть **Новий чат**, потім **Нова групи** у меню в верхньому правому кутку або натисніть відповідну кнопку у Android/iOS.
+- Select <img style="vertical-align:middle; width:1.2em; margin:1px" src="../assets/help/new-chat-icon.png" alt=""/> **New chat** and then **New group**.
 
 - На наступному екрані виберіть **учасники групи** та встановіть **назву групи**. Ви також можете обрати **аватар групи**.
 
@@ -274,7 +274,7 @@ For more info, please refer to the respective page from your [3rd party chatmail
 
 ### Створення каналу
 
-- Натисніть **Новий чат** і виберіть **Новий канал**.
+- Tap <img style="vertical-align:middle; width:1.2em; margin:1px" src="../assets/help/new-chat-icon.png" alt=""/> **New Chat** and choose **New Channel**.
 
 - Введіть **назву**, за бажанням додайте **зображення** та **опис**, а потім натисніть кнопку **Створити**.
 
@@ -503,8 +503,8 @@ so you do not need to care about that.
 However, if you want to,
 you can configure relays at **Settings → Advanced → Relays**:
 
-- You can **remove** a relay from the relay list (by long-tapping on it)
-  and choosing the remove action. Before you remove your last relay,
+- To **remove** a relay, long-tap or right click it
+  and choose the remove action. Before you remove your last relay,
   you will need to add another relay first.
 
 - You can **add** a relay by scanning its QR code or pasting its invite link;
@@ -532,7 +532,12 @@ so they start or stop using a relay for chatting with you, respectively.
 
 Перш за все, **будь ласка, не використовуйте ту саму класичну адресу електронної пошти, яку ви використовуєте в інших додатках для електронної пошти, що не належать до Chatmail**, якщо ви не готові мати справу з зашифрованими повідомленнями у вхідній пошті, подвійними сповіщеннями, випадково видаленими листами або подібними неприємностями.
 
-Ви можете налаштувати адресу електронної пошти для чату в розділі **Новий профіль → Використовувати інший сервер → Використовувати класичну пошту як ретранслятор**. Зверніть увагу, що класичні поштові провайдери, як правило, не підтримують підтримка [push-повідомлення](#instant-delivery) та мають інші обмеження; див. [Огляд провайдерів](https://providers.delta.chat). Chatmail використовує папку «Вхідні» за замовчуванням для ретрансляції; переконайтеся, що налаштування провайдера також передбачають це. Профіль чату, що використовує класичну адресу електронної пошти, дозволяє надсилати та отримувати незашифровані повідомлення. Ці повідомлення, а також чати, в яких вони з’являються, позначені піктограмою електронної пошти <img style="vertical-align:middle; width:1.2em; margin:1px" src="../assets/help/email-icon.png" alt="email"/>.
+You can configure a email address for chatting at **New Profile → Use Other Server → Use Classic Mail as Relay**.
+Note that classic email providers will generally not support [Push Notifications](#instant-delivery)
+and have other limitations.
+Chatmail uses the default INBOX for relay; ensure the provider setup does too. 
+
+Also note that Delta Chat does not support sending or receiving unencrypted emails.
 
 ### Я хочу керувати власним сервером для Delta Chat. Що ви порекомендуєте?
 
@@ -580,15 +585,12 @@ Delta Chat використовує [безпечну підмножину ст�
 
 Delta Chat не запитує, не публікує і не взаємодіє з будь-якими серверами ключів OpenPGP. 
 
-### Як дізнатися, чи повідомлення зашифровано наскрізним шифруванням? {#whene2e}
+### Are messages end-to-end encrypted? {#whene2e}
 
-Всі повідомлення в Delta Chat за замовчуванням **наскрізно зашифровані**. Починаючи з версії 2 Delta Chat (липень 2025 року) на наскрізних зашифрованих повідомленнях більше немає замків або інших подібних маркерів. 
+All messages in Delta Chat are **end-to-end encrypted**.
 
-### Чи можу я отримувати та надсилати пошту без наскрізного шифрування? 
-
-Якщо ви використовуєте стандартні [ретранслятори чату](https://chatmail.at/relays), неможливо отримувати або надсилати повідомлення без наскрізного шифрування. 
-
-Якщо ж ви скористаєтеся [класичним поштовим сервером](#classic-email), ви зможете надсилати та отримувати повідомлення як із наскрізним шифруванням, так і без нього. Повідомлення без наскрізного шифрування позначаються піктограмою електронної пошти <img style="vertical-align:middle; width:1.2em; margin:1px" src="../assets/help/email-icon.png" alt="email"/>.
+Delta Chat does not send or download unencrypted messages.
+See the [november 2026 announcement of dropping support for unencrypted email](https://delta.chat/en/2026-11-07-pin-messages-and-multi-relay-onboarding#delta-chat-will-soon-stop-supporting-unencrypted-email).
 
 ### Чи зашифровані наскрізно вкладення (зображення, файли, аудіо тощо)?
 
@@ -611,19 +613,14 @@ Delta Chat скоріше використовує реалізацію OpenPGP 
 
 Так, ми стежимо за такими ініціативами, як [MLS](https://en.wikipedia.org/wiki/Messaging_Layer_Security), але їх впровадження означало б порушення сумісності з шифруванням «від кінця до кінця». Тож це не буде простим рішенням, і для користувачів повинні бути відчутні покращення. 
 
-Delta Chat застосовує цілісний підхід "корисної безпеки" і працює з широким спектром активістських груп, а також відомими дослідниками, такими як [TeamUSEC](https://teamusec.de) щоб покращити реальний захист користувачів від загроз безпеці. Протокол і стандарт для створення наскрізного шифрування - це лише одна частина "результатів для користувача", див. також наші відповіді на [вилучення пристрою](#device-seizure) та [метадані повідомлення](#message-metadata). 
-
-### Чи вразливий Delta Chat до EFAIL?
-
-Ні, [Delta Chat ніколи не був вразливим до EFAIL](https://delta.chat/en/2018-05-15-delta-chat-not-vulnerable-to-efail) тому що його реалізація OpenPGP [rPGP](https://github.com/rpgp/rpgp) використовує код виявлення модифікацій при шифруванні повідомлень і повертає [помилку](https://docs.rs/pgp/latest/pgp/errors/enum.Error.html#variant.MdcError) якщо код виявлення модифікацій невірний.
-
-Delta Chat також ніколи не був вразливим до EFAIL-атаки "Пряма ексфільтрація" тому що він розшифровує лише "багатокомпонентні/зашифровані" повідомлення, які містять рівно одну зашифровану і підписану частину, як визначено специфікацією Autocrypt Level 1. 
-
-### Чи повідомлення, позначені значком пошти, доступні в Інтернеті?{#tls}
-
-Якщо ви надсилаєте або отримуєте електронні листи без наскрізного шифрування (використовуючи класичний сервер електронної пошти), вони все одно захищені від мобільних або кабельних компаній, які не можуть читати чи змінювати ваші повідомлення. Однак як ваш, так і поштовий провайдер одержувача можуть читати, аналізувати або змінювати ваші листи, включаючи будь-які вкладення.
-
-За замовчуванням Delta Chat використовує суворе [TLS-шифрування](https://en.wikipedia.org/wiki/Transport_Layer_Security) яке захищає з'єднання між вашим пристроєм і провайдером електронної пошти. Вся робота з TLS-шифруванням Delta Chat пройшла незалежний [аудит безпеки](#security-audits). Крім того, з'єднання між вашим провайдером та провайдером електронної пошти одержувача зазвичай також шифрується при передачі даних. Якщо задіяні поштові сервери підтримують [MTA-STS](https://datatracker.ietf.org/doc/html/rfc8461) то між провайдерами електронної пошти буде застосовуватися транспортне шифрування в цьому випадку повідомлення Delta Chat ніколи не будуть доступні в Інтернеті у вигляді відкритого тексту навіть якщо повідомлення не було наскрізь зашифровано.
+Delta Chat takes a holistic "usable security" approach 
+and works with a wide range of activist groupings as well as 
+renowned researchers such as [TeamUSEC](https://teamusec.de) 
+to improve actual user outcomes against security threats. 
+The wire protocol and standard for establishing end-to-end encryption is
+only one part of "user outcomes",
+see also our answers to [device-seizure](#device-seizure)
+and [message-metadata](#message-metadata) questions.
 
 ### Як Delta Chat захищає метадані у повідомленнях? {#message-metadata}
 

@@ -24,10 +24,10 @@ lang: fr
 
 <div><b>Sécurisé</b>Appels vidéo, appels audio et messages avec chiffrement de bout en bout audité</div>
 
-<div><b>Multi-appareil</b>Reprenez vos conversations là où vous les aviez laissées, sur n’importe quel appareil</div>
+<div><b>Multi-appareil</b>Reprenez vos conversations là où vous les avez laissées, sur n’importe quel appareil</div>
 
 <div><b>Souverain &amp; Open Source</b>Gardez vos discussions sur votre appareil et non dans le cloud de quelqu'un d'autre</div>
 
-<div><b>Décentralisé</b>Discutez sans interruption via des relais indépendants, fondés sur des standards ouverts.</div>
+<div><b>Décentralisé</b>Discutez sans interruption via des relais indépendants, construits sur des standards ouverts</div>
 
 </div>

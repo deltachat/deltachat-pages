@@ -189,7 +189,7 @@ Ponieważ wszyscy członkowie mają te same uprawnienia, grupy najlepiej sprawdz
 
 ### Tworzenie grupy
 
-- Wybierz **Nowy czat**, a następnie **Nowa grupa** z menu w prawym górnym rogu lub naciśnij odpowiedni przycisk na Androidzie / iOS.
+- Wybierz <img style="vertical-align:middle; width:1.2em; margin:1px" src="../assets/help/new-chat-icon.png" alt=""/> **Nowy czat**, a następnie **Nowa grupa**.
 
 - Na następnym ekranie wybierz **członków grupy** i zdefiniuj **nazwę grupy**. Możesz też wybrać **awatar grupy**.
 
@@ -255,7 +255,7 @@ Jeśli nie chcesz udostępniać swojego głównego profilu, możesz również ut
 
 ### Tworzenie kanału
 
-- Naciśnij **Nowy cza** i wybierz **Nowy kanał**.
+- Wybierz <img style="vertical-align:middle; width:1.2em; margin:1px" src="../assets/help/new-chat-icon.png" alt=""/> **Nowy czat**, a następnie **Nowy kanał**.
 
 - Wprowadź **nazwę**, opcjonalnie ustaw **obraz** i **opis**, a następnie naciśnij przycisk **Utwórz**.
 
@@ -473,7 +473,7 @@ Przekaźniki służą do tymczasowego przechowywania wiadomości w przypadku, gd
 
 Domyślnie przekaźniki są **automatycznie skonfigurowane**, więc nie musisz się tym przejmować. Jeśli jednak chcesz, możesz skonfigurować przekaźniki w **Ustawienia → Zaawansowane → Przekaźniki**:
 
-- Możesz **usunąć** przekaźnik z listy (przytrzymując go dłużej) i wybierając opcję usuwania. Zanim usuniesz ostatni przekaźnik, musisz najpierw dodać kolejny.
+- Aby **usunąć** przekaźnik, przytrzymaj go dłużej lub kliknij prawym przyciskiem myszy i wybierz opcję usuwania. Zanim usuniesz ostatni przekaźnik, musisz najpierw dodać kolejny.
 
 - Możesz dodać przekaźnik, skanując jego kod QR lub wklejając jego link zaproszenia;  [chatmail.at/relays](https://chatmail.at/relays) pokazuje niektóre znane publicznie przekaźniki. Jeśli masz wiele przekaźników, będziesz otrzymywać wiadomości na wszystkich z nich.
 
@@ -495,7 +495,9 @@ Współdzielenie adresu e-mail z aplikacjami innymi niż aplikacje chatmail lub 
 
 Przede wszystkim, **nie używaj tego samego klasycznego adresu e-mail również w klasycznych aplikacjach pocztowych innych niż aplikacje chatmail**, chyba że jesteś przygotowany na zaszyfrowane wiadomości w skrzynce odbiorczej, podwójne powiadomienia, przypadkowo usunięte wiadomości e-mail lub podobne niedogodności.
 
-Możesz skonfigurować adres e-mail do czatu, wybierając **Nowy profil → Użyj innego serwera → Użyj klasycznego e-maila jako przekaźnika**. Pamiętaj, że tradycyjni dostawcy poczty e-mail zazwyczaj nie obsługują [powiadomień push](#instant-delivery) i mają inne ograniczenia, patrz [Przegląd dostawców](https://providers.delta.chat). Chatmail używa domyślnej SKRZYNKI ODBIORCZEJ do przekazywania; upewnij się, że konfiguracja dostawcy również ją obsługuje. Profil czatu z klasycznym adresem e-mail umożliwia wysyłanie i odbieranie niezaszyfrowanych wiadomości. Te wiadomości i czaty, w których się pojawiają, są oznaczone ikoną e-mail <img style="vertical-align:middle; width:1.2em; margin:1px" src="../assets/help/email-icon.png" alt="email"/>.
+Możesz skonfigurować adres e-mail do czatu, wybierając **Nowy profil → Użyj innego serwera → Użyj klasycznego e-maila jako przekaźnika. Pamiętaj, że dostawcy tradycyjnej poczty e-mail zazwyczaj nie obsługują [powiadomień push](#instant-delivery) i mają inne ograniczenia. Chatmail używa domyślnej SKRZYNKI ODBIORCZEJ do przekazywania; upewnij się, że konfiguracja dostawcy również ją obsługuje.
+
+Pamiętaj, że Delta Chat nie obsługuje wysyłania ani odbierania niezaszyfrowanych wiadomości e-mail.
 
 ### Chcę zarządzać własnym serwerem dla Delta Chat. Co polecacie?
 
@@ -541,15 +543,11 @@ Delta Chat wykorzystuje [bezpieczny podzbiór standardu OpenPGP](#openpgp-secure
 
  Delta Chat nie wysyła zapytań, nie publikuje ani nie wchodzi w interakcję z żadnymi serwerami kluczy OpenPGP.
 
-### Jak mogę sprawdzić, czy wiadomości są szyfrowane metodą end-to-end? {#whene2e}
+### Czy wiadomości są szyfrowane metodą end-to-end? {#whene2e}
 
-Wszystkie wiadomości w Delta Chat są **domyślnie szyfrowane metodą end-to-end**. Od wydania Delta Chat w wersji 2 (lipiec 2025 r.) nie ma już blokad ani podobnych znaczników na wiadomościach szyfrowanych metodą end-to-end.
+Wszystkie wiadomości w Delta Chat są **szyfrowane metodą end-to-end**.
 
-### Czy nadal mogę odbierać i wysyłać wiadomości bez szyfrowania typu end-to-end?
-
-Jeśli korzystasz z domyślnych [przekaźników chatmail](https://chatmail.at/relays), odbieranie ani wysyłanie wiadomości bez szyfrowania end-to-end jest niemożliwe.
-
-Jeśli zamiast tego korzystasz z [klasycznego serwera e-mail](#classic-email), możesz wysyłać i odbierać wiadomości z szyfrowaniem typu end-to-end lub bez. Wiadomości bez szyfrowania typu end-to-end są oznaczone ikoną e-mail <img style="vertical-align:middle; width:1.2em; margin:1px" src="../assets/help/email-icon.png" alt="email"/>.
+Delta Chat nie wysyła ani nie pobiera niezaszyfrowanych wiadomości. Zobacz [ogłoszenie z listopada 2026 r. dotyczące zakończenia obsługi niezaszyfrowanej poczty](https://delta.chat/en/2026-11-07-pin-messages-and-multi-relay-onboarding#delta-chat-will-soon-stop-supporting-unencrypted-email).
 
 ### Czy załączniki (zdjęcia, pliki, pliki audio itp.) są szyfrowane metodą end-to-end?
 
@@ -565,23 +563,11 @@ OpenPGP samo w sobie nie jest niebezpieczne. Większość publicznie omawianych 
 
 Naszym celem, wraz z innymi wdrażającymi OpenPGP, jest dalsza poprawa parametrów bezpieczeństwa poprzez wdrożenie [nowego IETF OpenPGP Crypto-Refresh](https://datatracker.ietf.org/doc/draft-ietf-openpgp-crypto-refresh/), który na szczęście został przyjęty latem 2023 roku.
 
-### Czy rozważałeś użycie alternatyw dla OpenPGP do szyfrowania typu end-to-end? {#openpgp-alternatives}
+### Czy rozważaliście użycie alternatyw dla OpenPGP do szyfrowania typu end-to-end? {#openpgp-alternatives}
 
 Tak, śledzimy inicjatywy takie jak [MLS](https://en.wikipedia.org/wiki/Messaging_Layer_Security), ale ich wdrożenie oznaczałoby zerwanie interoperacyjności szyfrowania end-to-end. Dlatego nie byłaby to łatwa decyzja i muszą pojawić się namacalne korzyści dla użytkowników.
 
 Delta Chat przyjmuje holistyczne podejście do „użytecznego bezpieczeństwa” i współpracuje z szeroką gamą grup aktywistów, a także renomowanymi badaczami, takimi jak [TeamUSEC](https://teamusec.de), aby poprawić rzeczywiste wyniki użytkowników przed zagrożeniami bezpieczeństwa. Protokół przewodowy i standard ustanawiania szyfrowania end-to-end to tylko jedna część „wyników użytkownika”. Zobacz także nasze odpowiedzi na pytania dotyczące [przejęcia urządzenia](#device-seizure) i [metadanych wiadomości](#message-metadata).
-
-### Czy Delta Chat jest podatny na EFAIL?
-
-Nie, [Delta Chat nigdy nie był podatny na atak EFAIL](https://delta.chat/en/2018-05-15-delta-chat-not-vulnerable-to-efail), ponieważ jego implementacja OpenPGP [rPGP](https://github.com/rpgp/rpgp) używa kodu wykrywania modyfikacji podczas szyfrowania wiadomości i zwraca [błąd](https://docs.rs/pgp/latest/pgp/errors/enum.Error.html#variant.MdcError), jeśli kod wykrywania modyfikacji jest nieprawidłowy.
-
-Delta Chat również nigdy nie był podatny na atak EFAIL „Direct Exfiltration”, ponieważ odszyfrowuje jedynie wiadomości `multipart/encrypted`, które zawierają dokładnie jedną zaszyfrowaną i podpisaną część, zgodnie ze specyfikacją Autocrypt Level 1.
-
-### Czy wiadomości oznaczone ikoną poczty są widoczne w internecie? {#tls}
-
-Jeśli wysyłasz lub odbierasz wiadomości e-mail bez szyfrowania end-to-end (korzystając z klasycznego serwera poczty), są one nadal chronione przed operatorami komórkowymi lub kablowymi, którzy nie mogą ich czytać ani modyfikować. Jednak zarówno twoi dostawcy poczty e-mail, jak i dostawcy poczty e-mail odbiorcy mogą czytać, analizować lub modyfikować twoje wiadomości, w tym wszelkie załączniki.
-
-Delta Chat domyślnie korzysta ze ścisłego [szyfrowania TLS](https://en.wikipedia.org/wiki/Transport_Layer_Security), które zabezpiecza połączenia pomiędzy twoim urządzeniem a dostawcą poczty e-mail. Cała obsługa TLS Delta Chat została poddana niezależnemu [audytowi bezpieczeństwa](#security-audits). Co więcej, połączenie między tobą a dostawcą poczty e-mail odbiorcy będzie zazwyczaj również szyfrowane. Jeśli zaangażowane serwery poczty e-mail obsługują [MTA-STS](https://datatracker.ietf.org/doc/html/rfc8461), pomiędzy dostawcami poczty e-mail będzie egzekwowane szyfrowanie transportu. W takim przypadku komunikacja Delta Chat nigdy nie będzie udostępniana w Internecie w postaci zwykłego tekstu, nawet jeśli wiadomość nie została zaszyfrowana metodą end-to-end.
 
 ### W jaki sposób Delta Chat chroni metadane w wiadomościach? {#message-metadata}
 

@@ -34,9 +34,13 @@ zh_CN:
     gplay: 从 Google Play 获取
     community_packages: ""
     community_note: ""
+    and_compatible: ""
+    experimental: （实验性）
+    ubuntu_touch_note: ""
     changelogs: 更新日志
     verify_downloads: 验证下载
     copy: 复制
 
   help:
-    offline_hint: 现在还忙？您可以随时在应用程序中轻松阅读此帮助，即使在离线状态下。
+    offline_hint: ""
+    forum_hint: ""

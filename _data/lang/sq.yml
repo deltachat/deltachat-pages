@@ -34,9 +34,13 @@ sq:
     gplay: Merreni në Google Play
     community_packages: Paketa Nga Bashkësia
     community_note: Falënderime shpërndarjeve Linux dhe bashkësisë për këto paketa! Përditësimet mund të vijnë ca më vonë
+    and_compatible: dhe të përputhshëm
+    experimental: (ekperimental)
+    ubuntu_touch_note: "Shihni [blogun] për hollësi rreth kësaj përpjekje të bashkësisë"
     changelogs: Regjistra ndryshimesh
     verify_downloads: Verifikoni Shkarkimet
     copy: Kopjoje
 
   help:
-    offline_hint: "Jeni me ngut? Mund të lexoni këtë ndihmë me qetësi kurdo që të jetë, brenda aplikacionit, edhe pa internet."
+    offline_hint: "Nguteni? Kjo ndihmë gjendet edhe te aplikacioni, madje edhe jashtë linje."
+    forum_hint: "Ende keni pyetje? Gjeni ndihmë reciproke te [forum.delta.chat]"

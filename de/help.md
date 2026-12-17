@@ -251,7 +251,7 @@ Da alle Mitglieder die gleichen Rechte haben, funktionieren Gruppen am besten un
 
 ### Eine Gruppe anlegen
 
-- Wähle **Neuer Chat** und dann **Neue Gruppe** aus dem Menü oben rechts oder über das entsprechende Symbol unter Android/iOS.
+- Wähle <img style="vertical-align:middle; width:1.2em; margin:1px" src="../assets/help/new-chat-icon.png" alt=""/> **Neuer Chat** und dann **Neue Gruppe**.
 
 - Wähle auf dem folgenden Bildschirm die **Gruppenmitglieder** aus und klicke auf das Häkchen in der oberen rechten Ecke. Danach kannst du einen **Gruppennamen** und auch einen **Gruppenbild**  festlegen.
 
@@ -321,7 +321,7 @@ Wenn du dein bestehendes Profil nicht teilen möchtest, kannst du für den Beitr
 
 ### Einen Kanal erstellen
 
-- Tippe auf **Neuer Chat** und dann **Neuer Kanal**.
+- Erst <img style="vertical-align:middle; width:1.2em; margin:1px" src="../assets/help/new-chat-icon.png" alt=""/> **Neuer Chat** und dann **Neuer Kanal** auswählen.
 
 - Gib einen **Namen** ein, lege optional ein **Bild** und eine **Beschreibung** fest und tippe auf **Erstellen**.
 
@@ -590,7 +590,7 @@ darum musst du dich nicht kümmern.
 Wenn du möchtest,
 kannst du jedoch unter **Einstellungen → Erweitert → Relays** Änderungen vornehmen:
 
-- Du kannst ein Relay aus der Relay-Liste **entfernen**. Bevor du dein letztes Relay entfernst, musst du zuerst ein anderes hinzufügen.
+- Um ein Relay aus der Relay-Liste zu **entfernen**, tippe es lang an oder klicke mit der rechten Maustaste. Bevor du dein letztes Relay entfernst, musst du zuerst ein anderes hinzufügen.
 
 - Du kannst ein Relay **hinzufügen**, indem du den entsprechenden QR-Code scannst oder den Einladungslink einfügst; [chatmail.at/relays](https://chatmail.at/relays) listet einige öffentlich bekannte auf. Wenn du mehrere Relays hast, empfängst du Nachrichten über alle.
 
@@ -616,11 +616,9 @@ Zunächst einmal, **verwenden bitte nicht dieselbe klassische E-Mail-Adresse auc
 es sei denn, du bist sind bereit, dich mit verschlüsselten Nachrichten im Posteingang,
 doppelten Benachrichtigungen, versehentlich gelöschten E-Mails oder ähnlichen Ärgernissen auseinanderzusetzen.
 
-Sie können eine E-Mail-Adresse unter **Neues Profil → Anderen Server verwenden → Klassische E-Mail als Relay** konfigurieren.
-Beachten Sie, dass klassische E-Mail-Anbieter in der Regel keine [Push-Benachrichtigungen](#instant-delivery) unterstützen
-und andere Einschränkungen haben, siehe [Provider-Overview](https://providers.delta.chat).
-Chatmail verwendet den Standard-INBOX für die Weiterleitung; stellen Sie sicher, dass dies auch bei der Einrichtung Ihres Anbieters der Fall ist. 
-Ein Chat-Profil mit klassischer E-Mail-Adresse, ermöglicht das Senden und Empfangen unverschlüsselter Nachrichten; diese sind mit dem E-Mail-Symbol <img style="vertical-align:middle; width:1.2em; margin:1px" src="../assets/help/email-icon.png" alt="email"/>  gekennzeichnet.
+Du kannst eine E-Mail-Adresse unter **Neues Profil → Anderen Server verwenden → Klassische E-Mail als Relay** konfigurieren. Beachte, dass klassische E-Mail-Anbieter in der Regel keine [Push-Benachrichtigungen](#instant-delivery) unterstützen und weitere Einschränkungen haben. Chatmail verwendet die Standard-INBOX; stelle sicher, dass dies auch bei deinem Anbieter der Fall ist.
+
+Beachte außerdem, dass Delta Chat das Senden oder Empfangen unverschlüsselter E-Mails nicht unterstützt.
 
 ### Ich möchte meinen eigenen Server für Delta Chat verwalten. Gibt es Empfehlungen?
 
@@ -677,16 +675,12 @@ ermöglicht es den Empfängern, eine Ende-zu-Ende-Verschlüsselung mit dem Konta
 
 Delta Chat fragt keine OpenPGP-Keyserver ab, veröffentlicht dort keine Daten und interagiert auch sonst nicht mit diesen.
 
-### Wie kann ich wissen, ob Nachrichten Ende-zu-Ende-verschlüsselt sind? {#whene2e}
+### Sind Nachrichten Ende-zu-Ende-verschlüsselt? {#whene2e}
 
-Alle Nachrichten in Delta Chat sind **standardmäßig Ende-zu-Ende-verschlüsselt**.
-Seit der Veröffentlichung von Delta Chat Version 2 (Juli 2025) gibt es keine Schlösser oder ähnliche Markierungen mehr an Ende‑zu‑Ende-verschlüsselten Nachrichten.
+Alle Nachrichten in Delta Chat sind **Ende-zu-Ende-verschlüsselt**.
 
-### Kann ich Nachrichten ohne Ende-zu-Ende-Verschlüsselung empfangen oder senden?
-
-Wenn du die Standard-[Chatmail-Relays](https://chatmail.at/relays) verwendest, ist es unmöglich, Nachrichten ohne End-to-End-Verschlüsselung zu empfangen oder zu senden. 
-
-Wenn du stattdessen ein Profil mit einem [klassischen E-Mail-Server](#classic-email) erstellst, kannst du Nachrichten mit und ohne Ende-zu-Ende-Verschlüsselung senden und empfangen.  Nachrichten ohne Ende-zu-Ende-Verschlüsselung werden mit einem E-Mail-Symbol gekennzeichnet  <img style="vertical-align:middle; width:1.2em; margin:1px" src="../assets/help/email-icon.png" alt="email"/>.
+Delta Chat versendet keine unverschlüsselten Nachrichten und lädt diese auch nicht herunter.
+Siehe die [Ankündigung vom November 2026 zur Einstellung der Unterstützung für unverschlüsselte E-Mails](https://delta.chat/en/2026-11-07-pin-messages-and-multi-relay-onboarding#delta-chat-will-soon-stop-supporting-unencrypted-email).
 
 ### Sind Anhänge (Bilder, Dateien, Audio usw.) Ende-zu-Ende-verschlüsselt?
 
@@ -732,38 +726,6 @@ Das Wire-Protokoll und der Standard für die Einrichtung der Ende-zu-Ende-Versch
 nur ein Teil der Ergebnisse,
 siehe auch unsere Antworten auf [Gerätebeschlagnahmung](#device-seizure)
 und [Metadaten](#message-metadata) Fragen.
-
-### Ist Delta Chat anfällig für EFAIL?
-
-Nein, [Delta Chat war nie anfällig für EFAIL](https://delta.chat/en/2018-05-15-delta-chat-not-vulnerable-to-efail).
-Delta Chats OpenPGP-Implementierung [rPGP](https://github.com/rpgp/rpgp) 
-verwendet beim Verschlüsseln von Nachrichten "Modification Detection Codes" 
-und gibt [Fehler](https://docs.rs/pgp/latest/pgp/errors/enum.Error.html#variant.MdcError) zurück,
-wenn dieser falsch ist.
-
-Delta Chat war auch nie anfällig für den EFAIL-Angriff "Direct Exfiltration",
-da nur `multipart/encrypted` Nachrichten entschlüsselt werden,
-die genau einen verschlüsselten und signierten Teil enthalten;
-so wie in der Autocrypt-Level-1-Spezifikation definiert.
-
-### Sind mit dem Mail-Symbol markierte Nachrichten im Internet sichtbar? {#tls}
-
-Wenn du E-Mail-Nachrichten ohne Ende-zu-Ende-Verschlüsselung sendest oder empfängst (mit einem klassischen E-Mail-Server),
-sind sie immer noch vor Mobilfunkanbietern oder Kabelnetzbetreibern geschützt, die deine E-Mail-Nachrichten nicht lesen oder verändern können. 
-
-Aber sowohl dein E-Mail-Anbieter als auch der E-Mail-Anbieter des Empfängers 
-können Nachrichten, einschließlich aller Anhänge, lesen, analysieren oder verändern. 
-
-Delta Chat verwendet standardmäßig strikte 
-[TLS-Verschlüsselung](https://en.wikipedia.org/wiki/Transport_Layer_Security), 
-die die Verbindungen zwischen deinem Gerät und dem E-Mail-Anbieter sichert. 
-Die gesamte TLS-Implementierung wurde unabhängig [sicherheitsgeprüft](#security-audits).
-Die Verbindung zwischen deinem E-Mail-Provider und dem des Empfängers
-ist in der Regel ebenfalls transportverschlüsselt.
-Wenn die beteiligten E-Mail-Server [MTA-STS](https://datatracker.ietf.org/doc/html/rfc8461) unterstützen,
-wird TLS zwischen den E-Mail-Anbietern durchgesetzt. 
-In diesem Fall wird die Delta-Chat-Kommunikation niemals im Klartext ins Internet gelangen
-selbst wenn die Nachricht nicht Ende-zu-Ende-verschlüsselt war.
 
 ### Wie schützt Delta Chat Metadaten in Nachrichten? {#message-metadata}
 

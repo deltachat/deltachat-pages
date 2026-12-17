@@ -34,9 +34,13 @@ ru:
     gplay: Загрузить из Google Play
     community_packages: Пакеты сообщества
     community_note: Спасибо дистрибутивам Linux и сообществу за эти пакеты. Обновления могут приходить с небольшой задержкой
+    and_compatible: ""
+    experimental: (экспериментально)
+    ubuntu_touch_note: ""
     changelogs: Список изменений
     verify_downloads: Проверка загрузок
     copy: Копировать
 
   help:
-    offline_hint: "Торопитесь? Вы сможете прочитать раздел Помощь в любое время внутри приложения, даже без подключения к интернету."
+    offline_hint: ""
+    forum_hint: ""
