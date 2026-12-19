@@ -39,8 +39,10 @@ There is no public discovery, _you_ decide about your contacts.
 
 - For a **remote** contact setup,
   from the same screen,
-  click "Copy" or "Share" and send the **invite link**
-  through another private chat.
+  tap **Share Invite Link**
+  and send the link through another private chat.
+
+Only share your QR code or invite link with people you know. Avoid sharing them publicly.
 
 Now wait while connection gets established.
 
@@ -302,8 +304,8 @@ For this reason, everyone can delete any member or add new ones.
   <img style="vertical-align:middle; height:1.3em; margin:1px" src="../assets/help/qr-icon.png" /> on the main screen.
 
 - For a **remote** member addition,
-  click "Copy" or "Share" and send the **invite link**
-  through another private chat to the new member.
+  tap **Share Invite Link**
+  and send the link through another private chat to the new member.
 
 QR code and invite link can be used to add several members.
 However, since groups are [meant for trusted people](#groups), avoid sharing them publicly.
