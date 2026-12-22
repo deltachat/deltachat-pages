@@ -709,14 +709,17 @@ end-to-end encrypted messages with your communication partners.
 
 ### Are there any plans for introducing a Delta Chat Web Client?
 
-- There are no immediate plans but some preliminary thoughts.
-- There are 2-3 avenues for introducing a Delta Chat Web Client, but all are
-  significant work. For now, we focus on getting stable releases into all
-  app stores (Google Play/iOS/Windows/macOS/Linux repositories) as native apps.
-- If you need a Web Client, because you are not allowed to install software on
-  the computer you work with, you can use the portable Windows Desktop Client,
-  or the AppImage for Linux. You can find them on
-  [get.delta.chat](https://get.delta.chat).
+No, but we are keeping an eye on it.
+
+Delta Chat keeps your messages on your devices.
+[Relays](#relays) only pass messages on and cannot read them.
+
+A web client would be different:
+You would need to trust a server each time you open it,
+as whoever runs it could get access to your messages.
+
+Therefore, we focus on apps you can install,
+see [get.delta.chat](https://get.delta.chat).
 
 
 ## Advanced
