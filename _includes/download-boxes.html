@@ -110,20 +110,9 @@
                 </details>
                 <details class="install" name="install">
                     <summary><img src="../assets/badges/debian.webp" alt="" width=32 height=32 /><span><small>Get for</small>Debian &amp; Ubuntu</span></summary>
-                    <div class="command"><pre>sudo mkdir -p /etc/apt/keyrings
-
-curl -fsSL https://delta.chat/assets/deltachat_certificate.asc.txt | sudo tee /etc/apt/keyrings/deltachat.asc &gt; /dev/null
-
-sudo tee /etc/apt/sources.list.d/deltachat-desktop.sources &gt; /dev/null &lt;&lt;'EOF'
-Types: deb
-URIs: https://download.delta.chat/desktop/
-Suites: stable
-Components: main
-Architectures: amd64 arm64
-Signed-By: /etc/apt/keyrings/deltachat.asc
-EOF
-
-sudo apt update &amp;&amp; sudo apt install deltachat-desktop</pre></div>
+                    {% comment %} the .deb adds our apt repository (/etc/apt/sources.list.d/deltachat-desktop.sources), so updates come with the system updates {% endcomment %}
+                    <div class="command"><pre>wget -O /tmp/deltachat-desktop.deb https://download.delta.chat/desktop/v{{VERSION_DESKTOP}}/deltachat-desktop_{{VERSION_DESKTOP}}_$(dpkg --print-architecture).deb
+sudo apt install /tmp/deltachat-desktop.deb</pre></div>
                 </details>
             </div>
             <div class="descr">
