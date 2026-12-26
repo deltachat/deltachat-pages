@@ -1,7 +1,7 @@
 {% assign txEn = site.data.lang['en']['en'] %}
 {% assign tx = site.data.lang[page.lang][page.lang] %}
 
-{% assign VERSION_DESKTOP = "2.69.1" %}
+{% assign VERSION_DESKTOP = "2.73.1" %}
 {% assign VERSION_ANDROID = "2.73.0" %}
 
 <div class="download-content" data-copy-label="{{ tx.download.copy | default: txEn.download.copy }}">
@@ -110,26 +110,15 @@
                 </details>
                 <details class="install" name="install">
                     <summary><img src="../assets/badges/debian.webp" alt="" width=32 height=32 /><span><small>Get for</small>Debian &amp; Ubuntu</span></summary>
-                    <div class="command"><pre>sudo mkdir -p /etc/apt/keyrings
-
-curl -fsSL https://delta.chat/assets/deltachat_certificate.asc.txt | sudo tee /etc/apt/keyrings/deltachat.asc &gt; /dev/null
-
-sudo tee /etc/apt/sources.list.d/deltachat-desktop.sources &gt; /dev/null &lt;&lt;'EOF'
-Types: deb
-URIs: https://download.delta.chat/desktop/
-Suites: stable
-Components: main
-Architectures: amd64 arm64
-Signed-By: /etc/apt/keyrings/deltachat.asc
-EOF
-
-sudo apt update &amp;&amp; sudo apt install deltachat-desktop</pre></div>
+                    {% comment %} the .deb adds our apt repository (/etc/apt/sources.list.d/deltachat-desktop.sources), so updates come with the system updates {% endcomment %}
+                    <div class="command"><pre>wget -O /tmp/deltachat-desktop.deb "https://download.delta.chat/desktop/v{{VERSION_DESKTOP}}/deltachat-desktop_{{VERSION_DESKTOP}}_$(dpkg --print-architecture).deb"
+sudo apt install /tmp/deltachat-desktop.deb</pre></div>
                 </details>
             </div>
             <div class="descr">
                 {{ tx.download.no_phone | default: txEn.download.no_phone }}
                 {{ tx.download.minimum | default: txEn.download.minimum }}:
-                Ubuntu 18.04, Fedora 29, Debian 10 {{ tx.download.and_compatible | default: txEn.download.and_compatible }}
+                Ubuntu 22.04, Fedora 29, Debian 12 {{ tx.download.and_compatible | default: txEn.download.and_compatible }}
             </div>
             <details class="noupgrades">
                 <summary>
